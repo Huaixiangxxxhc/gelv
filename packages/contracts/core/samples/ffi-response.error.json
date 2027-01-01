@@ -1,0 +1,12 @@
+{
+  "ok": false,
+  "abi_version": 1,
+  "error": {
+    "code": "MISSING_FIELD",
+    "message": "缺少必填字段 text。",
+    "retryable": false,
+    "details": {
+      "field": "text"
+    }
+  }
+}

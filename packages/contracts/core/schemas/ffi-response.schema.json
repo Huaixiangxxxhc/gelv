@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/core/ffi-response.schema.json",
+  "title": "共享核心 FFI 响应信封",
+  "description": "metre_validate / 跨端适配器返回的 JSON 信封：成功携带 validation-report，失败携带 ffi-error。",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": ["ok", "abi_version", "report"],
+      "properties": {
+        "ok": { "const": true, "description": "成功标记" },
+        "abi_version": { "const": 1, "type": "integer", "description": "C ABI 版本号（当前为 1）" },
+        "report": {
+          "$ref": "https://schemas.gelv.local/core/validation-report.schema.json"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": ["ok", "abi_version", "error"],
+      "properties": {
+        "ok": { "const": false, "description": "失败标记" },
+        "abi_version": { "const": 1, "type": "integer", "description": "C ABI 版本号（当前为 1）" },
+        "error": {
+          "$ref": "https://schemas.gelv.local/core/ffi-error.schema.json"
+        }
+      },
+      "additionalProperties": false
+    }
+  ]
+}

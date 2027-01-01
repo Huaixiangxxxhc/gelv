@@ -1,0 +1,30 @@
+{
+  "fixture_only": true,
+  "fixture_notice": "本文件是为 DS-002 编写的本地格式夹具，不是 michaelliao/shici.puppylab.org 的真实抓取结果，不得发布。",
+  "fixture_schema": "shici-puppylab-portable-v1",
+  "snapshot": {
+    "source_id": "shici_puppylab",
+    "version": "fixture-2026-12-29",
+    "registry_commit_reference": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+    "license_id": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0"
+  },
+  "poems": [
+    {
+      "id": "fixture-puppylab-jingyesi",
+      "title": "静夜思",
+      "author": "李白",
+      "dynasty": "唐",
+      "genre": "诗",
+      "body": "床前明月光，疑是地上霜。\n举头望明月，低头思故乡。"
+    },
+    {
+      "id": "fixture-puppylab-luzhai",
+      "title": "鹿柴",
+      "author": "王维",
+      "dynasty": "唐",
+      "genre": "诗",
+      "body": "空山不见人，但闻人语响。\n返景入深林，复照青苔上。"
+    }
+  ]
+}

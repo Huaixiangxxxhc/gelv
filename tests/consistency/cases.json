@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "description": "固定跨端一致性测试集（CX-007）：同一输入在核心层与客户端层必须得到相同的 status / variant_id / lines / issues / reading_paths。",
+  "datapack": "crates/metre-core/tests/fixtures/poetry_fixture.json",
+  "cases": [
+    {
+      "id": "pass_jueju",
+      "text": "白日依山尽，黄河入海流。欲穷千里目，更上一层楼。",
+      "profile": "strict",
+      "snapshot": "pass_jueju.json",
+      "expected": {
+        "status": "pass",
+        "variant_id": "shi.wuyan.jueju.zeqi_buruyun",
+        "form": "五言绝句",
+        "lines": 4,
+        "issues": [],
+        "reading_paths": [{ "status": "valid", "score": 1.0 }],
+        "sources": ["ping_shui_106", "unihan", "poetry_fixture"]
+      }
+    },
+    {
+      "id": "pass_qijue",
+      "text": "朝辞白帝彩云间，千里江陵一日还。两岸猿声啼不住，轻舟已过万重山。",
+      "profile": "strict",
+      "snapshot": "pass_qijue.json",
+      "expected": {
+        "status": "pass",
+        "variant_id": "shi.qiyan.jueju.pingqi_ruyun",
+        "form": "七言绝句",
+        "lines": 4,
+        "issues": [],
+        "reading_paths": [{ "status": "valid", "score": 1.0 }],
+        "sources": ["ping_shui_106", "unihan", "poetry_fixture"]
+      }
+    },
+    {
+      "id": "pass_wulv",
+      "text": "国破山河在，城春草木深。感时花溅泪，恨别鸟惊心。烽火连三月，家书抵万金。白头搔更短，浑欲不胜簪。",
+      "profile": "strict",
+      "snapshot": "pass_wulv.json",
+      "expected": {
+        "status": "pass",
+        "variant_id": "shi.wuyan.lvshi.zeqi_buruyun",
+        "form": "五言律诗",
+        "lines": 8,
+        "issues": [],
+        "reading_paths": [{ "status": "valid", "score": 1.0 }],
+        "sources": ["ping_shui_106", "unihan", "poetry_fixture"]
+      }
+    },
+    {
+      "id": "pass_qilv",
+      "text": "舍南舍北皆春水，但见群鸥日日来。花径不曾缘客扫，蓬门今始为君开。盘飧市远无兼味，樽酒家贫只旧醅。肯与邻翁相对饮，隔篱呼取尽余杯。",
+      "profile": "strict",
+      "snapshot": "pass_qilv.json",
+      "expected": {
+        "status": "pass",
+        "variant_id": "shi.qiyan.lvshi.pingqi_buruyun",
+        "form": "七言律诗",
+        "lines": 8,
+        "issues": [],
+        "reading_paths": [{ "status": "valid", "score": 1.0 }],
+        "sources": ["ping_shui_106", "unihan", "poetry_fixture"]
+      }
+    },
+    {
+      "id": "fail_sanping",
+      "text": "春风入小楼，夜雨打红舟。举目望明月，夜雨连江清。",
+      "profile": "strict",
+      "snapshot": "fail_sanping.json",
+      "expected": {
+        "status": "fail",
+        "variant_id": "shi.wuyan.jueju.pingqi_ruyun",
+        "form": "五言绝句",
+        "lines": 4,
+        "issues": [
+          { "rule_id": "shi.fixed_tone", "line": 3, "char_index": 2 },
+          { "rule_id": "shi.fixed_tone", "line": 4, "char_index": 1 },
+          { "rule_id": "shi.opposition", "line": 4, "char_index": 1 },
+          { "rule_id": "shi.fixed_tone", "line": 4, "char_index": 2 },
+          { "rule_id": "shi.sanpingwei", "line": 4, "char_index": 2 },
+          { "rule_id": "shi.fixed_tone", "line": 4, "char_index": 3 },
+          { "rule_id": "shi.rhyme", "line": 4, "char_index": 4 }
+        ],
+        "reading_paths": [{ "status": "invalid", "score": 0.0 }],
+        "sources": ["ping_shui_106", "unihan", "poetry_fixture"]
+      }
+    },
+    {
+      "id": "fail_guping",
+      "text": "春风入画楼，夜雨打红舟。欲问归期事，夜光映晚秋。",
+      "profile": "strict",
+      "snapshot": "fail_guping.json",
+      "expected": {
+        "status": "fail",
+        "variant_id": "shi.wuyan.jueju.pingqi_ruyun",
+        "form": "五言绝句",
+        "lines": 4,
+        "issues": [{ "rule_id": "shi.guping", "line": 4, "char_index": 0 }],
+        "reading_paths": [{ "status": "invalid", "score": 0.85 }],
+        "sources": ["ping_shui_106", "unihan", "poetry_fixture"]
+      }
+    },
+    {
+      "id": "pending_duoyin",
+      "text": "孤灯照夜寒，客路久盘桓。欲问归期事，凭栏独自看。",
+      "profile": "strict",
+      "snapshot": "pending_duoyin.json",
+      "expected": {
+        "status": "pending",
+        "variant_id": "shi.wuyan.jueju.pingqi_ruyun",
+        "form": "五言绝句",
+        "lines": 4,
+        "issues": [
+          { "rule_id": "shi.sanzewei", "line": 4, "char_index": 2 },
+          { "rule_id": "shi.duoyin", "line": 4, "char_index": 4 },
+          { "rule_id": "shi.fixed_tone", "line": 4, "char_index": 4 },
+          { "rule_id": "shi.rhyme", "line": 4, "char_index": 4 }
+        ],
+        "reading_paths": [
+          { "status": "valid", "score": 1.0 },
+          { "status": "invalid", "score": 0.67 }
+        ],
+        "sources": ["ping_shui_106", "unihan", "poetry_fixture"]
+      }
+    }
+  ]
+}

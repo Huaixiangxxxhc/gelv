@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/core/dataset-version.schema.json",
+  "title": "数据集版本清单",
+  "description": "版本化数据包的元数据：组件清单、校验和、来源与兼容性声明。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dataset_id",
+    "name",
+    "version",
+    "release_channel",
+    "created_at",
+    "contract_version",
+    "components",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "description": "契约版本" },
+    "dataset_id": { "type": "string", "description": "数据集 id，如 poetry-core" },
+    "name": { "type": "string", "description": "数据集名称" },
+    "version": { "type": "string", "description": "数据集版本号" },
+    "release_channel": {
+      "type": "string",
+      "enum": ["stable", "beta", "nightly"],
+      "description": "发布通道：stable=稳定版，beta=测试版，nightly=每日构建"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date",
+      "description": "构建日期（YYYY-MM-DD）"
+    },
+    "contract_version": { "type": "string", "description": "所遵循的核心契约版本" },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "description": "数据包内组件清单（韵表、谱库、字音、诗词、词典、典故等）",
+      "items": {
+        "type": "object",
+        "required": ["name", "kind", "version", "path", "checksum", "source_ids"],
+        "properties": {
+          "name": { "type": "string", "description": "组件名称" },
+          "kind": {
+            "type": "string",
+            "enum": ["rhyme_table", "spectrum", "char_reading", "poetry", "lexicon", "allusion", "other"],
+            "description": "组件类型：rhyme_table=韵表，spectrum=谱库，char_reading=字音，poetry=诗词作品，lexicon=词典，allusion=典故，other=其他"
+          },
+          "version": { "type": "string", "description": "组件版本" },
+          "path": { "type": "string", "description": "相对数据包根目录的路径" },
+          "checksum": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "description": "组件校验和"
+          },
+          "source_ids": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "组件引用的来源登记表 id 列表"
+          },
+          "license": { "type": "string", "description": "组件许可证标识" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "checksum": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "description": "整包校验和"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "本数据集引用的全部来源",
+      "items": { "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/sourceRef" }
+    },
+    "compatibility": {
+      "type": "object",
+      "description": "与内核/客户端的兼容性要求",
+      "properties": {
+        "min_core_version": { "type": "string", "description": "最低共享核心版本" },
+        "min_app_version": { "type": "string", "description": "最低客户端版本" }
+      },
+      "additionalProperties": false
+    },
+    "notes": { "type": "string", "description": "版本说明" }
+  },
+  "additionalProperties": false
+}

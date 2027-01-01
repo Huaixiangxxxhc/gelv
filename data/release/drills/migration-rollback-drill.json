@@ -1,0 +1,138 @@
+{
+  "checks": {
+    "bad_package_errors": [
+      "组件 checksum 不匹配: components/chars_unihan.json expected=sha256:17e987538f1b10e49019ee843738f68b1a25e83e88d86fb712e8467d349439e2 actual=sha256:148dcfa5143f48a5fa391adc732bd5ec81ebd5543f3671477894ef5f62c19b69"
+    ],
+    "bad_package_rejected": true,
+    "current_version_after_bad_attempt": "release-candidate-2026-12-30",
+    "current_version_after_rollback": "release-candidate-2026-12-30",
+    "current_version_after_update": "release-candidate-2026-12-31",
+    "old_version_preserved_after_bad_update": true,
+    "preserved_version_after_bad_attempt": "release-candidate-2026-12-30",
+    "rollback_v1_valid": true,
+    "user_work_sha256_after_bad_attempt": "082d7108541965532d5ddc9eb8af6d9efd2f0865a754f274b866fb43e1b7466a",
+    "user_work_sha256_after_rollback": "082d7108541965532d5ddc9eb8af6d9efd2f0865a754f274b866fb43e1b7466a",
+    "user_work_sha256_after_update": "082d7108541965532d5ddc9eb8af6d9efd2f0865a754f274b866fb43e1b7466a",
+    "user_work_sha256_before": "082d7108541965532d5ddc9eb8af6d9efd2f0865a754f274b866fb43e1b7466a",
+    "user_work_unchanged": true,
+    "v1_hashes_after_rollback": {
+      "components/allusion_normalized.json": "2faeb1cda8f8062fb55b0fbd452b05cbe638996fabcf8467aa7a1db8553f3a31",
+      "components/chars_unihan.json": "17e987538f1b10e49019ee843738f68b1a25e83e88d86fb712e8467d349439e2",
+      "components/lexicon_curated_layer.json": "bb22a528ec0d0047b2fbee795229cf82145cb90dfbfde477196571e6a5bad8a6",
+      "components/lexicon_evidence.json": "012aa1f389a5b124360288a4684f71937306561e3c1318395fe7399777ad3afa",
+      "components/lexicon_original_layer.json": "a1245956d164b76de1136b2cdbc19eb38dc5cea7a13e92b7949c37deed6700b7",
+      "components/poetry_normalized.json": "79bff9f5c2ca82be67ac9587b3e88303cccdfbf2134606da69ba3c7df5ccda6e",
+      "components/rhyme_ping_shui_106.json": "d81ec214f31b9ffe7ddd4904c5ff40327c7b7390aa2c9a0cbbfe88ff57da4877",
+      "components/spectrum_ci_fixture.json": "7d66b3445a2c63129c6221b5bbd5e3c45cc7b7e951babd0f994d4518d21d2630",
+      "components/tongjiazi_normalized.json": "4cbf6acc8585627308e661f4172bdb28202d2c58a1af9fb079899a3931ea6266",
+      "manifest.json": "a558469bf634a9f9242b0f86a90234673dbaf936120bb2e6111b066cb7afd145",
+      "release_manifest.json": "23614da07f540c0ec379e3b51f9cf6468c5a27b01b7faffc8db69e8524f3fe9c"
+    },
+    "v1_hashes_before": {
+      "components/allusion_normalized.json": "2faeb1cda8f8062fb55b0fbd452b05cbe638996fabcf8467aa7a1db8553f3a31",
+      "components/chars_unihan.json": "17e987538f1b10e49019ee843738f68b1a25e83e88d86fb712e8467d349439e2",
+      "components/lexicon_curated_layer.json": "bb22a528ec0d0047b2fbee795229cf82145cb90dfbfde477196571e6a5bad8a6",
+      "components/lexicon_evidence.json": "012aa1f389a5b124360288a4684f71937306561e3c1318395fe7399777ad3afa",
+      "components/lexicon_original_layer.json": "a1245956d164b76de1136b2cdbc19eb38dc5cea7a13e92b7949c37deed6700b7",
+      "components/poetry_normalized.json": "79bff9f5c2ca82be67ac9587b3e88303cccdfbf2134606da69ba3c7df5ccda6e",
+      "components/rhyme_ping_shui_106.json": "d81ec214f31b9ffe7ddd4904c5ff40327c7b7390aa2c9a0cbbfe88ff57da4877",
+      "components/spectrum_ci_fixture.json": "7d66b3445a2c63129c6221b5bbd5e3c45cc7b7e951babd0f994d4518d21d2630",
+      "components/tongjiazi_normalized.json": "4cbf6acc8585627308e661f4172bdb28202d2c58a1af9fb079899a3931ea6266",
+      "manifest.json": "a558469bf634a9f9242b0f86a90234673dbaf936120bb2e6111b066cb7afd145",
+      "release_manifest.json": "23614da07f540c0ec379e3b51f9cf6468c5a27b01b7faffc8db69e8524f3fe9c"
+    },
+    "v1_install_valid": true,
+    "v1_sha256_restored": true,
+    "v2_update_valid": true
+  },
+  "device_execution": {
+    "android": {
+      "executed": false,
+      "reason": "本机无 Android SDK 与真机工具链"
+    },
+    "ios": {
+      "executed": false,
+      "reason": "本机非 macOS，无 Xcode/archive 工具链"
+    },
+    "windows": {
+      "executed": false,
+      "reason": "本机未完成 VS C++ 安装包构建与真机安装验收"
+    }
+  },
+  "drill_id": "ds-013-migration-rollback",
+  "executed_at": "2026-12-29T21:20:26Z",
+  "notes": [
+    "本报告是逻辑层演练结果，不代表 Android/iOS/Windows 安装包或真机验收。",
+    "用户作品使用本地示例 JSON，更新/回滚/坏包尝试前后逐字节一致。",
+    "坏包仅在临时副本中篡改字节，校验失败后当前版本保持 v1。"
+  ],
+  "passed": true,
+  "schema_version": "1.0.0",
+  "scope": "logical_layer_only",
+  "steps": [
+    {
+      "bytes": 62477,
+      "duration_ms": 4.562,
+      "package_checksum": "sha256:a7f7c5d9c3c3d7719db1f64a861897fd727d9d85f01882167e10d59a93295fe1",
+      "status": "pass",
+      "step": "build_v1",
+      "version": "release-candidate-2026-12-30"
+    },
+    {
+      "bytes": 62480,
+      "changed_component": "rhyme_ping_shui_106",
+      "duration_ms": 4.3,
+      "package_checksum": "sha256:0df3bbb9edf204a2c4097fd5c2eee8cc3f0db9deae97979c178867f41c4bf4a5",
+      "status": "pass",
+      "step": "build_v2",
+      "version": "release-candidate-2026-12-31"
+    },
+    {
+      "bytes": 62477,
+      "duration_ms": 10.104,
+      "installed_version": "release-candidate-2026-12-30",
+      "status": "pass",
+      "step": "install_v1",
+      "validation_ok": true
+    },
+    {
+      "bytes": 62480,
+      "duration_ms": 58.659,
+      "installed_version": "release-candidate-2026-12-31",
+      "status": "pass",
+      "step": "update_v2",
+      "validation_ok": true
+    },
+    {
+      "bytes": 62477,
+      "duration_ms": 8.773,
+      "installed_version": "release-candidate-2026-12-30",
+      "sha256_restored": true,
+      "status": "pass",
+      "step": "rollback_v1",
+      "validation_ok": true
+    },
+    {
+      "bytes": 62481,
+      "duration_ms": 34.441,
+      "error_count": 1,
+      "rejected": true,
+      "status": "pass",
+      "step": "bad_package_rejected"
+    }
+  ],
+  "versions": {
+    "v1": {
+      "changed_component_checksum": "sha256:d81ec214f31b9ffe7ddd4904c5ff40327c7b7390aa2c9a0cbbfe88ff57da4877",
+      "component_changed": "rhyme_ping_shui_106",
+      "package_checksum": "sha256:a7f7c5d9c3c3d7719db1f64a861897fd727d9d85f01882167e10d59a93295fe1",
+      "version": "release-candidate-2026-12-30"
+    },
+    "v2": {
+      "changed_component_checksum": "sha256:8e01e6f3e71f718df17827ee03cc79d6129777ed1d43b32ccdbc513d9dddb1bf",
+      "component_changed": "rhyme_ping_shui_106",
+      "package_checksum": "sha256:0df3bbb9edf204a2c4097fd5c2eee8cc3f0db9deae97979c178867f41c4bf4a5",
+      "version": "release-candidate-2026-12-31"
+    }
+  }
+}

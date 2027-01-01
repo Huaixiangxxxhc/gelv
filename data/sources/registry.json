@@ -1,0 +1,1726 @@
+{
+  "policy": {
+    "default_release_allowed": false,
+    "fixture_rule": "data/fixtures/ 中的内容默认只用于格式和流程验证，不代表真实上游快照，也不得发布。",
+    "no_implicit_license_rule": "GitHub 可见、README 声明、代码仓库许可证均不自动等同于整包数据或第三方内容的再分发授权。",
+    "quarantine_rule": "无许可证、仅有代码许可证、抓取来源不明、上游权属不清或尚未固定来源的数据，只能置于隔离目录并标记为禁止发布。",
+    "release_path_created_in_this_round": false,
+    "release_rule": "仅当许可证明确、版本已固定、署名与相同方式共享等义务已落实且审核结论允许时，数据才可进入 data/release/。"
+  },
+  "registry_id": "poetry-data-sources",
+  "schema_version": "1.0.0",
+  "scope": "诗词格律工具所用外部数据源、辅助工具及未决候选的许可证与发布准入登记。",
+  "sources": [
+    {
+      "acquisition_mode": "official_release",
+      "content_types": [
+        "字音",
+        "字形",
+        "编码",
+        "简要英文释义"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "Unicode-3.0",
+        "name": "Unicode License v3",
+        "scope_note": "覆盖 Unicode 官方 Unihan 数据文件；发布时保留版权与许可声明。",
+        "status": "clear",
+        "url": "https://www.unicode.org/license.txt"
+      },
+      "name": "Unicode Unihan",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "固定官方版本与 SHA-256；保留许可证、版权声明和版本字段；与词语释义分层建模。",
+      "review": {
+        "conclusion": "推荐为核心字库。固定官方版本和摘要后可用于导入；它不是词语词典，发布须保留 Unicode 许可与版本声明。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "以单字属性为主，不能替代古汉语词语义项和书证。",
+        "英文简要释义覆盖有限。",
+        "未固定 Unicode 版本时存在属性变化和不可复现风险。"
+      ],
+      "roles": [
+        "生僻字兜底",
+        "字音基础表",
+        "字形与编码基础表"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "调研文档未记录 Unicode 版本；导入前必须从官方发布页固定版本与文件摘要。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "unicode_unihan",
+      "upstream_source": "Unicode Consortium 官方 Unihan 数据发布。",
+      "url": "https://www.unicode.org/charts/unihan.html"
+    },
+    {
+      "acquisition_mode": "official_dump",
+      "acquisition_note": "优先使用中文维基文库官方转储固定快照，不依赖在线页面抓取。",
+      "content_types": [
+        "传统字书",
+        "训诂",
+        "韵书",
+        "古籍原文"
+      ],
+      "entry_kind": "dataset",
+      "included_works": [
+        "康熙字典",
+        "说文解字",
+        "尔雅",
+        "广韵",
+        "集韵",
+        "玉篇",
+        "方言",
+        "释名",
+        "广雅",
+        "佩文韵府"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0",
+        "scope_note": "页面文本适用 CC BY-SA 4.0；须署名、附许可链接、说明修改并以相同方式共享改编内容。",
+        "status": "clear",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "name": "中文维基文库",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "使用官方转储固定快照；逐页保留来源和修订信息；履行署名、许可链接、修改说明和相同方式共享义务；隔离受限数据集。",
+      "review": {
+        "conclusion": "可作为核心古义与原文书证来源。必须固定转储、落实 CC BY-SA 4.0 署名与相同方式共享，并把原文层和产品整理释义层分开。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "页面完整度、OCR 和异体字质量不一，需校勘。",
+        "相似内容可能来自现代点校或注释，须区分古籍原文与受版权保护的整理层。",
+        "CC BY-SA 的相同方式共享义务可能影响汇编数据发布，需在发布前进行法务确认。"
+      ],
+      "roles": [
+        "原文书证",
+        "古义与训诂来源",
+        "韵书交叉核对"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "调研文档只记录站点；生产导入应使用 Wikimedia 官方转储并固定转储日期。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "zh_wikisource",
+      "upstream_source": "Wikimedia 社区编辑内容，其中收录《康熙字典》《说文解字》《尔雅》《广韵》《集韵》《玉篇》《方言》《释名》《广雅》《佩文韵府》等古籍文本。",
+      "url": "https://zh.wikisource.org/"
+    },
+    {
+      "acquisition_mode": "official_dump",
+      "acquisition_note": "优先使用中文维基词典官方转储固定快照，不依赖在线页面抓取。",
+      "content_types": [
+        "词语释义",
+        "读音",
+        "词性",
+        "用法",
+        "例证"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0",
+        "scope_note": "词条文本适用 CC BY-SA 4.0；须署名、附许可链接、说明修改并隔离相同方式共享层。",
+        "status": "clear",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "name": "中文维基词典",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "使用官方转储固定快照；逐条保留页面和修订来源；完成质量抽检；履行 CC BY-SA 4.0 义务并隔离导出。",
+      "review": {
+        "conclusion": "可作为补充释义来源。需固定转储、逐条保留来源并落实 CC BY-SA 4.0；社区条目质量不一，古汉语条目须人工复核。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "社区条目质量不齐，古汉语覆盖不稳定。",
+        "条目可能引用受其他条款约束的外部资料，需区分引用、释义和例证。",
+        "相同方式共享义务须单独隔离，不能与宽松许可数据混包。"
+      ],
+      "roles": [
+        "词语级释义补充",
+        "现代释义对照",
+        "多义项发现"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "调研文档只记录站点；生产导入应使用 Wikimedia 官方转储并固定转储日期。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "zh_wiktionary",
+      "upstream_source": "Wikimedia 中文维基词典社区条目及条目内引用的外部资料。",
+      "url": "https://zh.wiktionary.org/"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "典故",
+        "典源",
+        "释义",
+        "例句",
+        "典形词"
+      ],
+      "entry_kind": "dataset",
+      "extracted": [
+        "Allusion_Knowledge_Base/core_structure_09.jsonl"
+      ],
+      "license": {
+        "id": "MIT",
+        "name": "MIT（README 声明，无独立 LICENSE 文件）",
+        "scope_note": "README 中英文均明确声明数据集使用 MIT License；仓库未发现独立 LICENSE 文件，建议上游补 LICENSE 副本。",
+        "status": "clear",
+        "url": "https://opensource.org/licenses/MIT"
+      },
+      "license_evidence": {
+        "files": [],
+        "summary": "README 中英文均明确声明数据集使用 MIT License；仓库未发现独立 LICENSE 文件，建议上游补 LICENSE 副本。"
+      },
+      "local_clone": {
+        "commit": "34d02423529e07c66f42b738efacae2b065c0d86",
+        "license_files": [],
+        "path": "upstream/Ancient-Chinese-Allusion-Resource-Database",
+        "read_only_reference": true,
+        "remote_url": "https://github.com/KaijieMo-kj/Ancient-Chinese-Allusion-Resource-Database"
+      },
+      "name": "古汉语典故资源库",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "保留 README MIT 声明、commit 和论文引用；建议上游补 LICENSE；正式发布前逐条抽查辞书上游。",
+      "review": {
+        "conclusion": "README 中英文明确声明 MIT 且本地 clone commit 已核实；按任务规则批准候选发布。；signed_by_human=false，未人工签字。",
+        "reviewed_at": "2026-12-30",
+        "reviewed_by": "DSH-AI-draft",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "仅有 README 声明，缺独立 LICENSE 文件。",
+        "README 说明知识库由典故辞书构建，逐条辞书上游未公开。",
+        "学术使用需引用 README 所列论文。"
+      ],
+      "roles": [
+        "典故知识库",
+        "例句与书证"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "upstream/Ancient-Chinese-Allusion-Resource-Database 本地只读 clone 已核实 commit。",
+        "commit": "34d02423529e07c66f42b738efacae2b065c0d86",
+        "fixed": true,
+        "version": "34d02423529e07c66f42b738efacae2b065c0d86"
+      },
+      "source_id": "allusion_resource_database",
+      "upstream_source": "本地 clone Allusion_Knowledge_Base/core_structure_09.jsonl；README 说明知识库由典故辞书构建，含 1,494 条典源记录，正式研究使用应引用 2024《中文信息学报》论文。",
+      "url": "https://github.com/KaijieMo-kj/Ancient-Chinese-Allusion-Resource-Database",
+      "use": "典故库：解析 core_structure_09.jsonl 全部 1,494 条记录并去除 HTML 标记。"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "通假字关系",
+        "正字识别",
+        "标注语料",
+        "评测数据"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "scope_note": "调研记录仓库采用 MIT；发布须保留版权与许可声明，并逐项核对义项和书证上游。",
+        "status": "clear",
+        "url": "https://spdx.org/licenses/MIT.html"
+      },
+      "name": "通假字资源库",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "固定 commit；保留 MIT 声明；逐条附上游出处；完成专家抽样复核并记录修订。",
+      "review": {
+        "conclusion": "通假专题核心候选。许可证明确，可进入导入与校勘流程；义项、书证和通假边界须抽样及专家复核后才能发布。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "部分义项和书证的原始出处仍需逐项核查。",
+        "通假、古今字和异体字边界存在学术争议，需专家复核。",
+        "语料可能混入非本仓库原创整理内容，需做来源抽检。"
+      ],
+      "roles": [
+        "通假专题核心来源",
+        "古音与字形关联辅助"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "调研文档第 5 节记录的仓库状态；导入前仍须重新固定版本并核对 LICENSE。",
+        "commit": "ac5273e854724ef33b8912e050afb984695a1065",
+        "fixed": true,
+        "version": "ac5273e854724ef33b8912e050afb984695a1065"
+      },
+      "source_id": "tongjiazi_resources",
+      "upstream_source": "维护者整理的通假字节点、关系对、标注语料与评测集；原始义项和书证需逐项回溯。",
+      "url": "https://github.com/frederick-wang/tongjiazi-resources"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "诗",
+        "词",
+        "曲",
+        "诗文"
+      ],
+      "entry_kind": "dataset",
+      "extracted": [
+        "web/src/main/resources/text/*/*/*.txt"
+      ],
+      "license": {
+        "id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "scope_note": "根目录 LICENSE 为 Apache License 2.0 全文；README 明确允许复制、修改、传播诗词内容和程序源码。",
+        "status": "clear",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "license_evidence": {
+        "files": [
+          "LICENSE"
+        ],
+        "summary": "根目录 LICENSE 为 Apache License 2.0 全文；README 明确允许复制、修改、传播诗词内容和程序源码。"
+      },
+      "local_clone": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license_files": [
+          "LICENSE"
+        ],
+        "path": "upstream/shici.puppylab.org",
+        "read_only_reference": true,
+        "remote_url": "https://github.com/michaelliao/shici.puppylab.org"
+      },
+      "name": "michaelliao/shici.puppylab.org",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "保留 Apache-2.0 LICENSE、版权/修改声明和 commit；全量发布前完成逐篇校对与当代作品筛查。",
+      "review": {
+        "conclusion": "Apache-2.0 LICENSE 全文与本地 clone commit 已核实；符合诗词库用途。；signed_by_human=false，未人工签字。",
+        "reviewed_at": "2026-12-30",
+        "reviewed_by": "DSH-AI-draft",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "单篇文本仍需逐篇校对。",
+        "覆盖至近现代，发布全量时须逐篇核验当代作品权属。",
+        "本次仅抽取每朝代前 3 首，不代表完整语料。"
+      ],
+      "roles": [
+        "真实诗词作品库",
+        "例句与书证"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "upstream/shici.puppylab.org 本地只读 clone 已核实 commit。",
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "fixed": true,
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "source_id": "shici_puppylab",
+      "upstream_source": "michaelliao/shici.puppylab.org 本地只读 clone；web/src/main/resources/text 下按朝代/作者/篇名组织的文本文件。",
+      "url": "https://github.com/michaelliao/shici.puppylab.org",
+      "use": "诗词库：直接读取项目内现有 text 文件，按朝代分层抽样 33 条。"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "唐诗",
+        "宋诗",
+        "宋词",
+        "先秦典籍诗文"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "scope_note": "调研记录仓库采用 MIT；发布须保留声明，并对来源于互联网的具体作品建立上游校对记录。",
+        "status": "clear",
+        "url": "https://spdx.org/licenses/MIT.html"
+      },
+      "name": "chinese-poetry/chinese-poetry",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "固定 commit 与摘要；保留 MIT LICENSE 和署名；建立逐作品上游校对及权属筛查记录；剔除异常条目后发布。",
+      "review": {
+        "conclusion": "补充语料候选。可进入导入与校勘流程；发布前必须固定 commit、保留 MIT 声明、抽查逐作品上游和权属，且不得把语料当作词典释义。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "README 说明数据来源于互联网，单篇作品的原始出处和整理权属未完整固定。",
+        "各批次文本质量不一，需要逐作品校对。",
+        "可能包含非公有领域或权属异常内容，发布前必须筛查。"
+      ],
+      "roles": [
+        "补充诗词语料",
+        "诗句用例扩展",
+        "上下文统计"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "调研文档第 5 节记录的仓库 commit；本轮 DS-002 只使用模拟本地夹具，未联网获取真实文件。",
+        "commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+        "fixed": true,
+        "version": "b8594f81a89752241442f2ce267d6f66f96704ee"
+      },
+      "source_id": "chinese_poetry",
+      "upstream_source": "仓库汇编的唐诗、宋诗、宋词及经部诗文等语料；README 说明数据来源于互联网，逐作品原始出处未完整固定。",
+      "url": "https://github.com/chinese-poetry/chinese-poetry"
+    },
+    {
+      "acquisition_mode": "official_release",
+      "content_types": [
+        "简体词头",
+        "繁体词头",
+        "拼音",
+        "英文释义",
+        "现代汉语对照"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0",
+        "scope_note": "调研记录采用 CC BY-SA 4.0；须署名、附许可链接、说明修改并隔离相同方式共享层。",
+        "status": "clear",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "name": "CC-CEDICT",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "固定官方导出日期与摘要；仅用于辅助对照；履行 CC BY-SA 4.0 署名、许可链接、修改说明和相同方式共享义务。",
+      "review": {
+        "conclusion": "仅作为英文对照、现代义项辅助和交叉校验来源。不得替代古汉语核心释义；发布须履行 CC BY-SA 4.0 并单独隔离。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "以现代汉语和英文释义为主，不适合作为古汉语核心义项。",
+        "相同方式共享要求会影响汇编数据发布。",
+        "未固定官方导出文件时无法复现。"
+      ],
+      "roles": [
+        "英文对照",
+        "现代义项辅助",
+        "交叉校验"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "调研文档未记录发布快照；使用前必须从官方渠道固定导出日期与摘要。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "cc_cedict",
+      "upstream_source": "CC-CEDICT 社区维护的汉英词典条目及官方发布文件。",
+      "url": "https://cc-cedict.org/wiki/"
+    },
+    {
+      "acquisition_mode": "official_dump",
+      "content_types": [
+        "维基文库页面快照",
+        "修订历史元数据"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0",
+        "scope_note": "与中文维基文库条目文本一致，适用 CC BY-SA 4.0。",
+        "status": "clear",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "name": "中文维基文库官方转储",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "固定转储日期、文件清单与 SHA-256；保留页面修订元数据；按 CC BY-SA 4.0 发布和隔离。",
+      "review": {
+        "conclusion": "中文维基文库的首选获取方式。固定官方转储后可复现导入，许可义务与在线页面相同。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "完整转储体积大，需限定页面范围和压缩包校验。",
+        "不同转储日期内容会变化，必须固定日期和摘要。",
+        "仍需履行 CC BY-SA 4.0 义务并区分原文与整理层。"
+      ],
+      "roles": [
+        "中文维基文库的固定快照采集入口"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "需固定具体转储日期、文件名与 SHA-256；调研文档未给出快照值。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "wikimedia_zhwikisource_dump",
+      "upstream_source": "中文维基文库的 Wikimedia 官方 XML 转储。",
+      "url": "https://dumps.wikimedia.org/zhwikisource/"
+    },
+    {
+      "acquisition_mode": "official_dump",
+      "content_types": [
+        "维基词典页面快照",
+        "修订历史元数据"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0",
+        "scope_note": "与中文维基词典条目文本一致，适用 CC BY-SA 4.0。",
+        "status": "clear",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "name": "中文维基词典官方转储",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "固定转储日期、文件清单与 SHA-256；逐条保留修订来源；完成质量抽检并按 CC BY-SA 4.0 隔离。",
+      "review": {
+        "conclusion": "中文维基词典的首选获取方式。固定官方转储后可复现导入，仍须逐条质量审核和履行 CC BY-SA 4.0。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "完整转储体积大，需限定提取范围并校验摘要。",
+        "不同转储日期内容会变化，必须固定版本。",
+        "条目引用的外部资料可能另有许可，需在解析时区分。"
+      ],
+      "roles": [
+        "中文维基词典的固定快照采集入口"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "需固定具体转储日期、文件名与 SHA-256；调研文档未给出快照值。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "wikimedia_zhwiktionary_dump",
+      "upstream_source": "中文维基词典的 Wikimedia 官方 XML 转储。",
+      "url": "https://dumps.wikimedia.org/zhwiktionary/"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "转换程序"
+      ],
+      "entry_kind": "tool",
+      "license": {
+        "id": "MIT",
+        "name": "MIT（仅代码）",
+        "scope_note": "仓库代码为 MIT；转换输出仍受 Unicode Unihan 的 Unicode License v3 约束。",
+        "status": "code_only",
+        "url": "https://spdx.org/licenses/MIT.html"
+      },
+      "name": "cihai/unihan-etl",
+      "quarantine_required": false,
+      "release_allowed": false,
+      "release_gate": "不纳入数据发布。生成的数据必须按 unicode_unihan 条目单独审核和标注。",
+      "review": {
+        "conclusion": "仅可作为离线转换工具使用。不得把代码的 MIT 许可误认为 Unihan 数据的许可。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "tools_only"
+      },
+      "risks": [
+        "代码许可与 Unihan 数据许可不同，容易混用。",
+        "工具版本变化可能改变导出字段，需固定 commit。"
+      ],
+      "roles": [
+        "Unihan 离线导出工具"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "调研文档第 5 节记录的仓库 commit；未在本轮联网复核。",
+        "commit": "e91f0865a7e3e166215596b3e3e7afcc2f3df6a1",
+        "fixed": true,
+        "version": "e91f0865a7e3e166215596b3e3e7afcc2f3df6a1"
+      },
+      "source_id": "cihai_unihan_etl",
+      "upstream_source": "读取 Unicode Unihan 官方数据并导出 CSV、JSON、YAML 的转换工具。",
+      "url": "https://github.com/cihai/unihan-etl"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "转换程序",
+        "转换词典"
+      ],
+      "entry_kind": "tool",
+      "license": {
+        "id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "scope_note": "程序代码适用 Apache-2.0；转换词典和新增诗词消歧词表仍需逐项记录上游与修改。",
+        "status": "clear",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "name": "OpenCC",
+      "quarantine_required": false,
+      "release_allowed": false,
+      "release_gate": "仅工程接入候选；如发布其词典或衍生词表，应另建数据登记并完成来源与许可审核。",
+      "review": {
+        "conclusion": "可作为转换工具候选。采用前固定版本、保留 Apache-2.0 声明，并另行审核打包词典的逐项来源；本登记不自动授权发布其词典数据。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "tools_only"
+      },
+      "risks": [
+        "一简多繁和诗词专名需要语境消歧，不能静默替换。",
+        "词典数据来源和修改记录需另行审计。",
+        "未固定版本时转换结果不可复现。"
+      ],
+      "roles": [
+        "繁简转换工具候选"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "主方案只提出可接入 OpenCC 或同类库，未固定版本；采用前须固定 commit 和词典来源。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "opencc",
+      "upstream_source": "OpenCC 开源繁简转换项目及其词典数据。",
+      "url": "https://github.com/BYVoid/OpenCC"
+    },
+    {
+      "acquisition_mode": "unlicensed_scrape",
+      "content_types": [
+        "文言文字典抓取数据"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": null,
+        "name": "未声明数据许可证",
+        "scope_note": "README 明示抓取文言文字典网制作，未声明可再分发数据许可。",
+        "status": "missing",
+        "url": null
+      },
+      "name": "lwl5219/ancient_chinese",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "禁止。仅可保留本登记作为风险台账，不保存或使用其数据。",
+      "review": {
+        "conclusion": "明确禁用。无数据许可证且依赖抓取，不得导入生产数据、训练数据、夹具或发布包；如确需使用，先取得上游书面授权并重新登记。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "prohibited"
+      },
+      "risks": [
+        "抓取来源未获授权。",
+        "未声明数据许可，存在直接版权与下架风险。",
+        "任何再分发或派生使用都可能扩大侵权范围。"
+      ],
+      "roles": [],
+      "scraping_status": "scraping_based",
+      "snapshot": {
+        "basis": "调研文档未记录 commit；该项目已被标记为高风险，不进入导入流程。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "lwl5219_ancient_chinese",
+      "upstream_source": "抓取文言文字典网内容制作的 Kindle 字典，属于未授权网页内容搬运。",
+      "url": "https://github.com/lwl5219/ancient_chinese"
+    },
+    {
+      "acquisition_mode": "secondary_copy",
+      "content_types": [
+        "CLI 程序",
+        "转载字典数据"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "MIT",
+        "name": "MIT（仅代码）",
+        "scope_note": "仓库许可证只覆盖 CLI 程序；ancient_chinese.json 转载自 lwl5219 的无许可抓取数据。",
+        "status": "code_only",
+        "url": "https://spdx.org/licenses/MIT.html"
+      },
+      "name": "aeilot/ancient-chinese-dict-cli",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "禁止导入字典数据。",
+      "review": {
+        "conclusion": "禁用其数据。仅可把程序作为技术参考，不得使用或发布 ancient_chinese.json 及任何派生结果。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "prohibited"
+      },
+      "risks": [
+        "代码 MIT 许可不能覆盖转载的字典数据。",
+        "数据来源为无许可抓取项目，权属链条不清。"
+      ],
+      "roles": [],
+      "scraping_status": "derived_from_unverified_scrape",
+      "snapshot": {
+        "basis": "调研文档未记录 commit；数据风险已明确，不进入导入流程。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "aeilot_ancient_chinese_dict_cli",
+      "upstream_source": "程序读取或转载 lwl5219/ancient_chinese 的字典数据。",
+      "url": "https://github.com/aeilot/ancient-chinese-dict-cli"
+    },
+    {
+      "acquisition_mode": "unconfirmed_scrape_derivative",
+      "content_types": [
+        "Word_Explain.json",
+        "平水韵候选数据",
+        "词林正韵候选数据",
+        "抓取脚本"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "MIT",
+        "name": "MIT（仓库声明，不覆盖来源不明的数据）",
+        "scope_note": "仓库声明 MIT，但 Word_Explain.json 的抓取来源、原始网站及韵表底本授权未说明。",
+        "status": "code_only",
+        "url": "https://spdx.org/licenses/MIT.html"
+      },
+      "name": "charlesix59/chinese_word_rhyme",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：查清并登记每一来源、取得明确数据许可、固定权威底本后才可复核。",
+      "review": {
+        "conclusion": "暂禁用于生产。不得把 Word_Explain.json 或韵表当作已授权数据；若后续使用，必须查明原始网站、固定传统韵书底本并取得明确授权或可核验的开放许可。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "prohibited"
+      },
+      "risks": [
+        "抓取脚本和疑似网络字典搬运导致数据上游不明。",
+        "仓库 MIT 声明不能证明其转载内容可再分发。",
+        "韵表未经传统韵书核对，存在学术准确性风险。"
+      ],
+      "roles": [],
+      "scraping_status": "derived_from_unverified_scrape",
+      "snapshot": {
+        "basis": "调研文档第 5 节记录的仓库 commit；数据许可未核清，仍禁止发布。",
+        "commit": "ff0e9c13fb037c43e0eaa5dc929c0fe4fa2ffb18",
+        "fixed": true,
+        "version": "ff0e9c13fb037c43e0eaa5dc929c0fe4fa2ffb18"
+      },
+      "source_id": "charlesix59_chinese_word_rhyme",
+      "upstream_source": "抓取脚本读取本地 charExplain.txt；未说明原始网站，部分释义与网络文言文字典高度相似；韵表底本亦未固定。",
+      "url": "https://github.com/charlesix59/chinese_word_rhyme"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "词典数据候选"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "GPL-3.0-only",
+        "name": "GNU GPL v3（不能替代第三方内容授权）",
+        "scope_note": "仓库 GPL-3.0 不能为《新华字典》《康熙字典》等具体内容的版权或整理权提供授权。",
+        "status": "code_only",
+        "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+      },
+      "name": "guyuefangpan/Classical-Chinese-Dictionary",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "禁止使用。",
+      "review": {
+        "conclusion": "不采用。GPL 与数据来源许可不能混同，且数据体积和完整性存疑；不得导入或发布。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "prohibited"
+      },
+      "risks": [
+        "《新华字典》等现代辞书内容不能由仓库 GPL 许可转授。",
+        "数据不完整且来源链条不清。",
+        "GPL 与数据混合可能引入额外合规复杂度。"
+      ],
+      "roles": [],
+      "scraping_status": "unknown",
+      "snapshot": {
+        "basis": "调研文档未记录 commit；明确不采用。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "guyuefangpan_classical_chinese_dictionary",
+      "upstream_source": "项目提及《新华字典》《康熙字典》等来源；内容权属和实际完整性未核清。",
+      "url": "https://github.com/guyuefangpan/Classical-Chinese-Dictionary"
+    },
+    {
+      "acquisition_mode": "secondary_copy",
+      "content_types": [
+        "搬迁的古汉语词典数据"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": null,
+        "name": "无许可证",
+        "scope_note": "仓库无明确许可，且内容为维基词典用户页的二次搬运。",
+        "status": "missing",
+        "url": null
+      },
+      "name": "ksanaforge/guhanyu",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "禁止。改用 zh_wiktionary 或官方转储并重新登记。",
+      "review": {
+        "conclusion": "直接使用中文维基词典原始内容及其正确许可，不使用本仓库。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "prohibited"
+      },
+      "risks": [
+        "仓库无许可证。",
+        "二次搬运可能丢失署名、修订信息和相同方式共享声明。"
+      ],
+      "roles": [],
+      "scraping_status": "derived_from_unverified_scrape",
+      "snapshot": {
+        "basis": "调研文档未记录 commit；无仓库级许可证，明确禁用。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "ksanaforge_guhanyu",
+      "upstream_source": "README 显示从维基词典用户页复制整理，属于二次搬运。",
+      "url": "https://github.com/ksanaforge/guhanyu"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "语料",
+        "Notebook",
+        "接口代码"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": "MIT",
+        "name": "MIT（仅仓库现有内容声明，语料权属未核清）",
+        "scope_note": "仓库声明 MIT，但主要为语料、Notebook 和接口代码，语料来源与成品词典完整性未核清。",
+        "status": "unverified",
+        "url": "https://spdx.org/licenses/MIT.html"
+      },
+      "name": "abusilulei/Oldspeak-Classical-Chinese-Collocation-Dictionary",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：待正式成品数据、逐项来源和明确许可出现后重新审核。",
+      "review": {
+        "conclusion": "暂不作为成品词库或发布数据。可关注后续正式数据发布；当前不得导入语料。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "prohibited"
+      },
+      "risks": [
+        "尚未提供完整、可验收的成品词典。",
+        "语料来源和再分发权属未核清。"
+      ],
+      "roles": [],
+      "scraping_status": "unknown",
+      "snapshot": {
+        "basis": "调研文档未记录 commit；尚无完整成品词典数据，暂不纳入。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "abusilulei_oldspeak_collocation",
+      "upstream_source": "仓库中的语料、Notebook 和接口代码；外部语料原始出处未完整登记。",
+      "url": "https://github.com/abusilulei/Oldspeak-Classical-Chinese-Collocation-Dictionary"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "多义词义项",
+        "词义标注",
+        "例句",
+        "词性/读音"
+      ],
+      "entry_kind": "dataset",
+      "extracted": [
+        "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "1113_icip_ancient_chinese_annotation_corpus.xlsx"
+      ],
+      "license": {
+        "id": null,
+        "name": "README 未见明确许可证；BNU 研究语料，需引用论文",
+        "scope_note": "仓库无 LICENSE；README 说明语料来自语料库在线/CCL，使用需引用 2021 CCL 论文，未授予再分发或商用许可。",
+        "status": "missing",
+        "url": null
+      },
+      "license_evidence": {
+        "files": [],
+        "summary": "仓库无 LICENSE；README 说明语料来自语料库在线/CCL，使用需引用 2021 CCL 论文，未授予再分发或商用许可。"
+      },
+      "local_clone": {
+        "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+        "license_files": [],
+        "path": "upstream/ancient_chinese_sense_annotation",
+        "read_only_reference": true,
+        "remote_url": "https://github.com/iris2hu/ancient_chinese_sense_annotation"
+      },
+      "name": "iris2hu/ancient_chinese_sense_annotation",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：取得作者/BNU 书面再分发许可并完成上游语料条款审查后才能复核。",
+      "review": {
+        "conclusion": "无许可证且语料来自受约束的上游语料库，只能隔离研究，不得进入发布包。；signed_by_human=false，未人工签字。",
+        "reviewed_at": "2026-12-30",
+        "reviewed_by": "DSH-AI-draft",
+        "status": "prohibited"
+      },
+      "risks": [
+        "BNU 研究语料不等于开放再分发数据。",
+        "例句可能受上游语料库条款约束。",
+        "必须引用 Shu et al. 2021 论文，且不得直接发布。"
+      ],
+      "roles": [
+        "词义标注研究候选（隔离）"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "upstream/ancient_chinese_sense_annotation 本地只读 clone 已核实 commit；隔离研究。",
+        "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+        "fixed": true,
+        "version": "789512e9dbd7245732393e70e807b0e2c6360944"
+      },
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "upstream_source": "本地 clone 两个 xlsx（0826/1113）；语料来源于国家语委语料库在线与 CCL 古代汉语语料库，BNU 中文信息处理研究所整理。",
+      "url": "https://github.com/iris2hu/ancient_chinese_sense_annotation",
+      "use": "词义标注研究：从两版 xlsx 各取多义项词前 10 个词的义项与至多 3 条例句，禁止发布。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "汉籍原文"
+      ],
+      "entry_kind": "dataset",
+      "license": {
+        "id": null,
+        "name": "多数子仓库未声明仓库级许可证",
+        "scope_note": "无仓库级许可证时不得批量再分发；个别子仓库须逐个核查。",
+        "status": "missing",
+        "url": null
+      },
+      "name": "Kanripo 汉籍仓库",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：逐个仓库核验许可、底本和版本；当前仅允许改用已登记合规来源。",
+      "review": {
+        "conclusion": "禁用批量导入。应改用中文维基文库；如未来确有需要，只能逐个子仓库取得授权并固定版本后重新登记。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "prohibited"
+      },
+      "risks": [
+        "缺少仓库级许可证。",
+        "未区分公有领域底本与现代录入、点校整理层。",
+        "仓库群规模大，批量纳管会放大合规风险。"
+      ],
+      "roles": [],
+      "scraping_status": "unknown",
+      "snapshot": {
+        "basis": "调研文档只记录仓库群；各子仓库未固定 commit，多数未声明许可证。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "kanripo",
+      "upstream_source": "大型汉籍文本仓库群；具体子仓库、底本和数字化整理者未固定。",
+      "url": "https://github.com/Kanripo"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "韵部",
+        "韵字表"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "未确认（取决于底本及数字化转录）",
+        "scope_note": "历史韵书本身可能已进入公有领域，但现代点校、注释和数字录入仍可能另有权利。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "平水韵（待选底本）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：确定具体底本、比对规则、数字化来源与许可。",
+      "review": {
+        "conclusion": "待选底本。必须固定权威版本、数字化来源与许可后才可导入；当前禁止发布。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "不同底本韵部归属和异读处理可能不同。",
+        "现代点校或数据库转录可能有独立权利。"
+      ],
+      "roles": [
+        "诗韵标准候选"
+      ],
+      "scraping_status": "not_applicable",
+      "snapshot": {
+        "basis": "尚无具体底本和版本；禁止发布，待建立标准配置表时固定。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "pingshui_rhyme_candidate",
+      "upstream_source": "传统平水韵体系；具体底本待登记。",
+      "url": null,
+      "url_note": "文档只点名韵系，未指定具体数字底本、出版信息或 URL。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "词韵韵部",
+        "韵字表"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "未确认（取决于底本及数字化转录）",
+        "scope_note": "需区分古籍原文与现代整理、点校、数字化数据。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "词林正韵（待选底本）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：确定具体底本、数字化来源与许可。",
+      "review": {
+        "conclusion": "待选底本。固定来源、版本和许可后方可导入；当前禁止发布。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "韵部合并和异读处理需与规则引擎标准配置一致。",
+        "现代整理层可能受版权保护。"
+      ],
+      "roles": [
+        "词韵标准候选"
+      ],
+      "scraping_status": "not_applicable",
+      "snapshot": {
+        "basis": "尚无具体底本和版本；禁止发布，待建立标准配置表时固定。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "cilin_zhengyun_candidate",
+      "upstream_source": "传统《词林正韵》体系；具体底本待登记。",
+      "url": null,
+      "url_note": "文档只点名韵系，未指定具体数字底本、出版信息或 URL。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "北曲韵部",
+        "韵字表",
+        "声调归类"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "未确认（取决于底本及数字化转录）",
+        "scope_note": "需核查历史底本及现代数字转录、校注的权属。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "中原音韵（待选底本）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：确定具体底本、音系口径、数字化来源与许可。",
+      "review": {
+        "conclusion": "待选底本。需固定版本并确认入派三声等规则口径；当前禁止发布。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "底本差异会影响入声派入和韵部归属。",
+        "现代校注与数据库可能另有许可。"
+      ],
+      "roles": [
+        "曲韵标准候选"
+      ],
+      "scraping_status": "not_applicable",
+      "snapshot": {
+        "basis": "尚无具体底本和版本；禁止发布。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "zhongyuan_yinyun_candidate",
+      "upstream_source": "传统《中原音韵》体系；具体底本待登记。",
+      "url": null,
+      "url_note": "文档只点名韵系，未指定具体数字底本、出版信息或 URL。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "今韵韵部",
+        "韵字表"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "未确认",
+        "scope_note": "现代韵系文本和编排可能受著作权保护，须从正式发布渠道确认使用许可。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "中华新韵（待选版本）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：固定正式版本并取得可再分发许可。",
+      "review": {
+        "conclusion": "待确认正式文本和授权。未取得明确许可前不得导入或发布。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "现代韵书文本可能存在版权。",
+        "版本差异会影响韵部划分。"
+      ],
+      "roles": [
+        "今韵标准候选"
+      ],
+      "scraping_status": "not_applicable",
+      "snapshot": {
+        "basis": "尚无正式版本与授权记录；当前禁止发布。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "zhonghua_xinyun_candidate",
+      "upstream_source": "现代今韵标准候选；具体发布机构、版本和文本待登记。",
+      "url": null,
+      "url_note": "文档只点名韵系，未指定正式文本、发布机构和 URL。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "今韵韵部",
+        "韵字表"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "未确认",
+        "scope_note": "现代韵系文本和编排可能受著作权保护，须从正式发布渠道确认使用许可。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "中华通韵（待选版本）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：固定正式版本并取得可再分发许可。",
+      "review": {
+        "conclusion": "待确认正式文本和授权。未取得明确许可前不得导入或发布。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "现代韵书文本可能存在版权。",
+        "版本差异会影响韵部划分。"
+      ],
+      "roles": [
+        "今韵标准候选"
+      ],
+      "scraping_status": "not_applicable",
+      "snapshot": {
+        "basis": "尚无正式版本与授权记录；当前禁止发布。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "zhonghua_tongyun_candidate",
+      "upstream_source": "现代今韵标准候选；具体发布机构、版本和文本待登记。",
+      "url": null,
+      "url_note": "文档只点名韵系，未指定正式文本、发布机构和 URL。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "词牌",
+        "格体",
+        "谱句",
+        "韵位",
+        "例词"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "待取得授权",
+        "scope_note": "必须取得覆盖数字整理、产品使用和再分发的正式授权。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "获授权词谱（待登记谱书）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：选定谱书、固定版本、取得覆盖产品与再分发的授权并登记署名。",
+      "review": {
+        "conclusion": "待登记。未固定谱书并取得明确授权前，不得导入谱文或发布。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "不同谱书的格体、韵位和句读存在差异。",
+        "现代整理谱书通常有明确著作权，不能凭古籍名义直接复制。"
+      ],
+      "roles": [
+        "词谱规则来源候选"
+      ],
+      "scraping_status": "not_applicable",
+      "snapshot": {
+        "basis": "尚未选定谱书底本和版本；禁止发布。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "licensed_spectrum_books_candidate",
+      "upstream_source": "待选定词谱谱书及授权方。",
+      "url": null,
+      "url_note": "主方案只要求使用获授权词谱，尚未点名具体谱书、版本或 URL。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "宫调",
+        "曲牌",
+        "正字与衬字",
+        "务头",
+        "格体"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "待取得授权",
+        "scope_note": "必须确认覆盖北曲/南曲谱内容、整理层和再分发的许可。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "获授权北曲/南曲谱（待登记谱书）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：选定谱书、固定版本、取得覆盖产品与再分发的授权并登记署名。",
+      "review": {
+        "conclusion": "待登记。未固定谱书并取得明确授权前，不得导入曲谱或发布。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "北曲、南曲谱体系和版本复杂，校勘成本高。",
+        "现代整理谱书可能受著作权保护。"
+      ],
+      "roles": [
+        "曲谱规则来源候选"
+      ],
+      "scraping_status": "not_applicable",
+      "snapshot": {
+        "basis": "尚未选定谱书底本和版本；禁止发布。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "licensed_qu_spectra_candidate",
+      "upstream_source": "待选定北曲谱、南曲谱及授权方。",
+      "url": null,
+      "url_note": "主方案只要求使用获授权北曲/南曲谱，尚未点名具体谱书、版本或 URL。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "中古音研究结论",
+        "构拟数据",
+        "音类对照"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "未确认",
+        "scope_note": "学术专著、论文或数据库可能受版权和数据库权利保护，需取得许可或使用明确开放许可版本。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "中古音研究资料（待登记）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：登记具体出版物或数据集、固定版本并确认可再分发许可。",
+      "review": {
+        "conclusion": "待登记。未明确具体资料和授权前，只能人工阅读参考，不得复制入发布数据。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "学术资料权属复杂，可能包含数据库权利。",
+        "不同学术流派构拟存在差异，必须记录采用口径。"
+      ],
+      "roles": [
+        "《广韵》《集韵》交叉核对辅助候选"
+      ],
+      "scraping_status": "not_applicable",
+      "snapshot": {
+        "basis": "尚无具体研究资料版本；禁止发布。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "medieval_phonology_research",
+      "upstream_source": "具体学术资料待登记。",
+      "url": null,
+      "url_note": "调研矩阵只点名类别，未指定具体作者、出版物、数据集或 URL。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "韵部表",
+        "平仄表",
+        "异读映射"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "未确认",
+        "scope_note": "必须回溯韵表编制者、传统底本和数字整理许可。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "已有韵表（待溯源）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：补齐来源、版本、差异说明和许可。",
+      "review": {
+        "conclusion": "禁止直接并入。先确认现有韵表的来源、底本、修改记录和许可，再决定是否纳入。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "来源链缺失，无法判断是否复制了受限数据。",
+        "韵部、异读与规则引擎口径可能不一致。"
+      ],
+      "roles": [
+        "韵表候选"
+      ],
+      "scraping_status": "unknown",
+      "snapshot": {
+        "basis": "当前无来源、版本和摘要；禁止发布。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "existing_rhyme_tables",
+      "upstream_source": "现有韵表来源待逐项回溯。",
+      "url": null,
+      "url_note": "调研文档只提及“已有韵表”，没有提供现有文件位置、上游或许可。"
+    },
+    {
+      "acquisition_mode": "manual_authorized",
+      "content_types": [
+        "平仄规则",
+        "韵部映射",
+        "校勘记录"
+      ],
+      "entry_kind": "candidate",
+      "license": {
+        "id": null,
+        "name": "项目开放许可待根仓库确定",
+        "scope_note": "自建整理层仍需记录所依据的底本、校勘者和贡献者，并由项目确定数据开放许可。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "本项目自建韵表/规则表（待定开放许可）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：明确项目数据许可、底本来源、贡献者署名与版本化校勘记录。",
+      "review": {
+        "conclusion": "待治理。形成版本化数据并保存底本和校勘依据，项目开放许可明确后方可发布；当前禁止进入 data/release/。",
+        "reviewed_at": "2026-12-29",
+        "reviewed_by": "DSH-初始登记",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "若直接复制第三方韵表而未留痕，会与原创整理层混淆。",
+        "项目尚未明确覆盖数据的开放许可。",
+        "人工校勘若未署名和版本化，无法追溯。"
+      ],
+      "roles": [
+        "项目自建规则与整理层候选"
+      ],
+      "scraping_status": "not_applicable",
+      "snapshot": {
+        "basis": "尚未形成版本化数据包；当前禁止发布。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "project_curated_rhyme_rules",
+      "upstream_source": "本项目基于传统韵书和规则整理的原创层；具体底本和贡献者待登记。",
+      "url": null,
+      "url_note": "内部自建数据尚无固定文件、版本或仓库级开放许可。"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "词牌名",
+        "平仄谱式",
+        "分段字数",
+        "韵脚位置"
+      ],
+      "entry_kind": "dataset",
+      "extracted": [
+        "data/cipai_with_statistics_qdcp.csv",
+        "data/yunjiao.csv",
+        "data/tone_patterns_all_pages.csv"
+      ],
+      "license": {
+        "id": "MIT",
+        "name": "MIT（README 声明，无独立 LICENSE 文件）",
+        "scope_note": "README「开源协议」声明 MIT；仓库未发现独立 LICENSE 文件，建议上游补 LICENSE 副本；本次仅提取结构谱式 CSV，不使用百度百科词牌介绍。",
+        "status": "clear",
+        "url": "https://opensource.org/licenses/MIT"
+      },
+      "license_evidence": {
+        "files": [],
+        "summary": "README「开源协议」声明 MIT；仓库未发现独立 LICENSE 文件，建议上游补 LICENSE 副本；本次仅提取结构谱式 CSV，不使用百度百科词牌介绍。"
+      },
+      "local_clone": {
+        "commit": "d1cc97cac64b9d4b2aafc1e3409b1a7102642496",
+        "license_files": [],
+        "path": "upstream/chinese-poetry-analyzer",
+        "read_only_reference": true,
+        "remote_url": "https://github.com/flystar233/chinese-poetry-analyzer"
+      },
+      "name": "flystar233/chinese-poetry-analyzer（本地真实快照）",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "保留 README MIT 声明与 commit；建议上游补 LICENSE；仅发布结构谱式，不发布百度百科介绍，正式发布前人工校勘。",
+      "review": {
+        "conclusion": "README 明确声明 MIT 且本地 commit 已核实；按任务规则批准候选发布。；signed_by_human=false，未人工签字。",
+        "reviewed_at": "2026-12-30",
+        "reviewed_by": "DSH-AI-draft",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "仅有 README 声明，缺独立 LICENSE 副本。",
+        "谱式 CSV 的上游抽取/校对过程未逐文件留痕。",
+        "仓库含百度百科词牌介绍采集脚本；本导入明确不使用介绍文件。"
+      ],
+      "roles": [
+        "真实词谱库",
+        "词牌/格体规则来源候选"
+      ],
+      "scraping_status": "unknown",
+      "snapshot": {
+        "basis": "upstream/chinese-poetry-analyzer 本地只读 clone 已核实 commit。",
+        "commit": "d1cc97cac64b9d4b2aafc1e3409b1a7102642496",
+        "fixed": true,
+        "version": "d1cc97cac64b9d4b2aafc1e3409b1a7102642496"
+      },
+      "source_id": "chinese_poetry_analyzer",
+      "upstream_source": "flystar233/chinese-poetry-analyzer data/cipai*.csv、tone_patterns_all_pages.csv、yunjiao.csv；README 称基于钦定词谱、词林正韵、中华新韵，另有百度百科介绍采集（本导入不使用介绍）。",
+      "url": "https://github.com/flystar233/chinese-poetry-analyzer",
+      "use": "词谱库：解析 cipai_with_statistics_qdcp.csv 与 yunjiao.csv 为 spectrum schema。"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "平水韵",
+        "词林正韵",
+        "广韵",
+        "中华新韵"
+      ],
+      "entry_kind": "dataset",
+      "extracted": [
+        "public/data/rhymes.json.gz"
+      ],
+      "license": {
+        "id": null,
+        "name": "仓库自身未声明许可证；致谢列明混合上游",
+        "scope_note": "仓库无 LICENSE；README 致谢列出 chinese-poetry(MIT)、Werneror/Poetry、ytenx、charlesix59、OpenCC、pinyin-data，具体韵表汇编权和再分发权未确认。",
+        "status": "missing",
+        "url": null
+      },
+      "license_evidence": {
+        "files": [],
+        "summary": "仓库无 LICENSE；README 致谢列出 chinese-poetry(MIT)、Werneror/Poetry、ytenx、charlesix59、OpenCC、pinyin-data，具体韵表汇编权和再分发权未确认。"
+      },
+      "local_clone": {
+        "commit": "f58a7d33023721f9814d3e45d11c262813125927",
+        "license_files": [],
+        "path": "upstream/shici-yunwei",
+        "read_only_reference": true,
+        "remote_url": "https://github.com/crbanana1/shici-yunwei"
+      },
+      "name": "crbanana1/shici-yunwei（本地真实快照，混合上游）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：需逐套韵书确认上游底本与许可并取得可再分发授权。",
+      "review": {
+        "conclusion": "仓库自身无许可证且韵表来自多上游混合汇编，不能确认整包可再分发。；signed_by_human=false，未人工签字。",
+        "reviewed_at": "2026-12-30",
+        "reviewed_by": "DSH-AI-draft",
+        "status": "prohibited"
+      },
+      "risks": [
+        "charlesix59 等上游自身已有许可风险。",
+        "韵表校勘和版本未固定为权威底本。",
+        "仅适合隔离研究与人工比对。"
+      ],
+      "roles": [
+        "韵表库候选（隔离）"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "upstream/shici-yunwei 本地只读 clone 已核实 commit；仅隔离使用。",
+        "commit": "f58a7d33023721f9814d3e45d11c262813125927",
+        "fixed": true,
+        "version": "f58a7d33023721f9814d3e45d11c262813125927"
+      },
+      "source_id": "shici_yunwei",
+      "upstream_source": "shici-yunwei public/data/rhymes.json.gz；混合来源含 chinese-poetry、Werneror/Poetry、BYVoid/ytenx、charlesix59/chinese_word_rhyme、OpenCC、mozillazg/pinyin-data。",
+      "url": "https://github.com/crbanana1/shici-yunwei",
+      "use": "韵表研究：提取 4 套韵书用于分析和人工审查，禁止发布。"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "古汉语词条",
+        "拼音",
+        "释义",
+        "例句",
+        "词频"
+      ],
+      "entry_kind": "dataset",
+      "extracted": [
+        "database/yi_yi_db.zip -> yi_yi.db -> ancient_dict"
+      ],
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "scope_note": "仓库根 LICENSE 为 MIT（Copyright 2026 易译）；database/yi_yi_db.zip 中 yi_yi.db 随仓库分发。",
+        "status": "clear",
+        "url": "https://opensource.org/licenses/MIT"
+      },
+      "license_evidence": {
+        "files": [
+          "LICENSE"
+        ],
+        "summary": "仓库根 LICENSE 为 MIT（Copyright 2026 易译）；database/yi_yi_db.zip 中 yi_yi.db 随仓库分发。"
+      },
+      "local_clone": {
+        "commit": "8ab317bb185d839f77652b4226e52cc1edffab30",
+        "license_files": [
+          "LICENSE"
+        ],
+        "path": "upstream/yiyi-dictionary",
+        "read_only_reference": true,
+        "remote_url": "https://github.com/HumSunTT/yiyi-dictionary"
+      },
+      "name": "HumSunTT/yiyi-dictionary（本地真实快照）",
+      "quarantine_required": false,
+      "release_allowed": true,
+      "release_gate": "保留 MIT LICENSE、版权声明和 commit；仅发布 ancient_dict 抽样；正式发布前核对辞书上游并人工校勘。",
+      "review": {
+        "conclusion": "仓库根 MIT LICENSE 与本地 clone commit 已核实；按任务规则批准候选发布。；signed_by_human=false，未人工签字。",
+        "reviewed_at": "2026-12-30",
+        "reviewed_by": "DSH-AI-draft",
+        "status": "conditionally_approved"
+      },
+      "risks": [
+        "README 未逐项说明古汉语词典的原始辞书来源。",
+        "数据库同时含英语/中英词典和用户历史表；本导入只取 ancient_dict。",
+        "释义/例句仍需人工校勘。"
+      ],
+      "roles": [
+        "词语释义库",
+        "古义与例句候选"
+      ],
+      "scraping_status": "not_scraping",
+      "snapshot": {
+        "basis": "upstream/yiyi-dictionary 本地只读 clone 已核实 commit。",
+        "commit": "8ab317bb185d839f77652b4226e52cc1edffab30",
+        "fixed": true,
+        "version": "8ab317bb185d839f77652b4226e52cc1edffab30"
+      },
+      "source_id": "yiyi_dictionary",
+      "upstream_source": "本地 clone database/yi_yi_db.zip 内 yi_yi.db；提取 ancient_dict 表（古汉语词典），不导入 english_dict/chinese_dict、history、vocabulary。",
+      "url": "https://github.com/HumSunTT/yiyi-dictionary",
+      "use": "词语释义库：解压 SQLite 并取 ancient_dict 前 500 条，说明表结构与字段。"
+    },
+    {
+      "acquisition_mode": "git_snapshot",
+      "content_types": [
+        "成语典故",
+        "诗词赏析",
+        "名句",
+        "作者",
+        "意象",
+        "蒙学",
+        "诗话",
+        "对联"
+      ],
+      "entry_kind": "dataset",
+      "extracted": [
+        "chengyu/*.md",
+        "shangxi/*.md",
+        "*/LICENSE.txt",
+        "SOURCES.md"
+      ],
+      "license": {
+        "id": "NOASSERTION",
+        "name": "GitHub license=NOASSERTION；仓库为分来源/逐条目授权",
+        "scope_note": "顶层 LICENSE.txt 仅说明各条目授权见正文末尾、原文多公有领域、现代整理按各自声明；各子目录和条目授权混合（含 MIT、CC_、research_only 等），无统一再分发许可。",
+        "status": "unverified",
+        "url": null
+      },
+      "license_evidence": {
+        "files": [
+          "LICENSE.txt",
+          "*/LICENSE.txt"
+        ],
+        "summary": "顶层 LICENSE.txt 仅说明各条目授权见正文末尾、原文多公有领域、现代整理按各自声明；各子目录和条目授权混合（含 MIT、CC_、research_only 等），无统一再分发许可。"
+      },
+      "local_clone": {
+        "commit": "73fa1df7c03cd5555aa6ff3a9e2a403fcc1dc086",
+        "license_files": [
+          "LICENSE.txt",
+          "*/LICENSE.txt"
+        ],
+        "path": "upstream/chinese-classics",
+        "read_only_reference": true,
+        "remote_url": "https://github.com/jingnanqizi/chinese-classics"
+      },
+      "name": "jingnanqizi/chinese-classics（本地真实快照，NOASSERTION）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：逐条确认授权并取得统一可再分发许可后才能复核。",
+      "review": {
+        "conclusion": "仓库整体 NOASSERTION、现代整理层和逐条目授权混合，不能证明整仓或抽样条目均可发布。；signed_by_human=false，未人工签字。",
+        "reviewed_at": "2026-12-30",
+        "reviewed_by": "DSH-AI-draft",
+        "status": "prohibited"
+      },
+      "risks": [
+        "条目授权行含 MIT / CC_ 等混合表述，CC_ 版本不明。",
+        "部分现代整理/赏析内容可能有独立著作权。",
+        "只能隔离参考，不得进入 data/release/**。"
+      ],
+      "roles": [
+        "古典文献候选（隔离）"
+      ],
+      "scraping_status": "unknown",
+      "snapshot": {
+        "basis": "upstream/chinese-classics 本地只读 clone 已核实 commit；隔离研究。",
+        "commit": "73fa1df7c03cd5555aa6ff3a9e2a403fcc1dc086",
+        "fixed": true,
+        "version": "73fa1df7c03cd5555aa6ff3a9e2a403fcc1dc086"
+      },
+      "source_id": "chinese_classics",
+      "upstream_source": "本地 clone chengyu/ 与 shangxi/ Markdown 展示层；SOURCES.md 列 niutrans_parallel、sinology_datasets、shiji_kb、wikisource、public_domain_books 等混合来源。",
+      "url": "https://github.com/jingnanqizi/chinese-classics",
+      "use": "古典文献研究：从 chengyu、shangxi 各取前 20 条含授权行的证据样例，禁止发布。"
+    },
+    {
+      "acquisition_mode": "unresolved",
+      "content_types": [
+        "标注语料（候选）"
+      ],
+      "entry_kind": "candidate",
+      "extracted": [],
+      "license": {
+        "id": null,
+        "name": "未确认（来源入口未提供）",
+        "scope_note": "未获得仓库、论文或数据许可信息，无法审查。",
+        "status": "missing",
+        "url": null
+      },
+      "license_evidence": {
+        "files": [],
+        "summary": "未获得仓库、论文或数据许可信息，无法审查。"
+      },
+      "name": "DiscoCC（待用户提供 URL/论文入口）",
+      "quarantine_required": true,
+      "release_allowed": false,
+      "release_gate": "阻塞：等待用户提供可核验 URL/论文入口后重新登记。",
+      "review": {
+        "conclusion": "未找到公开仓库/论文入口，无法确认数据内容和许可证。；signed_by_human=false，未人工签字。",
+        "reviewed_at": "2026-12-30",
+        "reviewed_by": "DSH-AI-draft",
+        "status": "blocked_pending_source"
+      },
+      "risks": [
+        "来源不存在可核验入口；不得臆造元数据或数据。"
+      ],
+      "roles": [
+        "标注语料库候选（待确认）"
+      ],
+      "scraping_status": "unknown",
+      "snapshot": {
+        "basis": "无本地 clone，快照未固定。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "discocc",
+      "upstream_source": "待用户提供 URL/论文入口。",
+      "url": null,
+      "url_note": "GitHub/HuggingFace 搜索未找到同名公开仓库；待用户提供 URL 或论文入口，不编造来源。",
+      "use": "仅登记待确认，不导入任何数据。"
+    }
+  ],
+  "status_definitions": {
+    "license.status": {
+      "clear": "文档记录或公开文件明确给出了覆盖目标数据的许可证；使用时仍需保留声明并核对具体快照。",
+      "code_only": "许可证只明确覆盖代码或仓库程序，不覆盖目标数据或其中第三方内容。",
+      "missing": "未声明数据许可证。",
+      "not_applicable": "该项不是可独立发布的数据资产。",
+      "unverified": "许可声明不完整、上游权属不清或具体版本尚未确认。"
+    },
+    "review.status": {
+      "blocked_pending_source": "尚缺具体底本、URL、版本或许可，当前禁止发布，待补齐后重新审核。",
+      "conditionally_approved": "可进入隔离的导入与校勘流程；满足 release_gate 后方可发布。",
+      "prohibited": "当前明确禁用，不得进入生产数据集或发布包。",
+      "tools_only": "仅可作为程序或转换工具使用，本登记不授权发布其输出数据。"
+    },
+    "scraping_status": {
+      "derived_from_unverified_scrape": "数据被转载、二次整理或疑似源自未核验的抓取结果。",
+      "not_applicable": "尚未指定获取对象或属于非数据工具。",
+      "not_scraping": "通过仓库快照、官方发布或官方转储获取，不依赖在线抓取。",
+      "scraping_based": "已知依赖抓取或搬运网页内容。",
+      "unknown": "上游采集方式尚未核清。"
+    }
+  },
+  "updated_at": "2026-12-30"
+}

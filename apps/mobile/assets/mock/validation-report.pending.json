@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0.0",
+  "report_id": "rpt_pending_0001",
+  "generated_at": "2026-12-30T08:10:00Z",
+  "input": {
+    "text": "孤灯照夜寒，客路久盘桓。欲问归期事，凭栏独自看。",
+    "genre": "shi",
+    "profile": "strict",
+    "rhyme_system": "ping_shui_106",
+    "script": "simplified",
+    "include_explain": true
+  },
+  "status": "pending",
+  "profile": "strict",
+  "recognized": {
+    "genre": "shi",
+    "form": "五言绝句",
+    "variant_id": "shi.wuyan.jueju.pingqi_shouju_ruyun",
+    "standard": "ping_shui_106",
+    "confidence": 0.96
+  },
+  "candidates": [
+    {
+      "genre": "shi",
+      "form": "五言绝句",
+      "variant_id": "shi.wuyan.jueju.pingqi_shouju_ruyun",
+      "score": 0.96,
+      "matched": ["句数=4", "每句 5 字", "首句入韵", "第 1、2 句押上平十四寒"],
+      "conflicts": ["第 4 句末字“看”为多音字，两种读音结论相反"]
+    }
+  ],
+  "lines": [
+    {
+      "index": 1,
+      "text": "孤灯照夜寒",
+      "tones": ["平", "平", "仄", "仄", "平"],
+      "rhyme": "上平十四寒",
+      "issue_ids": []
+    },
+    {
+      "index": 2,
+      "text": "客路久盘桓",
+      "tones": ["仄", "仄", "仄", "平", "平"],
+      "rhyme": "上平十四寒",
+      "issue_ids": []
+    },
+    {
+      "index": 3,
+      "text": "欲问归期事",
+      "tones": ["仄", "仄", "平", "平", "仄"],
+      "issue_ids": []
+    },
+    {
+      "index": 4,
+      "text": "凭栏独自看",
+      "tones": ["平", "平", "仄", "仄", "?"],
+      "issue_ids": ["iss_1", "iss_2", "iss_3"],
+      "chars": [
+        { "index": 0, "char": "凭", "tone": "平", "pinyin": "píng", "ok": true },
+        { "index": 1, "char": "栏", "tone": "平", "pinyin": "lán", "ok": true },
+        { "index": 2, "char": "独", "tone": "仄", "pinyin": "dú", "ok": true },
+        { "index": 3, "char": "自", "tone": "仄", "pinyin": "zì", "ok": true },
+        {
+          "index": 4,
+          "char": "看",
+          "tone": "?",
+          "pinyin": "kān / kàn",
+          "candidates": [
+            { "tone": "平", "pinyin": "kān", "rhyme": "上平十四寒", "source_id": "unihan", "confidence": 0.92 },
+            { "tone": "仄", "pinyin": "kàn", "rhyme": "去声十五翰", "source_id": "unihan", "confidence": 0.96 }
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "iss_1",
+      "rule_id": "shi.wuyan.jueju.line4.fixed_tone",
+      "rule_type": "fixed_tone",
+      "severity": "error",
+      "line": 4,
+      "char_index": 4,
+      "expected": "平",
+      "actual": "仄",
+      "message": "若“看”读去声 kàn（仄），第四句末字出律。",
+      "status": "pending"
+    },
+    {
+      "issue_id": "iss_2",
+      "rule_id": "shi.wuyan.jueju.rhyme",
+      "rule_type": "rhyme",
+      "severity": "error",
+      "line": 4,
+      "char_index": 4,
+      "expected": "上平十四寒",
+      "actual": "去声十五翰",
+      "message": "若“看”读 kàn（去声十五翰），与第 1、2 句“寒”“桓”（上平十四寒）不押韵。",
+      "status": "pending",
+      "source": { "source_id": "ping_shui_106", "title": "平水韵（106 部）", "version": "2026.12", "license": "public-domain" }
+    },
+    {
+      "issue_id": "iss_3",
+      "rule_id": "shi.wuyan.jueju.duoyin",
+      "rule_type": "other",
+      "severity": "warning",
+      "line": 4,
+      "char_index": 4,
+      "expected": "唯一读音",
+      "actual": "多音字",
+      "message": "“看”有 kān（平，上平十四寒）与 kàn（仄，去声十五翰）两读，读音路径结论相反，需结合语义确认。",
+      "status": "pending"
+    }
+  ],
+  "reading_paths": [
+    {
+      "path_id": "path_kan_flat",
+      "label": "读作 kān（守护、看管义，平声）",
+      "status": "valid",
+      "score": 0.95,
+      "selection": "看=kān（平，上平十四寒）→ 合律且与“寒、桓”押韵",
+      "chars": [
+        { "line": 4, "char_index": 4, "char": "看", "tone": "平", "pinyin": "kān", "rhyme": "上平十四寒" }
+      ],
+      "violations": []
+    },
+    {
+      "path_id": "path_kan_oblique",
+      "label": "读作 kàn（观看、探望义，仄声）",
+      "status": "invalid",
+      "score": 0.64,
+      "selection": "看=kàn（仄，去声十五翰）→ 第 4 句末字出律且出韵",
+      "chars": [
+        { "line": 4, "char_index": 4, "char": "看", "tone": "仄", "pinyin": "kàn", "rhyme": "去声十五翰" }
+      ],
+      "violations": ["iss_1", "iss_2"]
+    }
+  ],
+  "sources": [
+    { "source_id": "ping_shui_106", "title": "平水韵（106 部）", "version": "2026.12", "license": "public-domain" },
+    { "source_id": "unihan", "title": "Unicode Han Database (Unihan)", "version": "15.1.0", "license": "Unicode-3.0" },
+    { "source_id": "poetry_fixture", "title": "自拟测试夹具（非真实作品）", "version": "fixture-v1", "license": "public-domain" }
+  ],
+  "dataset_version": {
+    "id": "poetry-core",
+    "version": "2026.12.1",
+    "schema_version": "1.0.0"
+  },
+  "explain": "第四句末字“看”有两种读音，导致两种相反结论，无法唯一判定，标记为待确认并保留两条读音路径。"
+}

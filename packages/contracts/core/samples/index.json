@@ -1,0 +1,15 @@
+{
+  "cases": [
+    { "id": "validation-report-pass", "schema": "validation-report", "file": "validation-report.pass.json", "expect": "valid" },
+    { "id": "validation-report-fail", "schema": "validation-report", "file": "validation-report.fail.json", "expect": "valid" },
+    { "id": "validation-report-pending", "schema": "validation-report", "file": "validation-report.pending.json", "expect": "valid" },
+    { "id": "validation-report-invalid-fail-without-error", "schema": "validation-report", "file": "validation-report.invalid.json", "expect": "invalid" },
+    { "id": "rule-dsl-example", "schema": "rule-dsl", "file": "rule-dsl.example.json", "expect": "valid" },
+    { "id": "spectrum-example", "schema": "spectrum", "file": "spectrum.example.json", "expect": "valid" },
+    { "id": "char-reading-example", "schema": "char-reading", "file": "char-reading.example.json", "expect": "valid" },
+    { "id": "dataset-version-example", "schema": "dataset-version", "file": "dataset-version.example.json", "expect": "valid" },
+    { "id": "ffi-response-ok", "schema": "ffi-response", "file": "ffi-response.ok.json", "expect": "valid" },
+    { "id": "ffi-response-error", "schema": "ffi-response", "file": "ffi-response.error.json", "expect": "valid" },
+    { "id": "ffi-response-invalid", "schema": "ffi-response", "file": "ffi-response.invalid.json", "expect": "invalid" }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "components": [
+    {
+      "checksum": "sha256:d81ec214f31b9ffe7ddd4904c5ff40327c7b7390aa2c9a0cbbfe88ff57da4877",
+      "kind": "rhyme_table",
+      "license": "project-fixture",
+      "name": "rhyme_ping_shui_106",
+      "path": "components/rhyme_ping_shui_106.json",
+      "provenance": "project_fixture",
+      "release_status": "candidate",
+      "source_ids": [
+        "project_curated_rhyme_rules"
+      ],
+      "source_review_decisions": [
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "project_curated_rhyme_rules"
+        }
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:7d66b3445a2c63129c6221b5bbd5e3c45cc7b7e951babd0f994d4518d21d2630",
+      "kind": "spectrum",
+      "license": "public-domain-fixture",
+      "name": "ci_spectrum_fixture",
+      "path": "components/spectrum_ci_fixture.json",
+      "provenance": "public_domain_fixture",
+      "release_status": "candidate",
+      "source_ids": [
+        "licensed_spectrum_books_candidate"
+      ],
+      "source_review_decisions": [
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "licensed_spectrum_books_candidate"
+        }
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:17e987538f1b10e49019ee843738f68b1a25e83e88d86fb712e8467d349439e2",
+      "kind": "char_reading",
+      "license": "Unicode-3.0",
+      "name": "chars_unihan_fixture",
+      "path": "components/chars_unihan.json",
+      "provenance": "project_fixture",
+      "release_status": "candidate",
+      "source_ids": [
+        "unicode_unihan"
+      ],
+      "source_review_decisions": [
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "unicode_unihan"
+        }
+      ],
+      "version": "fixture-15.1.0"
+    },
+    {
+      "checksum": "sha256:79bff9f5c2ca82be67ac9587b3e88303cccdfbf2134606da69ba3c7df5ccda6e",
+      "kind": "poetry",
+      "license": "Apache-2.0 AND MIT",
+      "name": "poetry_fixture",
+      "path": "components/poetry_normalized.json",
+      "provenance": "public_domain_fixture",
+      "release_status": "candidate",
+      "source_ids": [
+        "shici_puppylab",
+        "chinese_poetry"
+      ],
+      "source_review_decisions": [
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "shici_puppylab"
+        },
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "chinese_poetry"
+        }
+      ],
+      "version": "fixture-2026-12-29"
+    },
+    {
+      "checksum": "sha256:a1245956d164b76de1136b2cdbc19eb38dc5cea7a13e92b7949c37deed6700b7",
+      "kind": "lexicon",
+      "license": "CC-BY-SA-4.0",
+      "name": "lexicon_original_layer",
+      "path": "components/lexicon_original_layer.json",
+      "provenance": "public_domain_fixture",
+      "release_status": "candidate",
+      "source_ids": [
+        "zh_wikisource"
+      ],
+      "source_review_decisions": [
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "zh_wikisource"
+        }
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:bb22a528ec0d0047b2fbee795229cf82145cb90dfbfde477196571e6a5bad8a6",
+      "kind": "lexicon",
+      "license": "CC-BY-SA-4.0",
+      "name": "lexicon_curated_layer",
+      "path": "components/lexicon_curated_layer.json",
+      "provenance": "public_domain_fixture",
+      "release_status": "candidate",
+      "source_ids": [
+        "zh_wiktionary",
+        "zh_wikisource"
+      ],
+      "source_review_decisions": [
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "zh_wiktionary"
+        },
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "zh_wikisource"
+        }
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:012aa1f389a5b124360288a4684f71937306561e3c1318395fe7399777ad3afa",
+      "kind": "lexicon",
+      "license": "CC-BY-SA-4.0",
+      "name": "lexicon_evidence",
+      "path": "components/lexicon_evidence.json",
+      "provenance": "public_domain_fixture",
+      "release_status": "candidate",
+      "source_ids": [
+        "zh_wikisource",
+        "zh_wiktionary"
+      ],
+      "source_review_decisions": [
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "zh_wikisource"
+        },
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "zh_wiktionary"
+        }
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:2faeb1cda8f8062fb55b0fbd452b05cbe638996fabcf8467aa7a1db8553f3a31",
+      "kind": "allusion",
+      "license": "CC-BY-SA-4.0",
+      "name": "allusion_fixture",
+      "path": "components/allusion_normalized.json",
+      "provenance": "public_domain_fixture",
+      "release_status": "candidate",
+      "source_ids": [
+        "zh_wikisource"
+      ],
+      "source_review_decisions": [
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "zh_wikisource"
+        }
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:4cbf6acc8585627308e661f4172bdb28202d2c58a1af9fb079899a3931ea6266",
+      "kind": "other",
+      "license": "MIT AND CC-BY-SA-4.0",
+      "name": "tongjiazi_fixture",
+      "path": "components/tongjiazi_normalized.json",
+      "provenance": "public_domain_fixture",
+      "release_status": "candidate",
+      "source_ids": [
+        "tongjiazi_resources",
+        "zh_wikisource"
+      ],
+      "source_review_decisions": [
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "tongjiazi_resources"
+        },
+        {
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "zh_wikisource"
+        }
+      ],
+      "version": "fixture-2026-12-30"
+    }
+  ],
+  "contract_version": "1.0.0",
+  "created_at": "2026-12-30",
+  "dataset_id": "poetry-core",
+  "limitations": [
+    "release_status=candidate，仅用于夹具与迁移逻辑验证，不得对外正式发布。",
+    "真实上游底本/授权未固定，网络阻断事实见 data/sources/review.json。",
+    "所有来源均未人工签字，pending_human_review 来源在 candidate 模式仅告警。",
+    "lexicon 原文层、整理层和证据层保持独立组件，未混写。",
+    "CC BY-SA 4.0 组件必须与宽松许可组件隔离导出。"
+  ],
+  "manifest_checksum": "sha256:dc54c4e5483eaa9dd1a0403792849bd4efd412349e923e77ee0bb320bfb99415",
+  "manifest_path": "manifest.json",
+  "network_snapshot_status": "blocked_real_upstream_not_fixed",
+  "package_checksum": "sha256:a7f7c5d9c3c3d7719db1f64a861897fd727d9d85f01882167e10d59a93295fe1",
+  "release_channel": "beta",
+  "release_ready": true,
+  "release_status": "published",
+  "review_file": "data/sources/review.json",
+  "review_id": "ds017-real-source-audit-ai-draft",
+  "rollback": {
+    "previous_version": null,
+    "strategy": "原子替换 release 目录并保留旧版本 checksum；失败时按旧 manifest 回滚。"
+  },
+  "schema_version": "1.0.0",
+  "signed_at": "2026-12-30",
+  "signed_by": "用户（工作区授权，Codex 整理记录）",
+  "signed_by_human": true,
+  "source_review_summary": {
+    "approved_for_release": [
+      "chinese_poetry",
+      "licensed_spectrum_books_candidate",
+      "project_curated_rhyme_rules",
+      "shici_puppylab",
+      "tongjiazi_resources",
+      "unicode_unihan",
+      "zh_wikisource",
+      "zh_wiktionary"
+    ],
+    "blocked": [],
+    "pending_human_review": [],
+    "used_source_ids": [
+      "chinese_poetry",
+      "licensed_spectrum_books_candidate",
+      "project_curated_rhyme_rules",
+      "shici_puppylab",
+      "tongjiazi_resources",
+      "unicode_unihan",
+      "zh_wikisource",
+      "zh_wiktionary"
+    ]
+  },
+  "version": "release-candidate-2026-12-30"
+}

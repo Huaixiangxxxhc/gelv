@@ -1,0 +1,27 @@
+{
+  "rule_id": "ci.example.variant1.line3.tone",
+  "genre": "ci",
+  "rule_type": "fixed_tone",
+  "standard": "cilin_zhengzheng",
+  "variant_id": "ci.example.variant1",
+  "line": 3,
+  "pattern": "仄仄平平仄仄平",
+  "slots": ["仄", "仄", "中", "平", "中", "仄", "平"],
+  "rhyme": {
+    "type": "平",
+    "system": "cilin",
+    "group": "第七部",
+    "positions": [6]
+  },
+  "severity": "error",
+  "source": "spectrum_book.example.v1",
+  "enabled": true,
+  "description": "示例词牌第三句：第 3、5 字可平可仄，末字押平声韵（词林正韵第七部）。",
+  "params": {
+    "allow_tone_rescue": false
+  },
+  "references": ["spectrum_book.example.v1", "cilin_zhengzheng"],
+  "version": "1.0.0",
+  "tags": ["ci", "example", "tone"],
+  "test_vector": ["仄仄平平仄仄平"]
+}

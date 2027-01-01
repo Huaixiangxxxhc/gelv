@@ -1,0 +1,176 @@
+{
+  "dataset": {
+    "fixture_only": true,
+    "id": "lexicon-open-fixture",
+    "release_allowed": false,
+    "schema_version": "1.0.0",
+    "version": "fixture-2026-12-30"
+  },
+  "layer": "curated_definition",
+  "layer_policy": {
+    "evidence_schema": "https://schemas.gelv.local/ai/evidence.schema.json",
+    "mixed_license_allowed": false,
+    "original_and_curated_separated": true,
+    "share_alike": true
+  },
+  "records": [
+    {
+      "definition": "表示同一、全部或专一。",
+      "evidence_ids": [
+        "ev_wt_4adb5cb2ab62f51f194b"
+      ],
+      "headword": "一",
+      "id": "lex_def_4adb5cb2ab62f51f194b",
+      "layer": "curated_definition",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pos": [
+        "副词"
+      ],
+      "reading": "yī",
+      "review_note": "整理释义层：本地夹具，发布前须人工复核并遵守 CC BY-SA 4.0 相同方式共享义务。",
+      "review_status": "pending",
+      "share_alike": true,
+      "source_id": "zh_wiktionary",
+      "source_version": "fixture-2026-12-30",
+      "supporting_original_evidence_ids": [
+        "ev_ws_cc883a411c2630d0381b"
+      ]
+    },
+    {
+      "definition": "数词，最小的正整数。",
+      "evidence_ids": [
+        "ev_wt_6de071242ad9d3fade6d"
+      ],
+      "headword": "一",
+      "id": "lex_def_6de071242ad9d3fade6d",
+      "layer": "curated_definition",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pos": [
+        "数词"
+      ],
+      "reading": "yī",
+      "review_note": "整理释义层：本地夹具，发布前须人工复核并遵守 CC BY-SA 4.0 相同方式共享义务。",
+      "review_status": "pending",
+      "share_alike": true,
+      "source_id": "zh_wiktionary",
+      "source_version": "fixture-2026-12-30",
+      "supporting_original_evidence_ids": [
+        "ev_ws_cc883a411c2630d0381b"
+      ]
+    },
+    {
+      "definition": "地面上由土石构成的高耸部分。",
+      "evidence_ids": [
+        "ev_wt_551ba7ae63666f9e5ca9"
+      ],
+      "headword": "山",
+      "id": "lex_def_551ba7ae63666f9e5ca9",
+      "layer": "curated_definition",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pos": [
+        "名词"
+      ],
+      "reading": "shān",
+      "review_note": "整理释义层：本地夹具，发布前须人工复核并遵守 CC BY-SA 4.0 相同方式共享义务。",
+      "review_status": "pending",
+      "share_alike": true,
+      "source_id": "zh_wiktionary",
+      "source_version": "fixture-2026-12-30",
+      "supporting_original_evidence_ids": [
+        "ev_ws_8466a0078f61eabfab7b"
+      ]
+    },
+    {
+      "definition": "白天；一昼夜。",
+      "evidence_ids": [
+        "ev_wt_99839618a3f499757ad0"
+      ],
+      "headword": "日",
+      "id": "lex_def_99839618a3f499757ad0",
+      "layer": "curated_definition",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pos": [
+        "名词"
+      ],
+      "reading": "rì",
+      "review_note": "整理释义层：本地夹具，发布前须人工复核并遵守 CC BY-SA 4.0 相同方式共享义务。",
+      "review_status": "pending",
+      "share_alike": true,
+      "source_id": "zh_wiktionary",
+      "source_version": "fixture-2026-12-30",
+      "supporting_original_evidence_ids": [
+        "ev_ws_6005663696c64e25aeec"
+      ]
+    },
+    {
+      "definition": "太阳。",
+      "evidence_ids": [
+        "ev_wt_a9794acc8a5f467bcb9c"
+      ],
+      "headword": "日",
+      "id": "lex_def_a9794acc8a5f467bcb9c",
+      "layer": "curated_definition",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pos": [
+        "名词"
+      ],
+      "reading": "rì",
+      "review_note": "整理释义层：本地夹具，发布前须人工复核并遵守 CC BY-SA 4.0 相同方式共享义务。",
+      "review_status": "pending",
+      "share_alike": true,
+      "source_id": "zh_wiktionary",
+      "source_version": "fixture-2026-12-30",
+      "supporting_original_evidence_ids": [
+        "ev_ws_6005663696c64e25aeec"
+      ]
+    },
+    {
+      "definition": "观看、探望。",
+      "evidence_ids": [
+        "ev_wt_9e54146bcce442a557b7"
+      ],
+      "headword": "看",
+      "id": "lex_def_9e54146bcce442a557b7",
+      "layer": "curated_definition",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pos": [
+        "动词"
+      ],
+      "reading": "kàn",
+      "review_note": "整理释义层：本地夹具，发布前须人工复核并遵守 CC BY-SA 4.0 相同方式共享义务。",
+      "review_status": "pending",
+      "share_alike": true,
+      "source_id": "zh_wiktionary",
+      "source_version": "fixture-2026-12-30",
+      "supporting_original_evidence_ids": []
+    },
+    {
+      "definition": "守护、看管。",
+      "evidence_ids": [
+        "ev_wt_256133438d79f46a07c9"
+      ],
+      "headword": "看",
+      "id": "lex_def_256133438d79f46a07c9",
+      "layer": "curated_definition",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pos": [
+        "动词"
+      ],
+      "reading": "kān",
+      "review_note": "整理释义层：本地夹具，发布前须人工复核并遵守 CC BY-SA 4.0 相同方式共享义务。",
+      "review_status": "pending",
+      "share_alike": true,
+      "source_id": "zh_wiktionary",
+      "source_version": "fixture-2026-12-30",
+      "supporting_original_evidence_ids": []
+    }
+  ],
+  "schema_version": "1.0.0"
+}

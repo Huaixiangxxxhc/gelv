@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "request_id": "req_20261230_0001",
+  "call_id": "call_spectra_001",
+  "tool": "spectra",
+  "arguments": {
+    "query": "忆江南",
+    "genre": "ci",
+    "include_variants": true,
+    "limit": 5
+  },
+  "network_consent": false,
+  "timeout_ms": 3000,
+  "max_results": 5,
+  "trace_id": "trace_ai_contract_example",
+  "client_context": {
+    "app_version": "0.1.0",
+    "locale": "zh-CN",
+    "platform": "windows"
+  }
+}

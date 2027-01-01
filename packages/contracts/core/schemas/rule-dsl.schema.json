@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/core/rule-dsl.schema.json",
+  "title": "格律规则 DSL",
+  "description": "版本化规则描述：由规则引擎编译执行，所有规则都必须带 rule_id、文体、规则类型、严重级别与来源。",
+  "type": "object",
+  "required": ["rule_id", "genre", "rule_type", "severity", "source"],
+  "properties": {
+    "rule_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]{2,}$",
+      "description": "全局唯一规则编号，例如 ci.example.variant1.line3.tone"
+    },
+    "genre": {
+      "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/genre"
+    },
+    "rule_type": {
+      "type": "string",
+      "enum": [
+        "fixed_tone",
+        "flexible_tone",
+        "rhyme",
+        "rhyme_switch",
+        "rhyme_echo",
+        "line_count",
+        "char_count",
+        "caesura",
+        "parallelism",
+        "repetition",
+        "leading_char",
+        "padding_char",
+        "tone_rescue",
+        "adhesion",
+        "opposition",
+        "couplet_relation",
+        "other"
+      ],
+      "description": "规则类型：fixed_tone=固定平仄，flexible_tone=可平可仄，rhyme=押韵，rhyme_switch=换韵，rhyme_echo=叶韵，line_count=句数，char_count=字数，caesura=句读，parallelism=对仗要求，repetition=叠字叠句，leading_char=领字，padding_char=衬字，tone_rescue=拗救，adhesion=粘，opposition=对，couplet_relation=联句平仄关系，other=其他"
+    },
+    "standard": {
+      "type": "string",
+      "description": "标准配置或韵书体系，如 ping_shui_106"
+    },
+    "variant_id": {
+      "type": "string",
+      "description": "所属格体/谱体 id"
+    },
+    "line": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "句序号（从 1 开始）；省略表示整篇规则"
+    },
+    "pattern": {
+      "type": "string",
+      "pattern": "^[平仄中入?]+$",
+      "description": "平仄模板字符串，如 仄仄平平仄仄平"
+    },
+    "slots": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/tone"
+      },
+      "description": "逐字槽位数组，与 pattern 等长"
+    },
+    "rhyme": {
+      "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/rhymeSpec"
+    },
+    "severity": {
+      "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/severity"
+    },
+    "source": {
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        { "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/sourceRef" }
+      ],
+      "description": "依据来源：source_id 字符串或来源引用对象"
+    },
+    "enabled": {
+      "type": "boolean",
+      "default": true,
+      "description": "规则是否启用"
+    },
+    "description": {
+      "type": "string",
+      "description": "规则的中文说明"
+    },
+    "params": {
+      "type": "object",
+      "description": "规则参数对象，随 rule_type 不同而异（如押韵位置、对仗要求、领字列表）",
+      "additionalProperties": true
+    },
+    "references": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "依据的谱书/韵书版本引用列表"
+    },
+    "version": {
+      "type": "string",
+      "description": "规则版本号"
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "便于检索的标签"
+    },
+    "test_vector": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "可选用例文本，用于引擎回归测试"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,45 @@
+{
+  "commit": "d1cc97cac64b9d4b2aafc1e3409b1a7102642496",
+  "counts": {
+    "input_rows": 2268,
+    "invalid_or_unparsed_rows": 27,
+    "tune_count": 806,
+    "valid_rows": 2241,
+    "variants_with_rhyme": 2104
+  },
+  "inspected_files": [
+    {
+      "path": "data/cipai_with_statistics_qdcp.csv",
+      "rows": 2268,
+      "sha256": "8cbb22d0851a2ad466d241bfb15682115399f97ccbe3bdc9b46aaf868c4ed214"
+    },
+    {
+      "path": "data/yunjiao.csv",
+      "sha256": "054c5d5a042b5e1aaa1d7e90eb07ea52d46fad70361a4ae4d78b483b5fa3eb64"
+    },
+    {
+      "path": "data/tone_patterns_all_pages.csv",
+      "reason": "文件只有韵律列，无词牌键，不能与主表可靠关联。",
+      "sha256": "c6e1d6718c8160d10ffbc77b8b127c17b4cb99e1642e7317a6ad08c8e757d3ad",
+      "status": "inspected_not_joined"
+    },
+    {
+      "path": "data/词林正韵.json",
+      "sha256": "6e153dab5ff8d1cc05bd2fe03989cdfa6479819297756625eeca39430c42bee3",
+      "status": "inspected_not_used_for_spectrum"
+    },
+    {
+      "path": "data/中华新韵.json",
+      "sha256": "1b9a3f9422aaa59f1e86e6b153e3b38ea32b63c3c1e2fa520c3af70040f3182d",
+      "status": "inspected_not_used_for_spectrum"
+    }
+  ],
+  "limitations": [
+    "CSV 无独立分部/双调字段，所有谱式 sections 暂置 1。",
+    "韵脚按 (词牌名, 作者) 与原 CSV 行匹配，不按词牌名猜测合并。",
+    "README 声明 MIT，但仓库无独立 LICENSE 文件；本导入不使用百度百科介绍。"
+  ],
+  "schema_version": "1.0.0",
+  "selection_rule": "解析 cipai_with_statistics_qdcp.csv 中 韵律 与 分段字数 一致的有效行；全部 806 个词牌、2241 条有效谱式均输出；无法解析/不一致行跳过。",
+  "source_id": "chinese_poetry_analyzer"
+}

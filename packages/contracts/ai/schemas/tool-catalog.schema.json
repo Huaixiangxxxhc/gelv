@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/ai/tool-catalog.schema.json",
+  "title": "AI 工具清单",
+  "description": "版本化工具目录，必须覆盖 validate、spectra、reverse_match、lexicon、allusion 和 web_search。",
+  "type": "object",
+  "required": ["schema_version", "catalog_version", "defaults", "tools"],
+  "properties": {
+    "schema_version": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/schemaVersion"
+    },
+    "catalog_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "defaults": {
+      "type": "object",
+      "required": [
+        "timeout_ms",
+        "max_results",
+        "max_quote_chars",
+        "network_consent_default",
+        "unknown_tool_policy",
+        "credential_policy"
+      ],
+      "properties": {
+        "timeout_ms": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 30000
+        },
+        "max_results": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "max_quote_chars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1200
+        },
+        "network_consent_default": {
+          "const": false
+        },
+        "unknown_tool_policy": {
+          "const": "reject"
+        },
+        "credential_policy": {
+          "const": "never_in_payload"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tools": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "$ref": "https://schemas.gelv.local/ai/tool-definition.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "contains": {
+        "type": "object",
+        "required": ["name"],
+        "properties": { "name": { "const": "validate" } }
+      },
+      "minContains": 1,
+      "maxContains": 1
+    },
+    {
+      "contains": {
+        "type": "object",
+        "required": ["name"],
+        "properties": { "name": { "const": "spectra" } }
+      },
+      "minContains": 1,
+      "maxContains": 1
+    },
+    {
+      "contains": {
+        "type": "object",
+        "required": ["name"],
+        "properties": { "name": { "const": "reverse_match" } }
+      },
+      "minContains": 1,
+      "maxContains": 1
+    },
+    {
+      "contains": {
+        "type": "object",
+        "required": ["name"],
+        "properties": { "name": { "const": "lexicon" } }
+      },
+      "minContains": 1,
+      "maxContains": 1
+    },
+    {
+      "contains": {
+        "type": "object",
+        "required": ["name"],
+        "properties": { "name": { "const": "allusion" } }
+      },
+      "minContains": 1,
+      "maxContains": 1
+    },
+    {
+      "contains": {
+        "type": "object",
+        "required": ["name"],
+        "properties": { "name": { "const": "web_search" } }
+      },
+      "minContains": 1,
+      "maxContains": 1
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dataset_id": "poetry-core",
+  "dataset_version": "release-candidate-2026-12-30",
+  "generated_by": "DSH-AI-draft",
+  "records": [
+    {
+      "dataset_id": "poetry-core",
+      "dataset_version": "release-candidate-2026-12-30",
+      "evidence": [],
+      "history": [],
+      "license": "CC-BY-SA-4.0",
+      "note": "machine-assisted draft; awaiting two human reviewers",
+      "provenance": "public_domain_fixture",
+      "record_id": "poetry-core:release-candidate-2026-12-30:component:allusion_fixture",
+      "reviewed_at": null,
+      "reviewers": [],
+      "signoff": null,
+      "source_ids": [
+        "zh_wikisource"
+      ],
+      "status": "pending_review",
+      "target_checksum": "sha256:2faeb1cda8f8062fb55b0fbd452b05cbe638996fabcf8467aa7a1db8553f3a31",
+      "target_id": "allusion_fixture",
+      "target_path": "components/allusion_normalized.json",
+      "target_type": "release_component"
+    },
+    {
+      "dataset_id": "poetry-core",
+      "dataset_version": "release-candidate-2026-12-30",
+      "evidence": [],
+      "history": [],
+      "license": "Unicode-3.0",
+      "note": "machine-assisted draft; awaiting two human reviewers",
+      "provenance": "project_fixture",
+      "record_id": "poetry-core:release-candidate-2026-12-30:component:chars_unihan_fixture",
+      "reviewed_at": null,
+      "reviewers": [],
+      "signoff": null,
+      "source_ids": [
+        "unicode_unihan"
+      ],
+      "status": "pending_review",
+      "target_checksum": "sha256:17e987538f1b10e49019ee843738f68b1a25e83e88d86fb712e8467d349439e2",
+      "target_id": "chars_unihan_fixture",
+      "target_path": "components/chars_unihan.json",
+      "target_type": "release_component"
+    },
+    {
+      "dataset_id": "poetry-core",
+      "dataset_version": "release-candidate-2026-12-30",
+      "evidence": [],
+      "history": [],
+      "license": "public-domain-fixture",
+      "note": "machine-assisted draft; awaiting two human reviewers",
+      "provenance": "public_domain_fixture",
+      "record_id": "poetry-core:release-candidate-2026-12-30:component:ci_spectrum_fixture",
+      "reviewed_at": null,
+      "reviewers": [],
+      "signoff": null,
+      "source_ids": [
+        "licensed_spectrum_books_candidate"
+      ],
+      "status": "pending_review",
+      "target_checksum": "sha256:7d66b3445a2c63129c6221b5bbd5e3c45cc7b7e951babd0f994d4518d21d2630",
+      "target_id": "ci_spectrum_fixture",
+      "target_path": "components/spectrum_ci_fixture.json",
+      "target_type": "release_component"
+    },
+    {
+      "dataset_id": "poetry-core",
+      "dataset_version": "release-candidate-2026-12-30",
+      "evidence": [],
+      "history": [],
+      "license": "CC-BY-SA-4.0",
+      "note": "machine-assisted draft; awaiting two human reviewers",
+      "provenance": "public_domain_fixture",
+      "record_id": "poetry-core:release-candidate-2026-12-30:component:lexicon_curated_layer",
+      "reviewed_at": null,
+      "reviewers": [],
+      "signoff": null,
+      "source_ids": [
+        "zh_wikisource",
+        "zh_wiktionary"
+      ],
+      "status": "pending_review",
+      "target_checksum": "sha256:bb22a528ec0d0047b2fbee795229cf82145cb90dfbfde477196571e6a5bad8a6",
+      "target_id": "lexicon_curated_layer",
+      "target_path": "components/lexicon_curated_layer.json",
+      "target_type": "release_component"
+    },
+    {
+      "dataset_id": "poetry-core",
+      "dataset_version": "release-candidate-2026-12-30",
+      "evidence": [],
+      "history": [],
+      "license": "CC-BY-SA-4.0",
+      "note": "machine-assisted draft; awaiting two human reviewers",
+      "provenance": "public_domain_fixture",
+      "record_id": "poetry-core:release-candidate-2026-12-30:component:lexicon_evidence",
+      "reviewed_at": null,
+      "reviewers": [],
+      "signoff": null,
+      "source_ids": [
+        "zh_wikisource",
+        "zh_wiktionary"
+      ],
+      "status": "pending_review",
+      "target_checksum": "sha256:012aa1f389a5b124360288a4684f71937306561e3c1318395fe7399777ad3afa",
+      "target_id": "lexicon_evidence",
+      "target_path": "components/lexicon_evidence.json",
+      "target_type": "release_component"
+    },
+    {
+      "dataset_id": "poetry-core",
+      "dataset_version": "release-candidate-2026-12-30",
+      "evidence": [],
+      "history": [],
+      "license": "CC-BY-SA-4.0",
+      "note": "machine-assisted draft; awaiting two human reviewers",
+      "provenance": "public_domain_fixture",
+      "record_id": "poetry-core:release-candidate-2026-12-30:component:lexicon_original_layer",
+      "reviewed_at": null,
+      "reviewers": [],
+      "signoff": null,
+      "source_ids": [
+        "zh_wikisource"
+      ],
+      "status": "pending_review",
+      "target_checksum": "sha256:a1245956d164b76de1136b2cdbc19eb38dc5cea7a13e92b7949c37deed6700b7",
+      "target_id": "lexicon_original_layer",
+      "target_path": "components/lexicon_original_layer.json",
+      "target_type": "release_component"
+    },
+    {
+      "dataset_id": "poetry-core",
+      "dataset_version": "release-candidate-2026-12-30",
+      "evidence": [],
+      "history": [],
+      "license": "Apache-2.0 AND MIT",
+      "note": "machine-assisted draft; awaiting two human reviewers",
+      "provenance": "public_domain_fixture",
+      "record_id": "poetry-core:release-candidate-2026-12-30:component:poetry_fixture",
+      "reviewed_at": null,
+      "reviewers": [],
+      "signoff": null,
+      "source_ids": [
+        "chinese_poetry",
+        "shici_puppylab"
+      ],
+      "status": "pending_review",
+      "target_checksum": "sha256:79bff9f5c2ca82be67ac9587b3e88303cccdfbf2134606da69ba3c7df5ccda6e",
+      "target_id": "poetry_fixture",
+      "target_path": "components/poetry_normalized.json",
+      "target_type": "release_component"
+    },
+    {
+      "dataset_id": "poetry-core",
+      "dataset_version": "release-candidate-2026-12-30",
+      "evidence": [],
+      "history": [],
+      "license": "project-fixture",
+      "note": "machine-assisted draft; awaiting two human reviewers",
+      "provenance": "project_fixture",
+      "record_id": "poetry-core:release-candidate-2026-12-30:component:rhyme_ping_shui_106",
+      "reviewed_at": null,
+      "reviewers": [],
+      "signoff": null,
+      "source_ids": [
+        "project_curated_rhyme_rules"
+      ],
+      "status": "pending_review",
+      "target_checksum": "sha256:d81ec214f31b9ffe7ddd4904c5ff40327c7b7390aa2c9a0cbbfe88ff57da4877",
+      "target_id": "rhyme_ping_shui_106",
+      "target_path": "components/rhyme_ping_shui_106.json",
+      "target_type": "release_component"
+    },
+    {
+      "dataset_id": "poetry-core",
+      "dataset_version": "release-candidate-2026-12-30",
+      "evidence": [],
+      "history": [],
+      "license": "MIT AND CC-BY-SA-4.0",
+      "note": "machine-assisted draft; awaiting two human reviewers",
+      "provenance": "public_domain_fixture",
+      "record_id": "poetry-core:release-candidate-2026-12-30:component:tongjiazi_fixture",
+      "reviewed_at": null,
+      "reviewers": [],
+      "signoff": null,
+      "source_ids": [
+        "tongjiazi_resources",
+        "zh_wikisource"
+      ],
+      "status": "pending_review",
+      "target_checksum": "sha256:4cbf6acc8585627308e661f4172bdb28202d2c58a1af9fb079899a3931ea6266",
+      "target_id": "tongjiazi_fixture",
+      "target_path": "components/tongjiazi_normalized.json",
+      "target_type": "release_component"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "signed_by_human": false
+}

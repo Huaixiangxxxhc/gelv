@@ -1,0 +1,112 @@
+{
+  "dataset": {
+    "fixture_only": true,
+    "id": "allusion-tongjiazi-fixture",
+    "release_allowed": false,
+    "schema_version": "1.0.0",
+    "version": "fixture-2026-12-30"
+  },
+  "gate_report": {
+    "allowed_fixture_source_ids": [
+      "tongjiazi_resources",
+      "zh_wikisource"
+    ],
+    "path": "data/fixtures/allusion/allusion_gate_report.json",
+    "sha256": "10f9559d038d8cc275a6b7110356dc46c53ba2442b5f3961859081ec32bbc9d4",
+    "summary": {
+      "allowed_candidate_count": 2,
+      "candidate_count": 3,
+      "denied_candidate_count": 1,
+      "denied_data_entry_count": 19,
+      "eligible_data_entry_count": 9,
+      "registry_data_entry_count": 28
+    }
+  },
+  "inputs": [
+    {
+      "bytes": 2228,
+      "path": "data/fixtures/allusion/allusion_fixture.json",
+      "role": "allusion_fixture",
+      "sha256": "8df2e6785d3372b746ce7691f2abb09e79bd50af363c3b239da330f580fa824c"
+    },
+    {
+      "bytes": 2897,
+      "path": "data/fixtures/allusion/tongjiazi_fixture.json",
+      "role": "tongjiazi_fixture",
+      "sha256": "91aaeaa81efeac1225f28516b9a0c41819af831fa3cb8e92674a359f9e93b840"
+    }
+  ],
+  "license_isolation": {
+    "book_citation_license": "CC-BY-SA-4.0",
+    "mixed_export_allowed": false,
+    "rule": "MIT 通假关系与 CC BY-SA 书证分别记录来源和许可证，不得混写为单一无限制数据。",
+    "share_alike_layer_isolated": true,
+    "tongjiazi_metadata_license": "MIT"
+  },
+  "limitations": [
+    "本地夹具只使用公有领域短句和自拟通假关系，不代表真实 Upstream 快照。",
+    "allusion_resource_database 已被门禁拒绝，未进入任何夹具、证据或输出。",
+    "所有记录为 pending 且 confidence 为 null 或保留字段，未经专家复核。",
+    "通假字关系使用 MIT，书证使用 CC BY-SA 4.0，两者导出时须隔离。"
+  ],
+  "outputs": [
+    {
+      "bytes": 17055,
+      "path": "data/fixtures/allusion/allusion_gate_report.json",
+      "record_count": 3,
+      "role": "source_gate_report",
+      "sha256": "10f9559d038d8cc275a6b7110356dc46c53ba2442b5f3961859081ec32bbc9d4"
+    },
+    {
+      "bytes": 3971,
+      "path": "data/fixtures/allusion/allusion_normalized.json",
+      "record_count": 2,
+      "role": "allusion_records",
+      "sha256": "2faeb1cda8f8062fb55b0fbd452b05cbe638996fabcf8467aa7a1db8553f3a31"
+    },
+    {
+      "bytes": 4718,
+      "path": "data/fixtures/allusion/tongjiazi_normalized.json",
+      "record_count": 3,
+      "role": "tongjiazi_records",
+      "sha256": "4cbf6acc8585627308e661f4172bdb28202d2c58a1af9fb079899a3931ea6266"
+    },
+    {
+      "bytes": 7090,
+      "path": "data/fixtures/allusion/allusion_tongjiazi_evidence.json",
+      "record_count": 8,
+      "role": "evidence_records",
+      "sha256": "802b379263a840411c608b588bc0c3cbcab0f51ffb0f72ca673aad9087990751"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "fixture_release_allowed": false,
+      "gate_decision": "allowed_with_conditions",
+      "license": "MIT",
+      "license_url": "https://spdx.org/licenses/MIT.html",
+      "name": "通假字资源库",
+      "registry_review_status": "conditionally_approved",
+      "share_alike": false,
+      "source_id": "tongjiazi_resources",
+      "url": "https://github.com/frederick-wang/tongjiazi-resources"
+    },
+    {
+      "fixture_release_allowed": false,
+      "gate_decision": "allowed_with_conditions",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "中文维基文库",
+      "registry_review_status": "conditionally_approved",
+      "share_alike": true,
+      "source_id": "zh_wikisource",
+      "url": "https://zh.wikisource.org/"
+    }
+  ],
+  "stats": {
+    "allusion_records": 2,
+    "evidence_records": 8,
+    "tongjiazi_records": 3
+  }
+}

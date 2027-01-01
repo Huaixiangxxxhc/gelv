@@ -1,0 +1,43 @@
+name: gelv_mobile
+description: 中国诗词格律智能校验工具跨平台客户端
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.13.0 <4.0.0"
+  flutter: ">=3.47.0"
+
+dependencies:
+  file_selector: ^1.1.0
+  ffi: ^2.2.0
+  flutter:
+    sdk: flutter
+  gelv_secure_store:
+    path: ../../packages/secure-store
+  share_plus: ^13.3.1
+  material_ui: ^1.14.0
+  path_provider: ^2.1.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/mock/validation-report.pass.json
+    - assets/mock/validation-report.fail.json
+    - assets/mock/validation-report.pending.json
+    - assets/mock/engine/
+    - assets/mock/ci_spectrum.json
+    - assets/mock/rhyme_ping_shui_106.json
+    - assets/mock/reverse_match_samples.json
+    - assets/mock/index/
+    - assets/mock/ai/
+    - assets/mock/packages/
+    - assets/data/poetry_datapack.json
+    - assets/data/spectrum_bundled.json.gz
+    - assets/data/rhyme_bundled.json.gz
+    - assets/data/reverse_match_samples.json
+    - assets/data/opencc_bundled.json.gz
+    - assets/config/feature_matrix.json

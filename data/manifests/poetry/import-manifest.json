@@ -1,0 +1,87 @@
+{
+  "cross_source_work_groups": [
+    {
+      "source_ids": [
+        "chinese_poetry",
+        "shici_puppylab"
+      ],
+      "work_id": "work_33a9418d28fca58bade9"
+    },
+    {
+      "source_ids": [
+        "chinese_poetry",
+        "shici_puppylab"
+      ],
+      "work_id": "work_d824853a900403d7160c"
+    }
+  ],
+  "dataset": {
+    "dataset_id": "poetry-local-fixtures",
+    "dataset_version": "fixture-2026-12-29",
+    "description": "DS-002 本地格式夹具规范化结果，用于验证字段、稳定 ID 和可重复构建。",
+    "fixture_only": true,
+    "release_allowed": false,
+    "release_note": "仅含模拟输入与公有领域示例，不包含真实上游抓取结果，禁止发布。"
+  },
+  "generator": {
+    "network_access": false,
+    "runtime": "Python standard library only",
+    "tool": "tools/import/poetry/build_fixture_dataset.py"
+  },
+  "id_policy": {
+    "id": "poem_<20 hex>，由 source_id 与 source_item_id 的 SHA-256 稳定生成",
+    "ordering": "按 source_id、source_item_id、id 排序",
+    "text_normalization": "NFC、CRLF/CR 转 LF、去除行尾空白与首尾换行，不改动字词和标点",
+    "work_id": "work_<20 hex>，由朝代、作者、篇名与忽略换行后的规范化原文的 SHA-256 稳定生成"
+  },
+  "inputs": [
+    {
+      "fixture_only": true,
+      "path": "data/fixtures/poetry/shici_puppylab/fixture_snapshot.json",
+      "record_count": 2,
+      "sha256": "2e1e287784cb242c3eeaa7310af586719b541e0a0adb9cf6aff54055102d03ba",
+      "source_id": "shici_puppylab",
+      "version": "fixture-2026-12-29"
+    },
+    {
+      "fixture_only": true,
+      "path": "data/fixtures/poetry/chinese_poetry/fixture_snapshot.json",
+      "record_count": 2,
+      "sha256": "78383b4654f5ac3d47037f2fb549f64590db0f68a9d7024e921d66c0c8c3e9f8",
+      "source_id": "chinese_poetry",
+      "version": "fixture-2026-12-29"
+    }
+  ],
+  "outputs": [
+    {
+      "bytes": 4269,
+      "path": "data/manifests/poetry/normalized-works.json",
+      "record_count": 4,
+      "sha256": "79bff9f5c2ca82be67ac9587b3e88303cccdfbf2134606da69ba3c7df5ccda6e",
+      "unique_work_count": 2
+    }
+  ],
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "fixture_release_allowed": false,
+      "license_id": "Apache-2.0",
+      "license_status": "clear",
+      "record_count": 2,
+      "registry_release_allowed": true,
+      "registry_snapshot_commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+      "source_id": "shici_puppylab",
+      "version": "fixture-2026-12-29"
+    },
+    {
+      "fixture_release_allowed": false,
+      "license_id": "MIT",
+      "license_status": "clear",
+      "record_count": 2,
+      "registry_release_allowed": true,
+      "registry_snapshot_commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+      "source_id": "chinese_poetry",
+      "version": "fixture-2026-12-29"
+    }
+  ]
+}

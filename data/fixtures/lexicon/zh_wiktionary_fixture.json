@@ -1,0 +1,88 @@
+{
+  "fixture_only": true,
+  "fixture_notice": "DS-004 本地格式夹具：自拟释义与结构，不是中文维基词典真实词条，禁止发布。",
+  "snapshot": {
+    "source_id": "zh_wiktionary",
+    "version": "fixture-2026-12-30",
+    "license_id": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved_at": "2026-12-30T10:05:00Z",
+    "author": "中文维基词典贡献者（测试夹具）"
+  },
+  "entries": [
+    {
+      "page_id": "fixture-wiktionary-yi",
+      "headword": "一",
+      "revision": "oldid-fixture-wiktionary-yi-001",
+      "url": "https://zh.wiktionary.org/wiki/Fixture_Yi",
+      "senses": [
+        {
+          "sense_id": "yi-numeral",
+          "reading": "yī",
+          "pos": ["数词"],
+          "definition": "数词，最小的正整数。"
+        },
+        {
+          "sense_id": "yi-adverb",
+          "reading": "yī",
+          "pos": ["副词"],
+          "definition": "表示同一、全部或专一。"
+        }
+      ]
+    },
+    {
+      "page_id": "fixture-wiktionary-ri",
+      "headword": "日",
+      "revision": "oldid-fixture-wiktionary-ri-001",
+      "url": "https://zh.wiktionary.org/wiki/Fixture_Ri",
+      "senses": [
+        {
+          "sense_id": "ri-sun",
+          "reading": "rì",
+          "pos": ["名词"],
+          "definition": "太阳。"
+        },
+        {
+          "sense_id": "ri-day",
+          "reading": "rì",
+          "pos": ["名词"],
+          "definition": "白天；一昼夜。"
+        }
+      ]
+    },
+    {
+      "page_id": "fixture-wiktionary-shan",
+      "headword": "山",
+      "revision": "oldid-fixture-wiktionary-shan-001",
+      "url": "https://zh.wiktionary.org/wiki/Fixture_Shan",
+      "senses": [
+        {
+          "sense_id": "shan-mountain",
+          "reading": "shān",
+          "pos": ["名词"],
+          "definition": "地面上由土石构成的高耸部分。"
+        }
+      ]
+    },
+    {
+      "page_id": "fixture-wiktionary-kan",
+      "headword": "看",
+      "revision": "oldid-fixture-wiktionary-kan-001",
+      "url": "https://zh.wiktionary.org/wiki/Fixture_Kan",
+      "senses": [
+        {
+          "sense_id": "kan-guard",
+          "reading": "kān",
+          "pos": ["动词"],
+          "definition": "守护、看管。"
+        },
+        {
+          "sense_id": "kan-look",
+          "reading": "kàn",
+          "pos": ["动词"],
+          "definition": "观看、探望。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/ai/tool-result-success.schema.json",
+  "title": "AI 工具成功结果信封",
+  "description": "成功工具调用必须返回结构化 result、证据列表、提示注入隔离策略和调用元数据。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "request_id",
+    "status",
+    "tool",
+    "result",
+    "evidence",
+    "prompt_isolation",
+    "meta"
+  ],
+  "properties": {
+    "schema_version": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/schemaVersion"
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "const": "success"
+    },
+    "tool": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/toolName"
+    },
+    "result": {
+      "type": "object",
+      "description": "由对应工具 output_schema 约束的结构化结果"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/evidence"
+      }
+    },
+    "prompt_isolation": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/promptIsolation"
+    },
+    "meta": {
+      "type": "object",
+      "required": ["duration_ms", "truncated"],
+      "properties": {
+        "duration_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "truncated": {
+          "type": "boolean"
+        },
+        "total_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "dataset_version": {
+          "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/datasetRef"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": { "tool": { "const": "web_search" } },
+        "required": ["tool"]
+      },
+      "then": {
+        "properties": {
+          "result": {
+            "type": "object",
+            "required": [
+              "results",
+              "untrusted_external",
+              "instruction_isolation"
+            ],
+            "properties": {
+              "results": {
+                "type": "array"
+              },
+              "untrusted_external": {
+                "const": true
+              },
+              "instruction_isolation": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

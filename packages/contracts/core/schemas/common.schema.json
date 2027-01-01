@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/core/common.schema.json",
+  "title": "核心契约公共定义",
+  "description": "被规则 DSL、校验报告、谱体、字音与数据集版本 schema 复用的公共枚举与对象。",
+  "$defs": {
+    "severity": {
+      "type": "string",
+      "enum": ["error", "warning", "info"],
+      "description": "问题严重级别：error=不合律或阻断性错误，warning=可疑或建议复核，info=说明性提示"
+    },
+    "validationStatus": {
+      "type": "string",
+      "enum": ["pass", "fail", "pending"],
+      "description": "校验结论：pass=通过（成功），fail=不通过（失败），pending=待确认（存在读音歧义或候选冲突）"
+    },
+    "tone": {
+      "type": "string",
+      "enum": ["平", "仄", "中", "入", "?"],
+      "description": "平仄符号：平=平声，仄=仄声，中=可平可仄，入=入声（仄类），?=未定"
+    },
+    "genre": {
+      "type": "string",
+      "enum": ["shi", "ci", "qu", "duilian", "auto"],
+      "description": "文体：shi=近体诗，ci=词，qu=曲，duilian=对联，auto=自动识别"
+    },
+    "profile": {
+      "type": "string",
+      "enum": ["strict", "loose"],
+      "description": "校验严格度：strict=严格（按正格判定），loose=宽松（允许拗救与可平可仄的放宽）"
+    },
+    "reviewStatus": {
+      "type": "string",
+      "enum": ["approved", "pending", "rejected", "quarantined"],
+      "description": "数据审核状态：approved=审核通过，pending=待审核，rejected=审核不通过，quarantined=隔离且禁止发布"
+    },
+    "licenseStatus": {
+      "type": "string",
+      "enum": ["cleared", "pending", "unknown", "forbidden"],
+      "description": "许可状态：cleared=许可明确可发布，pending=待核实，unknown=许可不明，forbidden=禁止使用"
+    },
+    "sourceRef": {
+      "type": "object",
+      "description": "可追溯的来源引用，对应数据源登记表中的 source_id。",
+      "required": ["source_id"],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "数据源登记表中的唯一 id"
+        },
+        "title": {
+          "type": "string",
+          "description": "来源标题，如谱书、韵书或作品集名称"
+        },
+        "version": {
+          "type": "string",
+          "description": "来源版本号、发布日期或 commit"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "来源 URL"
+        },
+        "license": {
+          "type": "string",
+          "description": "许可证标识，如 Apache-2.0、public-domain"
+        },
+        "snapshot": {
+          "type": "string",
+          "description": "原始快照摘要或 commit hash"
+        }
+      },
+      "additionalProperties": false
+    },
+    "datasetRef": {
+      "type": "object",
+      "description": "数据集版本引用；每份报告都必须写入，以保证结果可复现。",
+      "required": ["id", "version"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "数据集 id，如 poetry-core"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "数据集版本号（日期化或语义化）"
+        },
+        "schema_version": {
+          "type": "string",
+          "description": "数据契约版本"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "description": "数据包校验和，格式 sha256:<64 位小写十六进制>"
+        }
+      },
+      "additionalProperties": false
+    },
+    "rhymeSpec": {
+      "type": "object",
+      "description": "押韵约束说明。",
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["平", "仄", "换韵", "叶韵"],
+          "description": "韵情：平韵、仄韵、换韵或叶韵"
+        },
+        "system": {
+          "type": "string",
+          "description": "韵书体系 id，如 ping_shui_106"
+        },
+        "group": {
+          "type": "string",
+          "description": "韵部名称，如 下平十一尤"
+        },
+        "positions": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 0 },
+          "description": "韵脚在句中的字索引（从 0 开始）"
+        }
+      },
+      "additionalProperties": false
+    },
+    "charRef": {
+      "type": "object",
+      "description": "句、字坐标。",
+      "required": ["line", "char_index"],
+      "properties": {
+        "line": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "句序号（从 1 开始）"
+        },
+        "char_index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "字索引（从 0 开始）"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

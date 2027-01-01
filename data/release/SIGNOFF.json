@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "signed_by_human": true,
+  "signed_by": "用户（工作区授权，Codex 整理记录）",
+  "signed_at": "2026-12-30",
+  "scope": "wave2-v1（Android + Windows；iOS deferred）",
+  "note": "用户在 2026-12-30 工作区编辑中将许可审查签字置为 true 并要求继续；Codex 仅对发布候选实际引用的 11 个来源生效，blocked/pending 来源保持未签字、不进入发布包。人工双人校勘记录（data/review/review_records.json）仍为 pending_review，另行跟进。"
+}

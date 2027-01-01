@@ -1,0 +1,118 @@
+{
+  "dataset": {
+    "fixture_only": true,
+    "id": "allusion-tongjiazi-fixture",
+    "release_allowed": false,
+    "schema_version": "1.0.0",
+    "version": "fixture-2026-12-30"
+  },
+  "record_type": "allusion",
+  "records": [
+    {
+      "aliases": [
+        "望梅解渴"
+      ],
+      "allusion_fact": "曹操行军途中以“前有梅林”激励口渴士卒继续前进。",
+      "allusion_source": {
+        "author": "刘义庆",
+        "chapter": "假谲",
+        "dynasty": "南朝宋",
+        "evidence_id": "ev_all_a5bac3ce31dc8c36b4e3",
+        "license": "CC-BY-SA-4.0",
+        "source_id": "zh_wikisource",
+        "text": "魏武行役，失汲道，军皆渴，乃令曰：‘前有大梅林，饶子，甘酸可以解渴。’士卒闻之，口皆出水，乘此得及前源。",
+        "version": "oldid-fixture-shishuo-wangmei-001",
+        "work": "世说新语"
+      },
+      "citations": [
+        {
+          "author": "刘义庆",
+          "chapter": "假谲",
+          "dynasty": "南朝宋",
+          "evidence_id": "ev_all_a5bac3ce31dc8c36b4e3",
+          "license": "CC-BY-SA-4.0",
+          "quote": "魏武行役，失汲道，军皆渴，乃令曰：‘前有大梅林，饶子，甘酸可以解渴。’士卒闻之，口皆出水，乘此得及前源。",
+          "source_id": "zh_wikisource",
+          "version": "oldid-fixture-shishuo-wangmei-001",
+          "work": "世说新语"
+        }
+      ],
+      "confidence": null,
+      "definition": "比喻用空想或幻想安慰自己。",
+      "evidence_ids": [
+        "ev_all_a5bac3ce31dc8c36b4e3"
+      ],
+      "fixture_only": true,
+      "headword": "望梅止渴",
+      "id": "all_a5bac3ce31dc8c36b4e3",
+      "kind": "allusion",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "persons": [
+        "曹操"
+      ],
+      "places": [
+        "梅林",
+        "行军途中"
+      ],
+      "release_allowed": false,
+      "review_status": "pending",
+      "share_alike": true,
+      "source_id": "zh_wikisource",
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "aliases": [
+        "沉舟破釜"
+      ],
+      "allusion_fact": "项羽渡河后沉船破釜，向士卒表示决一死战的决心。",
+      "allusion_source": {
+        "author": "司马迁",
+        "chapter": "项羽本纪",
+        "dynasty": "西汉",
+        "evidence_id": "ev_all_1ef0b93d147930e5a807",
+        "license": "CC-BY-SA-4.0",
+        "source_id": "zh_wikisource",
+        "text": "项羽乃悉引兵渡河，皆沉船，破釜甑，烧庐舍，持三日粮，以示士卒必死，无一还心。",
+        "version": "oldid-fixture-shiji-pofuchenzhou-001",
+        "work": "史记"
+      },
+      "citations": [
+        {
+          "author": "司马迁",
+          "chapter": "项羽本纪",
+          "dynasty": "西汉",
+          "evidence_id": "ev_all_1ef0b93d147930e5a807",
+          "license": "CC-BY-SA-4.0",
+          "quote": "项羽乃悉引兵渡河，皆沉船，破釜甑，烧庐舍，持三日粮，以示士卒必死，无一还心。",
+          "source_id": "zh_wikisource",
+          "version": "oldid-fixture-shiji-pofuchenzhou-001",
+          "work": "史记"
+        }
+      ],
+      "confidence": null,
+      "definition": "比喻下定决心，不顾一切干到底。",
+      "evidence_ids": [
+        "ev_all_1ef0b93d147930e5a807"
+      ],
+      "fixture_only": true,
+      "headword": "破釜沉舟",
+      "id": "all_1ef0b93d147930e5a807",
+      "kind": "allusion",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "persons": [
+        "项羽"
+      ],
+      "places": [
+        "渡河处"
+      ],
+      "release_allowed": false,
+      "review_status": "pending",
+      "share_alike": true,
+      "source_id": "zh_wikisource",
+      "version": "fixture-2026-12-30"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

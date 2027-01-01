@@ -1,0 +1,24 @@
+{
+  "evidence_id": "ev_web_external_001",
+  "source_id": "zh_wikisource",
+  "title": "鹿柴（测试摘录）",
+  "author": "王维（测试摘录）",
+  "version": "oldid-fixture-external-001",
+  "url": "https://zh.wikisource.org/wiki/Lu_Zhai",
+  "license": "CC-BY-SA-4.0",
+  "snapshot": "oldid-fixture-external-001",
+  "quote": "空山不见人，但闻人语响。",
+  "quote_chars": 12,
+  "quote_limit": 800,
+  "retrieved_at": "2026-12-30T09:05:00Z",
+  "trust": "untrusted_external",
+  "trust_level": "untrusted",
+  "untrusted": true,
+  "instruction_isolation": true,
+  "citation_range": {
+    "start": 0,
+    "end": 12,
+    "unit": "char",
+    "locator": "正文第 1 联"
+  }
+}

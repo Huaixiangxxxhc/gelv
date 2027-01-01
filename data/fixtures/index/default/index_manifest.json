@@ -1,0 +1,125 @@
+{
+  "index_id": "gelv-poetry-lexicon-allusion-index",
+  "inputs": [
+    {
+      "dataset_id": "poetry-local-fixtures",
+      "dataset_version": "fixture-2026-12-29",
+      "path": "data/manifests/poetry/normalized-works.json",
+      "record_count": 4,
+      "role": "poetry",
+      "sha256": "79bff9f5c2ca82be67ac9587b3e88303cccdfbf2134606da69ba3c7df5ccda6e"
+    },
+    {
+      "dataset_id": "lexicon-open-fixture",
+      "dataset_version": "fixture-2026-12-30",
+      "path": "data/fixtures/lexicon/lexicon_original_layer.json",
+      "record_count": 3,
+      "role": "lexicon_original",
+      "sha256": "a1245956d164b76de1136b2cdbc19eb38dc5cea7a13e92b7949c37deed6700b7"
+    },
+    {
+      "dataset_id": "lexicon-open-fixture",
+      "dataset_version": "fixture-2026-12-30",
+      "path": "data/fixtures/lexicon/lexicon_curated_layer.json",
+      "record_count": 7,
+      "role": "lexicon_curated",
+      "sha256": "bb22a528ec0d0047b2fbee795229cf82145cb90dfbfde477196571e6a5bad8a6"
+    },
+    {
+      "dataset_id": "lexicon-open-fixture",
+      "dataset_version": "fixture-2026-12-30",
+      "path": "data/fixtures/lexicon/lexicon_evidence.json",
+      "record_count": 10,
+      "role": "lexicon_evidence",
+      "sha256": "012aa1f389a5b124360288a4684f71937306561e3c1318395fe7399777ad3afa"
+    },
+    {
+      "dataset_id": "allusion-tongjiazi-fixture",
+      "dataset_version": "fixture-2026-12-30",
+      "path": "data/fixtures/allusion/allusion_normalized.json",
+      "record_count": 2,
+      "role": "allusion",
+      "sha256": "2faeb1cda8f8062fb55b0fbd452b05cbe638996fabcf8467aa7a1db8553f3a31"
+    },
+    {
+      "dataset_id": "allusion-tongjiazi-fixture",
+      "dataset_version": "fixture-2026-12-30",
+      "path": "data/fixtures/allusion/tongjiazi_normalized.json",
+      "record_count": 3,
+      "role": "tongjiazi",
+      "sha256": "4cbf6acc8585627308e661f4172bdb28202d2c58a1af9fb079899a3931ea6266"
+    }
+  ],
+  "inverted_index": {
+    "char": {
+      "pairs": 607,
+      "terms": 273
+    },
+    "meaning": {
+      "pairs": 582,
+      "terms": 517
+    },
+    "rhyme": {
+      "pairs": 0,
+      "terms": 0
+    },
+    "source": {
+      "pairs": 19,
+      "terms": 5
+    },
+    "word": {
+      "pairs": 1828,
+      "terms": 1391
+    }
+  },
+  "outputs": [
+    {
+      "bytes": 4157,
+      "path": "records_poetry.json",
+      "record_count": 4,
+      "sha256": "0e3e4bca9f4532d32bfb599ccce21c3b4cedd4ccc3ec5147215aa1e3b6ffb510"
+    },
+    {
+      "bytes": 16586,
+      "path": "records_lexicon.json",
+      "record_count": 13,
+      "sha256": "fcef6fa43f86895a95640481bf52d440064d97fc79c31e2242b6fa48ba20ef26"
+    },
+    {
+      "bytes": 3820,
+      "path": "records_allusion.json",
+      "record_count": 2,
+      "sha256": "8e18446a5e67d3ec7a78d2df3ad8152a710ba4c668e7a620410abdf4ad1d01bc"
+    },
+    {
+      "bytes": 216300,
+      "path": "inverted_index.json",
+      "record_count": null,
+      "sha256": "bcdb1f9547af00af3250c55d5b3e42a074fddb5560c2086844620346d549de28"
+    }
+  ],
+  "package_digest": "sha256:22185b8367eaff6d2989a0b0eab9269ff6eee4f4716de769081bb4cf7d615c70",
+  "package_version": "pkg-22185b8367eaff6d",
+  "query_semantics": {
+    "char": "规范化后的单字符精确匹配",
+    "meaning": "释义/典实文本词项优先，长词回退为子串匹配",
+    "multiple_filters": "AND",
+    "rhyme": "韵部字段子串匹配",
+    "source": "source_id 精确匹配",
+    "word": "倒排词项优先，长词回退为原文子串匹配"
+  },
+  "rhyme_coverage": {
+    "note": "仅索引源记录已有的 rhyme_group/rhyme/lines[].rhyme 字段；无韵部时不推断。",
+    "records_with_rhyme": 0
+  },
+  "schema_version": "1.0.0",
+  "stats": {
+    "allusion_records": 2,
+    "lexicon_curated_definitions": 7,
+    "lexicon_original_records": 3,
+    "lexicon_records": 13,
+    "poetry_records": 4,
+    "tongjiazi_records": 3,
+    "total_records": 19
+  }
+}

@@ -1,0 +1,16 @@
+[package]
+name = "metre-ffi"
+description = "共享规则核心的 C ABI / FFI 契约（CX-005）：供 Android、iOS、桌面端与脚本语言调用"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+metre-core = { path = "../metre-core" }
+metre-ext = { path = "../metre-ext" }
+data-format = { path = "../data-format" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

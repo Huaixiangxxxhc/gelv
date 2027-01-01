@@ -1,0 +1,432 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_version": "2026.12.1",
+  "defaults": {
+    "timeout_ms": 5000,
+    "max_results": 10,
+    "max_quote_chars": 800,
+    "network_consent_default": false,
+    "unknown_tool_policy": "reject",
+    "credential_policy": "never_in_payload"
+  },
+  "tools": [
+    {
+      "name": "validate",
+      "title": "格律、押韵与对仗校验",
+      "description": "调用确定性规则引擎校验诗、词、曲或对联，返回结构化校验报告。",
+      "category": "validation",
+      "input_schema": {
+        "type": "object",
+        "required": ["text"],
+        "properties": {
+          "text": { "type": "string", "minLength": 1, "maxLength": 5000 },
+          "genre": { "type": "string", "enum": ["auto", "shi", "ci", "qu", "duilian"] },
+          "profile": { "type": "string", "enum": ["strict", "loose"] },
+          "rhyme_system": { "type": "string", "minLength": 1 },
+          "script": { "type": "string", "enum": ["auto", "simplified", "traditional"] },
+          "include_explain": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "required": ["report"],
+        "properties": {
+          "report": {
+            "$ref": "https://schemas.gelv.local/core/validation-report.schema.json"
+          }
+        },
+        "additionalProperties": false
+      },
+      "network_access": false,
+      "read_only": true,
+      "requires_user_consent": false,
+      "credential_policy": "never_in_payload",
+      "timeout_ms": 3000,
+      "max_results": 1,
+      "max_quote_chars": 1200
+    },
+    {
+      "name": "spectra",
+      "title": "词谱、曲谱与诗谱查询",
+      "description": "按牌名、别名、作者、字数、句数或韵情查询谱体及全部变格。",
+      "category": "spectrum",
+      "input_schema": {
+        "type": "object",
+        "required": ["query"],
+        "properties": {
+          "query": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "genre": { "type": "string", "enum": ["shi", "ci", "qu", "all"] },
+          "tune_name": { "type": "string", "minLength": 1 },
+          "author": { "type": "string", "minLength": 1 },
+          "char_count": { "type": "integer", "minimum": 1 },
+          "line_count": { "type": "integer", "minimum": 1 },
+          "include_variants": { "type": "boolean" },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 20 }
+        },
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "required": ["items", "total"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "maxItems": 20,
+            "items": {
+              "type": "object",
+              "required": ["tune_id", "name", "genre", "variants"],
+              "properties": {
+                "tune_id": { "type": "string", "minLength": 1 },
+                "name": { "type": "string", "minLength": 1 },
+                "genre": { "type": "string", "enum": ["shi", "ci", "qu"] },
+                "variants": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["variant_id", "name", "is_standard"],
+                    "properties": {
+                      "variant_id": { "type": "string", "minLength": 1 },
+                      "name": { "type": "string", "minLength": 1 },
+                      "is_standard": { "type": "boolean" },
+                      "line_count": { "type": "integer", "minimum": 1 },
+                      "char_count": { "type": "integer", "minimum": 1 }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "total": { "type": "integer", "minimum": 0 }
+        },
+        "additionalProperties": false
+      },
+      "network_access": false,
+      "read_only": true,
+      "requires_user_consent": false,
+      "credential_policy": "never_in_payload",
+      "timeout_ms": 3000,
+      "max_results": 20,
+      "max_quote_chars": 1200
+    },
+    {
+      "name": "reverse_match",
+      "title": "按诗句逆配词谱/诗体",
+      "description": "根据完整作品或残句返回候选诗体、词牌、曲牌、得分和冲突项。",
+      "category": "matching",
+      "input_schema": {
+        "type": "object",
+        "required": ["text"],
+        "properties": {
+          "text": { "type": "string", "minLength": 1, "maxLength": 5000 },
+          "genre": { "type": "string", "enum": ["auto", "shi", "ci", "qu", "duilian"] },
+          "rhyme_system": { "type": "string", "minLength": 1 },
+          "allow_partial": { "type": "boolean" },
+          "top_n": { "type": "integer", "minimum": 1, "maximum": 10 }
+        },
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "required": ["candidates", "insufficient_data"],
+        "properties": {
+          "candidates": {
+            "type": "array",
+            "maxItems": 10,
+            "items": {
+              "type": "object",
+              "required": ["genre", "form", "score", "matched", "conflicts"],
+              "properties": {
+                "genre": { "type": "string", "enum": ["shi", "ci", "qu", "duilian"] },
+                "form": { "type": "string", "minLength": 1 },
+                "variant_id": { "type": "string", "minLength": 1 },
+                "score": { "type": "number", "minimum": 0, "maximum": 1 },
+                "matched": { "type": "array", "items": { "type": "string" } },
+                "conflicts": { "type": "array", "items": { "type": "string" } }
+              },
+              "additionalProperties": false
+            }
+          },
+          "insufficient_data": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      },
+      "network_access": false,
+      "read_only": true,
+      "requires_user_consent": false,
+      "credential_policy": "never_in_payload",
+      "timeout_ms": 4000,
+      "max_results": 10,
+      "max_quote_chars": 1200
+    },
+    {
+      "name": "lexicon",
+      "title": "古汉语词典与书证检索",
+      "description": "查询字词释义、拆分原文层与整理释义层，并返回带出处诗句用例。",
+      "category": "lexicon",
+      "input_schema": {
+        "type": "object",
+        "required": ["term"],
+        "properties": {
+          "term": { "type": "string", "minLength": 1, "maxLength": 32 },
+          "mode": { "type": "string", "enum": ["char", "word", "sense"] },
+          "include_examples": { "type": "boolean" },
+          "example_limit": { "type": "integer", "minimum": 0, "maximum": 5 },
+          "rhyme_system": { "type": "string", "minLength": 1 },
+          "source_scope": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        },
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "required": ["entries", "examples", "insufficient_evidence"],
+        "properties": {
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["headword", "senses", "source_id", "license"],
+              "properties": {
+                "headword": { "type": "string", "minLength": 1 },
+                "senses": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "layer",
+                      "definition",
+                      "source_id",
+                      "license",
+                      "evidence_id",
+                      "review_status"
+                    ],
+                    "properties": {
+                      "layer": {
+                        "type": "string",
+                        "enum": ["original_text", "curated_definition"]
+                      },
+                      "definition": { "type": "string", "minLength": 1 },
+                      "source_id": { "type": "string", "minLength": 1 },
+                      "license": { "type": "string", "minLength": 1 },
+                      "evidence_id": { "type": "string", "minLength": 3 },
+                      "review_status": {
+                        "type": "string",
+                        "enum": ["approved", "pending", "rejected", "quarantined"]
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "source_id": { "type": "string", "minLength": 1 },
+                "license": { "type": "string", "minLength": 1 }
+              },
+              "additionalProperties": false
+            }
+          },
+          "examples": {
+            "type": "array",
+            "maxItems": 5,
+            "items": {
+              "type": "object",
+              "required": ["evidence_id", "text", "title", "author", "citation"],
+              "properties": {
+                "evidence_id": { "type": "string", "minLength": 3 },
+                "text": { "type": "string", "minLength": 1 },
+                "title": { "type": "string", "minLength": 1 },
+                "author": { "type": "string", "minLength": 1 },
+                "citation": { "type": "string", "minLength": 1 }
+              },
+              "additionalProperties": false
+            }
+          },
+          "insufficient_evidence": { "type": "boolean" }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": { "insufficient_evidence": { "const": false } },
+              "required": ["insufficient_evidence"]
+            },
+            "then": {
+              "properties": {
+                "examples": { "minItems": 3, "maxItems": 5 }
+              }
+            }
+          }
+        ]
+      },
+      "network_access": false,
+      "read_only": true,
+      "requires_user_consent": false,
+      "credential_policy": "never_in_payload",
+      "timeout_ms": 3000,
+      "max_results": 20,
+      "max_quote_chars": 1200
+    },
+    {
+      "name": "allusion",
+      "title": "典故、典源与书证检索",
+      "description": "查询典故词形、典源、人物事件、释义与带出处的书证用例。",
+      "category": "lexicon",
+      "input_schema": {
+        "type": "object",
+        "required": ["query"],
+        "properties": {
+          "query": { "type": "string", "minLength": 1, "maxLength": 64 },
+          "include_examples": { "type": "boolean" },
+          "example_limit": { "type": "integer", "minimum": 0, "maximum": 5 },
+          "dynasty": { "type": "string", "minLength": 1 }
+        },
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "required": ["allusions", "examples", "insufficient_evidence"],
+        "properties": {
+          "allusions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "allusion_id",
+                "headword",
+                "source_text",
+                "explanation",
+                "source_id",
+                "license",
+                "evidence_id"
+              ],
+              "properties": {
+                "allusion_id": { "type": "string", "minLength": 1 },
+                "headword": { "type": "string", "minLength": 1 },
+                "source_text": { "type": "string", "minLength": 1 },
+                "explanation": { "type": "string", "minLength": 1 },
+                "source_id": { "type": "string", "minLength": 1 },
+                "license": { "type": "string", "minLength": 1 },
+                "evidence_id": { "type": "string", "minLength": 3 }
+              },
+              "additionalProperties": false
+            }
+          },
+          "examples": {
+            "type": "array",
+            "maxItems": 5,
+            "items": {
+              "type": "object",
+              "required": ["evidence_id", "text", "title", "author", "citation"],
+              "properties": {
+                "evidence_id": { "type": "string", "minLength": 3 },
+                "text": { "type": "string", "minLength": 1 },
+                "title": { "type": "string", "minLength": 1 },
+                "author": { "type": "string", "minLength": 1 },
+                "citation": { "type": "string", "minLength": 1 }
+              },
+              "additionalProperties": false
+            }
+          },
+          "insufficient_evidence": { "type": "boolean" }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": { "insufficient_evidence": { "const": false } },
+              "required": ["insufficient_evidence"]
+            },
+            "then": {
+              "properties": {
+                "examples": { "minItems": 3, "maxItems": 5 }
+              }
+            }
+          }
+        ]
+      },
+      "network_access": false,
+      "read_only": true,
+      "requires_user_consent": false,
+      "credential_policy": "never_in_payload",
+      "timeout_ms": 3000,
+      "max_results": 20,
+      "max_quote_chars": 1200
+    },
+    {
+      "name": "web_search",
+      "title": "受控联网补充搜索",
+      "description": "仅在用户显式授权后检索受控来源；全部结果标记为不可信外部证据。",
+      "category": "web",
+      "input_schema": {
+        "type": "object",
+        "required": ["query"],
+        "properties": {
+          "query": { "type": "string", "minLength": 1, "maxLength": 500 },
+          "allowed_domains": {
+            "type": "array",
+            "maxItems": 20,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "max_results": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "recency_days": { "type": "integer", "minimum": 0, "maximum": 3650 },
+          "citation_length_limit": { "type": "integer", "minimum": 1, "maximum": 1200 },
+          "safe_search": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "provider",
+          "results",
+          "untrusted_external",
+          "instruction_isolation"
+        ],
+        "properties": {
+          "provider": {
+            "type": "string",
+            "enum": ["model_builtin", "user_configured_search", "none"]
+          },
+          "results": {
+            "type": "array",
+            "maxItems": 10,
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "url",
+                "author",
+                "snippet",
+                "retrieved_at",
+                "evidence_id"
+              ],
+              "properties": {
+                "title": { "type": "string", "minLength": 1 },
+                "url": { "type": "string", "format": "uri" },
+                "author": { "type": ["string", "null"] },
+                "snippet": { "type": "string", "minLength": 1, "maxLength": 1200 },
+                "retrieved_at": { "type": "string", "format": "date-time" },
+                "evidence_id": { "type": "string", "minLength": 3 }
+              },
+              "additionalProperties": false
+            }
+          },
+          "untrusted_external": { "const": true },
+          "instruction_isolation": { "const": true }
+        },
+        "additionalProperties": false
+      },
+      "network_access": true,
+      "read_only": true,
+      "requires_user_consent": true,
+      "credential_policy": "never_in_payload",
+      "timeout_ms": 8000,
+      "max_results": 10,
+      "max_quote_chars": 800
+    }
+  ]
+}

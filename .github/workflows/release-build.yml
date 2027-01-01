@@ -1,0 +1,280 @@
+name: release-build
+
+# CX-012：三端发布构建矩阵（Android / iOS / Windows）+ 产物校验和 + 发布门禁。
+# 触发：手动 workflow_dispatch 或推送 v* tag。
+# 注意：iOS 端已按用户指令暂时放弃（deferred），下方 ios job 以 if: false 禁用；
+#       恢复时把 if 改为 true（或删除 if）并重新加入 release-gate 的 needs。
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+env:
+  FLUTTER_VERSION: "3.50.4"
+  PROD_DEFINE: "GELV_PRODUCTION=true"
+
+jobs:
+  # ---------------------------------------------------------------------------
+  # 1) 通用检查（单元检查 / 一致性 / AI 契约 / 数据发布包 / 审计）
+  # ---------------------------------------------------------------------------
+  preflight:
+    name: Preflight (scope, contracts, data, a11y)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.11.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Node deps
+        run: pnpm install --frozen-lockfile
+
+      - name: Scope sync check (CX-009/CC-014)
+        run: node scripts/sync-scope.mjs --check
+
+      - name: Unified checks + consistency + AI contracts
+        run: |
+          pnpm check
+          node scripts/check-consistency.mjs
+          node packages/contracts/ai/validate.mjs
+
+      - name: Data release structure & bad-package rejection (DS-010)
+        run: |
+          python tools/release/validate_release.py --allow-candidate
+          python tools/release/test_release.py
+          if [ -f evals/run_evals.py ]; then python evals/run_evals.py; fi
+
+      - name: Privacy / license / rollback material presence
+        run: |
+          test -f docs/security/privacy-baseline.md
+          test -f docs/release/runbook.md
+          test -f data/sources/review.json
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+
+      - name: Production no-mock assertion (web release artifact)
+        run: |
+          (cd apps/mobile && flutter pub get && flutter build web --release --dart-define=GELV_PRODUCTION=true)
+          node scripts/check-production.mjs --require-artifact
+          mkdir -p dist/wave2
+          node -e "const fs=require('fs');fs.writeFileSync('dist/wave2/production-no-mock.json', JSON.stringify({passed:true, artifact:'apps/mobile/build/web/main.dart.js', checked_at:new Date().toISOString(), sentinel_absent:true}, null, 2))"
+          cat dist/wave2/production-no-mock.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wave2-preflight
+          path: dist/wave2/production-no-mock.json
+          if-no-files-found: error
+
+  # ---------------------------------------------------------------------------
+  # 2) Android 构建（APK + arm64 libmetre_ffi.so）
+  # ---------------------------------------------------------------------------
+  android:
+    name: Android release (arm64)
+    needs: preflight
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+
+      - name: Install Android NDK
+        run: sdkmanager --install "ndk;27.0.12077973"
+
+      - name: Build metre-ffi for Android arm64
+        run: |
+          NDK="$ANDROID_SDK_ROOT/ndk/27.0.12077973"
+          export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang"
+          export CC_aarch64_linux_android="$CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER"
+          export AR_aarch64_linux_android="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar"
+          cargo build --release --manifest-path crates/Cargo.toml -p metre-ffi --target aarch64-linux-android
+          mkdir -p apps/mobile/android/app/src/main/jniLibs/arm64-v8a
+          cp target/aarch64-linux-android/release/libmetre_ffi.so apps/mobile/android/app/src/main/jniLibs/arm64-v8a/libmetre_ffi.so
+
+      - name: Build release APK (production, no mock)
+        working-directory: apps/mobile
+        run: |
+          flutter pub get
+          flutter build apk --release --target-platform android-arm64 \
+            --dart-define=${{ env.PROD_DEFINE }} \
+            --dart-define=GELV_FFI_LIB=libmetre_ffi.so
+
+      - name: Package artifact with checksum
+        run: |
+          mkdir -p dist/wave2/android
+          cp apps/mobile/build/app/outputs/flutter-apk/app-release.apk dist/wave2/android/gelv-android-arm64-release.apk
+          cp apps/mobile/android/app/src/main/jniLibs/arm64-v8a/libmetre_ffi.so dist/wave2/android/
+          cd dist/wave2/android
+          sha256sum * > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wave2-android
+          path: dist/wave2/android/
+          if-no-files-found: error
+
+  # ---------------------------------------------------------------------------
+  # 3) iOS 构建（macOS runner；无签名以免依赖证书——签名占位）
+  # ---------------------------------------------------------------------------
+  ios:
+    name: iOS release (arm64, no codesign)
+    if: ${{ false }}   # iOS 暂时放弃（deferred）；恢复时改为 true
+    needs: preflight
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+
+      - name: Build metre-ffi for iOS arm64
+        run: |
+          cargo build --release --manifest-path crates/Cargo.toml -p metre-ffi --target aarch64-apple-ios
+          mkdir -p apps/mobile/ios/Frameworks
+          cp target/aarch64-apple-ios/release/libmetre_ffi.a apps/mobile/ios/Frameworks/libmetre_ffi.a
+
+      - name: Build release IPA (no codesign; unsigned artifact)
+        working-directory: apps/mobile
+        run: |
+          flutter pub get
+          flutter build ipa --release --no-codesign --dart-define=${{ env.PROD_DEFINE }}
+
+      - name: Package artifact with checksum
+        run: |
+          mkdir -p dist/wave2/ios
+          cp -R apps/mobile/build/ios/archive/Runner.xcarchive dist/wave2/ios/ || true
+          if [ -d apps/mobile/build/ios/ipa ]; then cp apps/mobile/build/ios/ipa/*.ipa dist/wave2/ios/ 2>/dev/null || true; fi
+          cd dist/wave2/ios
+          find . -type f | sort | xargs sha256sum > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wave2-ios
+          path: dist/wave2/ios/
+          if-no-files-found: error
+
+  # ---------------------------------------------------------------------------
+  # 4) Windows 构建（x64 exe + metre_ffi.dll）
+  # ---------------------------------------------------------------------------
+  windows:
+    name: Windows release (x64)
+    needs: preflight
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+
+      - name: Build metre-ffi DLL
+        shell: pwsh
+        run: |
+          cargo build --release --manifest-path crates/Cargo.toml -p metre-ffi
+          New-Item -ItemType Directory -Force -Path apps/mobile/windows/runner/Release | Out-Null
+          Copy-Item target/release/metre_ffi.dll apps/mobile/windows/runner/Release/metre_ffi.dll -Force
+
+      - name: Build release Windows app (production, no mock)
+        shell: pwsh
+        working-directory: apps/mobile
+        run: |
+          flutter pub get
+          flutter build windows --release --dart-define=GELV_PRODUCTION=true
+
+      - name: Package artifact with checksum
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist/wave2/windows | Out-Null
+          Copy-Item -Recurse apps/mobile/build/windows/x64/runner/Release/* dist/wave2/windows/ -Force
+          Copy-Item target/release/metre_ffi.dll dist/wave2/windows/ -Force
+          Compress-Archive -Path dist/wave2/windows/* -DestinationPath dist/wave2/gelv-windows-x64-release.zip -Force
+          Get-FileHash dist/wave2/gelv-windows-x64-release.zip -Algorithm SHA256 | ForEach-Object { "$($_.Hash.ToLower())  gelv-windows-x64-release.zip" } | Set-Content dist/wave2/windows.sha256
+          Get-Content dist/wave2/windows.sha256
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wave2-windows
+          path: |
+            dist/wave2/windows/
+            dist/wave2/gelv-windows-x64-release.zip
+            dist/wave2/windows.sha256
+          if-no-files-found: error
+
+  # ---------------------------------------------------------------------------
+  # 5) 发布门禁（汇总产物 → gate:release）
+  # ---------------------------------------------------------------------------
+  release-gate:
+    name: Release gate (artifacts + records)
+    needs: [android, windows]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist/wave2
+          pattern: wave2-*
+          merge-multiple: true
+
+      - name: Verify artifact checksums
+        run: |
+          set -e
+          if [ -f dist/wave2/android/SHA256SUMS.txt ]; then (cd dist/wave2/android && sha256sum -c SHA256SUMS.txt); fi
+          if [ -f dist/wave2/windows.sha256 ]; then (cd dist/wave2 && sha256sum -c windows.sha256); fi
+          ls -R dist/wave2 | head -60
+
+      - name: Run release gate
+        run: node scripts/release-gate.mjs --release
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wave2-release-gate-report
+          path: dist/wave2/**/SHA256SUMS.txt
+          if-no-files-found: ignore

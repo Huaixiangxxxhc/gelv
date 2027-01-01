@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "char": "看",
+  "unicode": "U+770B",
+  "variants": ["看", "㸔"],
+  "readings": [
+    {
+      "pinyin": "kān",
+      "pinyin_numeric": "kan1",
+      "tone": "平",
+      "tone_class": "阴平",
+      "rhyme_system": "ping_shui_106",
+      "rhyme_group": "上平十四寒",
+      "meaning_tags": ["守护", "看管"],
+      "pos": ["动词"],
+      "source_id": "unihan",
+      "confidence": 0.92,
+      "review_status": "approved"
+    },
+    {
+      "pinyin": "kàn",
+      "pinyin_numeric": "kan4",
+      "tone": "仄",
+      "tone_class": "去声",
+      "rhyme_system": "ping_shui_106",
+      "rhyme_group": "去声十五翰",
+      "meaning_tags": ["观看", "探望"],
+      "pos": ["动词"],
+      "source_id": "unihan",
+      "confidence": 0.96,
+      "review_status": "approved"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "unihan",
+      "title": "Unicode Han Database (Unihan)",
+      "version": "15.1.0",
+      "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+      "license": "Unicode-3.0"
+    }
+  ],
+  "dataset_version": {
+    "id": "chars-core",
+    "version": "2026.12.1",
+    "schema_version": "1.0.0"
+  }
+}

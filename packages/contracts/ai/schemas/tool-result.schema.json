@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/ai/tool-result.schema.json",
+  "title": "AI 工具结果联合信封",
+  "description": "成功或错误二选一的工具调用结果。",
+  "oneOf": [
+    {
+      "$ref": "https://schemas.gelv.local/ai/tool-result-success.schema.json"
+    },
+    {
+      "$ref": "https://schemas.gelv.local/ai/tool-result-error.schema.json"
+    }
+  ]
+}

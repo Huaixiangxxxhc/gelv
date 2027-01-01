@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "poetry-core",
+  "name": "诗词格律核心数据集（测试夹具）",
+  "version": "fixture-2026-12-30",
+  "release_channel": "stable",
+  "created_at": "2026-12-30",
+  "contract_version": "1.0.0",
+  "components": [
+    {
+      "name": "ping_shui_106",
+      "kind": "rhyme_table",
+      "version": "fixture-2026-12-30",
+      "path": "components/rhyme_ping_shui_106.json",
+      "checksum": "sha256:2c5c68ceee84994473c9d0eb5aef35ebd3a60d2c594636551c8ce7e7fbcee505",
+      "source_ids": ["ping_shui_106"],
+      "license": "public-domain"
+    },
+    {
+      "name": "ci_spectrum_fixture",
+      "kind": "spectrum",
+      "version": "fixture-2026-12-30",
+      "path": "components/spectrum_ci_fixture.json",
+      "checksum": "sha256:5dcd2e7245baa74714c8a2e42a1593a94a6d94fbc10491f63b9a20130ed4a342",
+      "source_ids": ["qinding_cipu"],
+      "license": "public-domain"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ping_shui_106",
+      "title": "平水韵（106 部，测试夹具）",
+      "version": "fixture-2026-12-30",
+      "license": "public-domain"
+    },
+    {
+      "source_id": "qinding_cipu",
+      "title": "钦定词谱（测试夹具）",
+      "version": "1715",
+      "license": "public-domain"
+    }
+  ],
+  "compatibility": {
+    "min_core_version": "0.1.0"
+  },
+  "notes": "CX-004 测试夹具：验证版本化数据包加载、校验和、韵表/谱库查询与一致性错误。"
+}

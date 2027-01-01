@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/ai/tool-call-request.schema.json",
+  "title": "AI 工具调用请求",
+  "description": "统一工具调用请求信封；工具名必须来自工具清单，参数不得携带 API Key。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "request_id",
+    "call_id",
+    "tool",
+    "arguments",
+    "network_consent",
+    "timeout_ms",
+    "max_results"
+  ],
+  "properties": {
+    "schema_version": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/schemaVersion"
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "call_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tool": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/toolName"
+    },
+    "arguments": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/safeArguments"
+    },
+    "network_consent": {
+      "type": "boolean",
+      "description": "用户是否已单独授权本次联网调用"
+    },
+    "timeout_ms": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 30000
+    },
+    "max_results": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30
+    },
+    "trace_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "client_context": {
+      "type": "object",
+      "required": ["app_version"],
+      "properties": {
+        "app_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locale": {
+          "type": "string",
+          "minLength": 2
+        },
+        "platform": {
+          "type": "string",
+          "enum": ["android", "ios", "windows", "macos", "linux"]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": { "tool": { "const": "web_search" } },
+        "required": ["tool"]
+      },
+      "then": {
+        "properties": {
+          "network_consent": { "const": true }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/ai/tool-result-error.schema.json",
+  "title": "AI 工具错误结果信封",
+  "description": "失败工具调用必须返回 code、message、retryable、details，并保持提示注入隔离。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "request_id",
+    "status",
+    "tool",
+    "error",
+    "evidence",
+    "prompt_isolation",
+    "meta"
+  ],
+  "properties": {
+    "schema_version": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/schemaVersion"
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "const": "error"
+    },
+    "tool": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/toolName"
+    },
+    "error": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/toolError"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/evidence"
+      }
+    },
+    "prompt_isolation": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/promptIsolation"
+    },
+    "meta": {
+      "type": "object",
+      "required": ["duration_ms"],
+      "properties": {
+        "duration_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "trace_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": { "const": "PROMPT_INJECTION_BLOCKED" }
+            },
+            "required": ["code"]
+          }
+        },
+        "required": ["error"]
+      },
+      "then": {
+        "properties": {
+          "error": {
+            "properties": {
+              "details": {
+                "type": "object",
+                "required": ["blocked_rules", "evidence_ids"],
+                "properties": {
+                  "blocked_rules": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "evidence_ids": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 3
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

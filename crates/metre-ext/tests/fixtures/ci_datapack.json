@@ -1,0 +1,74 @@
+{
+  "dataset_version": {
+    "id": "poetry-core",
+    "version": "fixture-ext-2026-12-30",
+    "schema_version": "1.0.0"
+  },
+  "rhyme_system": {
+    "id": "ping_shui_106",
+    "name": "平水韵（106 部，测试夹具）",
+    "version": "fixture-ext-2026-12-30"
+  },
+  "sources": [
+    {
+      "source_id": "ping_shui_106",
+      "title": "平水韵（106 部，测试夹具）",
+      "version": "fixture-ext-2026-12-30",
+      "license": "public-domain"
+    },
+    {
+      "source_id": "poetry_fixture",
+      "title": "词/联测试夹具（公有领域作品与自拟反例）",
+      "version": "fixture-ext-2026-12-30",
+      "license": "public-domain"
+    }
+  ],
+  "chars": {
+    "江": { "pinyin": "jiāng", "tone": "平", "rhyme": "上平三江" },
+    "南": { "pinyin": "nán", "tone": "平", "rhyme": "下平十三覃" },
+    "好": { "pinyin": "hǎo", "tone": "仄", "rhyme": "上声十九皓" },
+    "风": { "pinyin": "fēng", "tone": "平", "rhyme": "上平一东" },
+    "景": { "pinyin": "jǐng", "tone": "仄", "rhyme": "上声二十三梗" },
+    "旧": { "pinyin": "jiù", "tone": "仄", "rhyme": "去声二十六宥" },
+    "曾": { "pinyin": "céng", "tone": "平", "rhyme": "下平十蒸" },
+    "谙": { "pinyin": "ān", "tone": "平", "rhyme": "下平十三覃" },
+    "日": { "pinyin": "rì", "tone": "仄", "rhyme": "入声四质" },
+    "出": { "pinyin": "chū", "tone": "仄", "rhyme": "入声四质" },
+    "花": { "pinyin": "huā", "tone": "平", "rhyme": "下平六麻" },
+    "红": { "pinyin": "hóng", "tone": "平", "rhyme": "上平一东" },
+    "胜": { "pinyin": "shèng", "tone": "仄", "rhyme": "去声二十五径" },
+    "火": { "pinyin": "huǒ", "tone": "仄", "rhyme": "上声二十哿" },
+    "春": { "pinyin": "chūn", "tone": "平", "rhyme": "上平十一真" },
+    "来": { "pinyin": "lái", "tone": "平", "rhyme": "上平十灰" },
+    "水": { "pinyin": "shuǐ", "tone": "仄", "rhyme": "上声四纸" },
+    "绿": { "pinyin": "lǜ", "tone": "仄", "rhyme": "入声二沃" },
+    "如": { "pinyin": "rú", "tone": "平", "rhyme": "上平六鱼" },
+    "蓝": { "pinyin": "lán", "tone": "平", "rhyme": "下平十三覃" },
+    "能": { "pinyin": "néng", "tone": "平", "rhyme": "下平十蒸" },
+    "不": { "pinyin": "bù", "tone": "仄", "rhyme": "入声五物" },
+    "忆": { "pinyin": "yì", "tone": "仄", "rhyme": "入声十三职" },
+    "北": { "pinyin": "běi", "tone": "仄", "rhyme": "入声十三职" },
+    "东": { "pinyin": "dōng", "tone": "平", "rhyme": "上平一东" },
+    "两": { "pinyin": "liǎng", "tone": "仄", "rhyme": "上声二十二养" },
+    "个": { "pinyin": "gè", "tone": "仄", "rhyme": "去声二十一个" },
+    "黄": { "pinyin": "huáng", "tone": "平", "rhyme": "下平七阳" },
+    "鹂": { "pinyin": "lí", "tone": "平", "rhyme": "上平四支" },
+    "鸣": { "pinyin": "míng", "tone": "平", "rhyme": "下平八庚" },
+    "翠": { "pinyin": "cuì", "tone": "仄", "rhyme": "去声四寘" },
+    "柳": { "pinyin": "liǔ", "tone": "仄", "rhyme": "上声二十五有" },
+    "一": { "pinyin": "yī", "tone": "仄", "rhyme": "入声四质" },
+    "行": { "pinyin": "xíng", "tone": "平", "rhyme": "下平八庚" },
+    "白": { "pinyin": "bái", "tone": "仄", "rhyme": "入声十一陌" },
+    "鹭": { "pinyin": "lù", "tone": "仄", "rhyme": "去声七遇" },
+    "上": { "pinyin": "shàng", "tone": "仄", "rhyme": "去声二十二祃" },
+    "青": { "pinyin": "qīng", "tone": "平", "rhyme": "下平九青" },
+    "天": { "pinyin": "tiān", "tone": "平", "rhyme": "下平一先" },
+    "入": { "pinyin": "rù", "tone": "仄", "rhyme": "入声十四缉" },
+    "小": { "pinyin": "xiǎo", "tone": "仄", "rhyme": "上声十七筱" },
+    "楼": { "pinyin": "lóu", "tone": "平", "rhyme": "下平十一尤" },
+    "夜": { "pinyin": "yè", "tone": "仄", "rhyme": "去声二十二祃" },
+    "雨": { "pinyin": "yǔ", "tone": "仄", "rhyme": "上声七麌" },
+    "打": { "pinyin": "dǎ", "tone": "仄", "rhyme": "上声二十一马" },
+    "舟": { "pinyin": "zhōu", "tone": "平", "rhyme": "下平十一尤" }
+  }
+}

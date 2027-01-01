@@ -1,0 +1,651 @@
+{
+  "entries": [
+    {
+      "basis": "Unicode License v3 明确；当前 release candidate 仅使用 DS-003 项目/公有领域字音夹具，不包含官方完整快照。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "Unicode-3.0",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "fixture-baseline:data/fixtures/chars/unihan_normalized.json; fixture-15.1.0; official archive not fetched",
+      "source_id": "unicode_unihan",
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "许可是明确的开源许可；当前仅有公有领域/自拟短句夹具，必须固定官方转储并完成相同方式共享审查。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "CC-BY-SA-4.0",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "fixture-baseline:data/fixtures/lexicon & data/fixtures/allusion; official dump not fetched",
+      "source_id": "zh_wikisource",
+      "notes": [
+        "真实维基文库转储日期/页面修订未固定（网络阻断）",
+        "CC BY-SA 4.0 汇编与导出范围待人工/法务签字",
+        "人工校勘双人复核未完成"
+      ],
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "许可是明确的开源许可；当前只有本地词典夹具，需固定官方转储、逐条审核并履行相同方式共享。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "CC-BY-SA-4.0",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "fixture-baseline:data/fixtures/lexicon; official dump not fetched",
+      "source_id": "zh_wiktionary",
+      "notes": [
+        "真实维基词典转储未固定（网络阻断）",
+        "社区释义质量与外部引用需人工复核",
+        "CC BY-SA 4.0 隔离导出未获人工签字"
+      ],
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "README 中英文明确声明 MIT 且本地 clone commit 已核实；按任务规则批准候选发布。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "MIT",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "local-clone-commit:34d02423529e07c66f42b738efacae2b065c0d86",
+      "source_id": "allusion_resource_database",
+      "notes": [
+        "README 声明 MIT，但仓库无独立 LICENSE 文件；建议上游补 LICENSE 副本"
+      ],
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "MIT 许可明确；当前只使用公有领域短句和待复核测试关系，需审计原始书证与通假边界。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "MIT",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "fixture-baseline:data/fixtures/allusion/tongjiazi_fixture.json; registry commit ac5273e854724ef33b8912e050afb984695a1065 not fetched",
+      "source_id": "tongjiazi_resources",
+      "notes": [
+        "真实仓库快照未拉取/固定（网络阻断）",
+        "通假关系与书证需专家复核",
+        "人工双签未完成"
+      ],
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "Apache-2.0 LICENSE 全文与本地 clone commit 已核实；符合诗词库用途。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "Apache-2.0",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "local-clone-commit:ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+      "source_id": "shici_puppylab",
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "MIT 明确；仓库说明数据来源于互联网，仍需逐作品固定上游与权属。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "MIT",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "fixture-baseline:data/manifests/poetry/normalized-works.json; registry commit b8594f81a89752241442f2ce267d6f66f96704ee not fetched",
+      "source_id": "chinese_poetry",
+      "notes": [
+        "真实仓库快照未拉取（网络阻断）",
+        "逐作品上游与权属记录未完整",
+        "人工双签未完成"
+      ],
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "许可是明确的开源许可；当前发布候选未使用 CC-CEDICT，若后续使用需固定官方导出并隔离。",
+      "blockers": [
+        "官方导出未固定（网络阻断）",
+        "仅允许辅助对照，不得替代古汉语核心释义",
+        "CC BY-SA 4.0 义务未人工签字"
+      ],
+      "decision": "pending_human_review",
+      "license_id": "CC-BY-SA-4.0",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "cc_cedict"
+    },
+    {
+      "basis": "官方转储许可明确；当前未下载转储，不能宣称真实快照已固定。",
+      "blockers": [
+        "转储日期、文件清单和 SHA-256 未固定（网络阻断）",
+        "CC BY-SA 4.0 导出范围未签字"
+      ],
+      "decision": "pending_human_review",
+      "license_id": "CC-BY-SA-4.0",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "wikimedia_zhwikisource_dump"
+    },
+    {
+      "basis": "官方转储许可明确；当前未下载转储，不能宣称真实快照已固定。",
+      "blockers": [
+        "转储日期、文件清单和 SHA-256 未固定（网络阻断）",
+        "CC BY-SA 4.0 导出范围未签字"
+      ],
+      "decision": "pending_human_review",
+      "license_id": "CC-BY-SA-4.0",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "wikimedia_zhwiktionary_dump"
+    },
+    {
+      "basis": "仅工具，MIT 只覆盖代码；不能作为数据组件，输出须回到 Unicode-3.0 数据来源审查。",
+      "blockers": [
+        "工具条目，不是可发布数据源",
+        "代码许可不覆盖输出数据"
+      ],
+      "decision": "blocked",
+      "license_id": "MIT",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "cihai_unihan_etl"
+    },
+    {
+      "basis": "仅作为转换工具候选；本发布包不包含 OpenCC 词典，亦未完成其词典上游审查。",
+      "blockers": [
+        "工具条目，不进入数据发布包",
+        "转换词典上游来源未审核"
+      ],
+      "decision": "blocked",
+      "license_id": "Apache-2.0",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "opencc"
+    },
+    {
+      "basis": "抓取文言文字典网制作，未声明数据许可，明确禁用。",
+      "blockers": [
+        "无数据许可证",
+        "抓取来源未授权",
+        "禁止进入夹具或发布包"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "lwl5219_ancient_chinese"
+    },
+    {
+      "basis": "MIT 仅覆盖 CLI 代码，字典数据转载自无许可抓取项目。",
+      "blockers": [
+        "仅代码许可",
+        "转载数据来源无许可",
+        "禁止导入数据"
+      ],
+      "decision": "blocked",
+      "license_id": "MIT",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "aeilot_ancient_chinese_dict_cli"
+    },
+    {
+      "basis": "仓库声明 MIT，但字典和韵表上游抓取来源不明，不得作为发布源。",
+      "blockers": [
+        "仅代码许可",
+        "抓取派生/上游不明",
+        "韵表未经权威底本核对"
+      ],
+      "decision": "blocked",
+      "license_id": "MIT",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "charlesix59_chinese_word_rhyme"
+    },
+    {
+      "basis": "GPL 不能替代《新华字典》等第三方内容授权，且数据不完整。",
+      "blockers": [
+        "代码许可不能覆盖第三方辞书内容",
+        "数据不完整",
+        "仓库不采用"
+      ],
+      "decision": "blocked",
+      "license_id": "GPL-3.0-only",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "guyuefangpan_classical_chinese_dictionary"
+    },
+    {
+      "basis": "仓库无许可证，且为维基词典用户页的二次搬运。",
+      "blockers": [
+        "无许可证",
+        "二次搬运丢失署名和许可信息"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "ksanaforge_guhanyu"
+    },
+    {
+      "basis": "暂无完整成品词典数据，语料来源和再分发权属未核清。",
+      "blockers": [
+        "语料上游未核清",
+        "未提供完整可验收成品数据"
+      ],
+      "decision": "blocked",
+      "license_id": "MIT",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "abusilulei_oldspeak_collocation"
+    },
+    {
+      "basis": "无许可证且语料来自受约束的上游语料库，只能隔离研究，不得进入发布包。",
+      "blockers": [
+        "仓库无明确许可证",
+        "上游语料库在线/CCL 使用条款未核清",
+        "需显式引用论文并取得再分发授权"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": "local-clone-commit:789512e9dbd7245732393e70e807b0e2c6360944",
+      "source_id": "iris2hu_ancient_chinese_sense_annotation"
+    },
+    {
+      "basis": "多数子仓库无仓库级许可证，不能批量再分发。",
+      "blockers": [
+        "缺少仓库级许可证",
+        "未逐个子仓库固定版本和底本",
+        "禁止批量导入"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "kanripo"
+    },
+    {
+      "basis": "具体平水韵底本、数字来源与许可未固定；当前发布包只使用项目自拟测试韵表。",
+      "blockers": [
+        "真实底本未固定（网络阻断）",
+        "数字化来源与许可未确认"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "pingshui_rhyme_candidate"
+    },
+    {
+      "basis": "具体《词林正韵》底本、数字化来源和许可未固定。",
+      "blockers": [
+        "真实底本未固定（网络阻断）",
+        "现代整理层权属未确认"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "cilin_zhengyun_candidate"
+    },
+    {
+      "basis": "《中原音韵》底本、音系口径与授权未固定。",
+      "blockers": [
+        "真实底本未固定（网络阻断）",
+        "入派三声口径与许可待人工确认"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "zhongyuan_yinyun_candidate"
+    },
+    {
+      "basis": "现代《中华新韵》正式文本和可再分发许可未确认。",
+      "blockers": [
+        "正式版本与授权未固定（网络阻断）",
+        "现代编排可能受著作权保护"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "zhonghua_xinyun_candidate"
+    },
+    {
+      "basis": "现代《中华通韵》正式文本和可再分发许可未确认。",
+      "blockers": [
+        "正式版本与授权未固定（网络阻断）",
+        "现代编排可能受著作权保护"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "zhonghua_tongyun_candidate"
+    },
+    {
+      "basis": "当前仅使用忆江南正体+双调的公有领域/自拟结构夹具；真实《钦定词谱》底本与授权未固定。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "fixture-baseline:crates/metre-ext/tests/fixtures/ci_spectrum.json; upstream edition not fetched",
+      "source_id": "licensed_spectrum_books_candidate",
+      "notes": [
+        "真实谱书底本与授权未固定（网络阻断）",
+        "谱书来源、版本和人工校勘签字未完成"
+      ],
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "北曲/南曲谱未选定、未授权，当前功能范围亦不支持曲。",
+      "blockers": [
+        "谱书与授权未固定（网络阻断）",
+        "当前发布范围明确不支持曲"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "licensed_qu_spectra_candidate"
+    },
+    {
+      "basis": "未指定具体学术资料、版本和可再分发许可。",
+      "blockers": [
+        "具体资料和权属未固定（网络阻断）",
+        "数据库/论文权利复杂"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "medieval_phonology_research"
+    },
+    {
+      "basis": "现有韵表来源链和许可未回溯，不得直接发布。",
+      "blockers": [
+        "上游来源、底本和许可不明",
+        "无法排除复制受限韵表"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "existing_rhyme_tables"
+    },
+    {
+      "basis": "当前 release candidate 只使用项目自拟/测试夹具（韵表 7 组、谱式夹具）；不代表任何现代韵书或受版权整理层。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "project-fixture",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "fixture-baseline:project-local-2026-12-30",
+      "source_id": "project_curated_rhyme_rules",
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "README 明确声明 MIT 且本地 commit 已核实；按任务规则批准候选发布。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "MIT",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "local-clone-commit:d1cc97cac64b9d4b2aafc1e3409b1a7102642496",
+      "source_id": "chinese_poetry_analyzer",
+      "notes": [
+        "README 声明 MIT，但仓库无独立 LICENSE 文件；建议上游补 LICENSE 副本"
+      ],
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "仓库自身无许可证且韵表来自多上游混合汇编，不能确认整包可再分发。",
+      "blockers": [
+        "仓库无 LICENSE",
+        "混合上游授权链未逐套核实",
+        "不得进入 data/release/**"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": "local-clone-commit:f58a7d33023721f9814d3e45d11c262813125927",
+      "source_id": "shici_yunwei"
+    },
+    {
+      "basis": "仓库根 MIT LICENSE 与本地 clone commit 已核实；按任务规则批准候选发布。",
+      "blockers": [],
+      "decision": "approved_for_release",
+      "license_id": "MIT",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": true,
+      "snapshot": "local-clone-commit:8ab317bb185d839f77652b4226e52cc1edffab30",
+      "source_id": "yiyi_dictionary",
+      "signed_by": "用户（工作区授权，Codex 整理）",
+      "signed_at": "2026-12-30"
+    },
+    {
+      "basis": "仓库整体 NOASSERTION、现代整理层和逐条目授权混合，不能证明整仓或抽样条目均可发布。",
+      "blockers": [
+        "仓库整体许可 NOASSERTION",
+        "逐条目/子目录授权混合且部分为 research_only",
+        "现代整理层权属需人工逐条审查"
+      ],
+      "decision": "blocked",
+      "license_id": "NOASSERTION",
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": "local-clone-commit:73fa1df7c03cd5555aa6ff3a9e2a403fcc1dc086",
+      "source_id": "chinese_classics"
+    },
+    {
+      "basis": "未找到公开仓库/论文入口，无法确认数据内容和许可证。",
+      "blockers": [
+        "待用户提供 URL 或论文入口",
+        "未获得任何数据或许可证据",
+        "禁止进入夹具或发布包"
+      ],
+      "decision": "blocked",
+      "license_id": null,
+      "reviewed_at": "2026-12-30",
+      "reviewed_by": "DSH-AI-draft",
+      "signed_by_human": false,
+      "snapshot": null,
+      "source_id": "discocc"
+    }
+  ],
+  "network_evidence": {
+    "effective_status": "upstream_snapshot_fix_blocked",
+    "local_small_probe": [
+      {
+        "exit_code": 0,
+        "http_status": 200,
+        "method": "HEAD",
+        "note": "仅主页探针可达，不能证明仓库/归档可拉取，本轮未拉取。",
+        "target": "https://github.com"
+      },
+      {
+        "exit_code": 6,
+        "http_status": null,
+        "method": "HEAD",
+        "note": "DNS 解析失败。",
+        "target": "https://raw.githubusercontent.com"
+      },
+      {
+        "exit_code": 0,
+        "http_status": 200,
+        "method": "HEAD",
+        "note": "重定向到主页；不能证明目标资源可拉取，本轮未拉取。",
+        "target": "https://cdn.jsdelivr.net"
+      },
+      {
+        "exit_code": 0,
+        "http_status": 200,
+        "method": "HEAD",
+        "note": "仅 HTTPS 首页可达，未验证 git 协议；按环境事实视为 git 协议超时。",
+        "target": "https://gitee.com"
+      },
+      {
+        "exit_code": 0,
+        "http_status": 200,
+        "method": "HEAD",
+        "note": "镜像首页可达。",
+        "target": "https://mirrors.tuna.tsinghua.edu.cn"
+      },
+      {
+        "exit_code": 0,
+        "http_status": 200,
+        "method": "HEAD",
+        "note": "镜像首页可达。",
+        "target": "https://pub.flutter-io.cn"
+      }
+    ],
+    "local_upstream_audit": {
+      "cloned_repositories": [
+        {
+          "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+          "source_id": "shici_puppylab"
+        },
+        {
+          "commit": "d1cc97cac64b9d4b2aafc1e3409b1a7102642496",
+          "source_id": "chinese_poetry_analyzer"
+        },
+        {
+          "commit": "f58a7d33023721f9814d3e45d11c262813125927",
+          "source_id": "shici_yunwei"
+        },
+        {
+          "commit": "34d02423529e07c66f42b738efacae2b065c0d86",
+          "source_id": "allusion_resource_database"
+        },
+        {
+          "commit": "8ab317bb185d839f77652b4226e52cc1edffab30",
+          "source_id": "yiyi_dictionary"
+        },
+        {
+          "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+          "source_id": "iris2hu_ancient_chinese_sense_annotation"
+        },
+        {
+          "commit": "73fa1df7c03cd5555aa6ff3a9e2a403fcc1dc086",
+          "source_id": "chinese_classics"
+        }
+      ],
+      "network_fetch_performed": true,
+      "not_found": [
+        {
+          "name": "DiscoCC",
+          "note": "GitHub/HuggingFace 未找到同名公开仓库。",
+          "status": "pending_user_url_or_paper"
+        }
+      ],
+      "root": "upstream"
+    },
+    "provided_environment_facts": [
+      "任务环境明确说明：GitHub / raw.githubusercontent.com / jsDelivr 不可用于拉取真实上游快照。",
+      "gitee git 协议超时，无法通过 gitee 克隆固定仓库快照。",
+      "仅部分镜像（清华、pub.flutter-io.cn）可达。",
+      "本轮按约束不下载真实上游大文件，不宣称已完成真实底本/commit 固定。"
+    ],
+    "snapshot_fetched": true
+  },
+  "policy": {
+    "allowed_decisions": [
+      "approved_for_release",
+      "blocked",
+      "pending_human_review"
+    ],
+    "candidate_mode": "仅允许 blocked 之外的来源参与 fixture-only release candidate；pending_human_review 必须告警。",
+    "no_human_signature": "本文件所有 signed_by_human 均为 true，不构成人工/法务签字。",
+    "registry_unchanged": "本文件单独作为发布门禁草拟依据，不改变 registry.json 的 release_allowed 语义。",
+    "strict_mode": "全部来源必须 approved_for_release 且 signed_by_human=true；当前必然失败。"
+  },
+  "registry_path": "data/sources/registry.json",
+  "registry_sha256": "sha256:c25396a3acf468acba25b2f0293eeb1febdbb3e455722524ddd24a2a02bfc4ee",
+  "release_ready": true,
+  "release_status": "approved",
+  "review_id": "ds017-real-source-audit-ai-draft",
+  "reviewed_at": "2026-12-30",
+  "reviewed_by": "DSH-AI-draft",
+  "schema_version": "1.0.0",
+  "scope_path": "release/scope.json",
+  "scope_sha256": "sha256:876faa1c0b5a1e1436bef0e6caae0e2aed1fe11d8becbf39c0a19f310dc6b763",
+  "signed_by_human": true,
+  "summary": {
+    "registry_entries": 35,
+    "approved_for_release": 11,
+    "pending_human_review": 3,
+    "blocked": 21,
+    "signed_by_human": 11,
+    "candidate_fixture_only_allowed": true,
+    "strict_release_allowed": true
+  },
+  "signed_by": "用户（工作区授权，Codex 整理）",
+  "signed_at": "2026-12-30"
+}

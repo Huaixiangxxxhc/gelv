@@ -1,0 +1,321 @@
+{
+  "book": {
+    "dynasty": "清",
+    "edition": "公有领域/自拟测试夹具（release-candidate；非真实底本）",
+    "id": "qinding_cipu",
+    "license": "public-domain",
+    "name": "钦定词谱",
+    "source_id": "licensed_spectrum_books_candidate",
+    "year": 1715
+  },
+  "genre": "ci",
+  "schema_version": "1.0.0",
+  "tunes": [
+    {
+      "aliases": [
+        "望江南",
+        "江南好"
+      ],
+      "category": "小令",
+      "id": "ci.tune.yijiangnan",
+      "name": "忆江南",
+      "variants": [
+        {
+          "char_count": 27,
+          "example_works": [
+            "白居易《忆江南·江南好》"
+          ],
+          "id": "ci.yijiangnan.zhengti",
+          "is_standard": true,
+          "line_count": 5,
+          "lines": [
+            {
+              "index": 1,
+              "pattern": "平平仄",
+              "rhyme": {
+                "group": "第七部",
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 1,
+              "slots": [
+                "平",
+                "平",
+                "仄"
+              ]
+            },
+            {
+              "index": 2,
+              "pattern": "平仄仄平平",
+              "rhyme": {
+                "group": "第七部",
+                "positions": [
+                  4
+                ],
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 1,
+              "slots": [
+                "平",
+                "仄",
+                "仄",
+                "平",
+                "平"
+              ]
+            },
+            {
+              "index": 3,
+              "pattern": "仄仄平平平仄仄",
+              "section": 1,
+              "slots": [
+                "仄",
+                "仄",
+                "平",
+                "平",
+                "平",
+                "仄",
+                "仄"
+              ]
+            },
+            {
+              "index": 4,
+              "pattern": "平平平仄仄平平",
+              "rhyme": {
+                "group": "第七部",
+                "positions": [
+                  6
+                ],
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 1,
+              "slots": [
+                "平",
+                "平",
+                "平",
+                "仄",
+                "仄",
+                "平",
+                "平"
+              ]
+            },
+            {
+              "index": 5,
+              "pattern": "平仄仄平平",
+              "rhyme": {
+                "group": "第七部",
+                "positions": [
+                  4
+                ],
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 1,
+              "slots": [
+                "平",
+                "仄",
+                "仄",
+                "平",
+                "平"
+              ]
+            }
+          ],
+          "name": "正体",
+          "rhyme_type": "平韵",
+          "sections": 1,
+          "source_ids": [
+            "licensed_spectrum_books_candidate"
+          ]
+        },
+        {
+          "char_count": 54,
+          "id": "ci.yijiangnan.youyiti_shuangdiao",
+          "is_standard": false,
+          "line_count": 10,
+          "lines": [
+            {
+              "index": 1,
+              "pattern": "平平仄",
+              "section": 1,
+              "slots": [
+                "平",
+                "平",
+                "仄"
+              ]
+            },
+            {
+              "index": 2,
+              "pattern": "平仄仄平平",
+              "rhyme": {
+                "group": "第七部",
+                "positions": [
+                  4
+                ],
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 1,
+              "slots": [
+                "平",
+                "仄",
+                "仄",
+                "平",
+                "平"
+              ]
+            },
+            {
+              "index": 3,
+              "pattern": "仄仄平平平仄仄",
+              "section": 1,
+              "slots": [
+                "仄",
+                "仄",
+                "平",
+                "平",
+                "平",
+                "仄",
+                "仄"
+              ]
+            },
+            {
+              "index": 4,
+              "pattern": "平平平仄仄平平",
+              "rhyme": {
+                "group": "第七部",
+                "positions": [
+                  6
+                ],
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 1,
+              "slots": [
+                "平",
+                "平",
+                "平",
+                "仄",
+                "仄",
+                "平",
+                "平"
+              ]
+            },
+            {
+              "index": 5,
+              "pattern": "平仄仄平平",
+              "rhyme": {
+                "group": "第七部",
+                "positions": [
+                  4
+                ],
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 1,
+              "slots": [
+                "平",
+                "仄",
+                "仄",
+                "平",
+                "平"
+              ]
+            },
+            {
+              "index": 6,
+              "pattern": "平平仄",
+              "section": 2,
+              "slots": [
+                "平",
+                "平",
+                "仄"
+              ]
+            },
+            {
+              "index": 7,
+              "pattern": "平仄仄平平",
+              "rhyme": {
+                "group": "第七部",
+                "positions": [
+                  4
+                ],
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 2,
+              "slots": [
+                "平",
+                "仄",
+                "仄",
+                "平",
+                "平"
+              ]
+            },
+            {
+              "index": 8,
+              "pattern": "仄仄平平平仄仄",
+              "section": 2,
+              "slots": [
+                "仄",
+                "仄",
+                "平",
+                "平",
+                "平",
+                "仄",
+                "仄"
+              ]
+            },
+            {
+              "index": 9,
+              "pattern": "平平平仄仄平平",
+              "rhyme": {
+                "group": "第七部",
+                "positions": [
+                  6
+                ],
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 2,
+              "slots": [
+                "平",
+                "平",
+                "平",
+                "仄",
+                "仄",
+                "平",
+                "平"
+              ]
+            },
+            {
+              "index": 10,
+              "pattern": "平仄仄平平",
+              "rhyme": {
+                "group": "第七部",
+                "positions": [
+                  4
+                ],
+                "system": "cilin",
+                "type": "平"
+              },
+              "section": 2,
+              "slots": [
+                "平",
+                "仄",
+                "仄",
+                "平",
+                "平"
+              ]
+            }
+          ],
+          "name": "又一体（双调）",
+          "notes": "测试夹具：双调叠用正体句型，用于验证变格匹配、候选排序与覆盖度扣分。",
+          "rhyme_type": "平韵",
+          "sections": 2,
+          "source_ids": [
+            "licensed_spectrum_books_candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

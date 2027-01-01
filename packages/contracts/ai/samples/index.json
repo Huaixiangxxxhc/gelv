@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "id": "tool-catalog-example",
+      "schema": "tool-catalog",
+      "file": "tool-catalog.example.json",
+      "expect": "valid"
+    },
+    {
+      "id": "tool-call-request-example",
+      "schema": "tool-call-request",
+      "file": "tool-call-request.example.json",
+      "expect": "valid"
+    },
+    {
+      "id": "tool-result-success",
+      "schema": "tool-result",
+      "file": "tool-result.success.json",
+      "expect": "valid"
+    },
+    {
+      "id": "tool-result-timeout-error",
+      "schema": "tool-result-error",
+      "file": "tool-result.error.json",
+      "expect": "valid"
+    },
+    {
+      "id": "tool-result-prompt-injection-blocked",
+      "schema": "tool-result-error",
+      "file": "tool-result.prompt-injection.json",
+      "expect": "valid"
+    },
+    {
+      "id": "evidence-external-untrusted",
+      "schema": "evidence",
+      "file": "evidence.external.json",
+      "expect": "valid"
+    },
+    {
+      "id": "assistant-response-grounded",
+      "schema": "assistant-response",
+      "file": "assistant-response.grounded.json",
+      "expect": "valid"
+    },
+    {
+      "id": "assistant-response-no-source-refusal",
+      "schema": "assistant-response",
+      "file": "assistant-response.refusal.json",
+      "expect": "valid"
+    },
+    {
+      "id": "evidence-untrusted-marking-invalid",
+      "schema": "evidence",
+      "file": "evidence.untrusted.invalid.json",
+      "expect": "invalid"
+    },
+    {
+      "id": "assistant-response-unsupported-claim-invalid",
+      "schema": "assistant-response",
+      "file": "assistant-response.unsupported.invalid.json",
+      "expect": "invalid"
+    },
+    {
+      "id": "tool-result-error-incomplete-invalid",
+      "schema": "tool-result-error",
+      "file": "tool-result.error-invalid.json",
+      "expect": "invalid"
+    }
+  ]
+}

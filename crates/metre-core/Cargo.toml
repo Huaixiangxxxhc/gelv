@@ -1,0 +1,10 @@
+[package]
+name = "metre-core"
+description = "近体诗格律校验内核（CX-003）：平仄、押韵、粘对、孤平、三平尾与多音字候选路径"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

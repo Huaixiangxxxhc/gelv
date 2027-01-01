@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "report_id": "rpt_pass_0001",
+  "generated_at": "2026-12-30T08:00:00Z",
+  "input": {
+    "text": "白日依山尽，黄河入海流。欲穷千里目，更上一层楼。",
+    "genre": "shi",
+    "profile": "strict",
+    "rhyme_system": "ping_shui_106",
+    "script": "simplified",
+    "include_explain": true
+  },
+  "status": "pass",
+  "profile": "strict",
+  "recognized": {
+    "genre": "shi",
+    "form": "五言绝句",
+    "variant_id": "shi.wuyan.jueju.pingqi",
+    "standard": "ping_shui_106",
+    "confidence": 0.99
+  },
+  "candidates": [
+    {
+      "genre": "shi",
+      "form": "五言绝句",
+      "variant_id": "shi.wuyan.jueju.pingqi",
+      "score": 0.99,
+      "matched": ["句数=4", "每句 5 字", "第 2、4 句押平声韵", "平仄与粘对合律"],
+      "conflicts": []
+    }
+  ],
+  "lines": [
+    {
+      "index": 1,
+      "text": "白日依山尽",
+      "tones": ["仄", "仄", "平", "平", "仄"],
+      "issue_ids": []
+    },
+    {
+      "index": 2,
+      "text": "黄河入海流",
+      "tones": ["平", "平", "仄", "仄", "平"],
+      "rhyme": "下平十一尤",
+      "issue_ids": []
+    },
+    {
+      "index": 3,
+      "text": "欲穷千里目",
+      "tones": ["仄", "平", "平", "仄", "仄"],
+      "issue_ids": []
+    },
+    {
+      "index": 4,
+      "text": "更上一层楼",
+      "tones": ["仄", "仄", "仄", "平", "平"],
+      "rhyme": "下平十一尤",
+      "issue_ids": [],
+      "chars": [
+        {
+          "index": 0,
+          "char": "更",
+          "tone": "仄",
+          "pinyin": "gèng",
+          "ok": true,
+          "candidates": [
+            { "tone": "仄", "pinyin": "gèng", "rhyme": "去声二十四敬", "source_id": "unihan", "confidence": 0.94 },
+            { "tone": "平", "pinyin": "gēng", "rhyme": "下平八庚", "source_id": "unihan", "confidence": 0.88 }
+          ]
+        },
+        { "index": 1, "char": "上", "tone": "仄", "pinyin": "shàng", "ok": true },
+        { "index": 2, "char": "一", "tone": "仄", "pinyin": "yī", "ok": true },
+        { "index": 3, "char": "层", "tone": "平", "pinyin": "céng", "ok": true },
+        { "index": 4, "char": "楼", "tone": "平", "pinyin": "lóu", "rhyme": "下平十一尤", "ok": true }
+      ]
+    }
+  ],
+  "issues": [],
+  "reading_paths": [
+    {
+      "path_id": "path_main",
+      "label": "默认读音路径",
+      "status": "valid",
+      "score": 1.0,
+      "selection": "更=gèng（仄），一=yī（仄），流/楼=下平十一尤",
+      "chars": [
+        { "line": 1, "char_index": 3, "char": "山", "tone": "平", "pinyin": "shān" },
+        { "line": 2, "char_index": 4, "char": "流", "tone": "平", "pinyin": "liú", "rhyme": "下平十一尤" },
+        { "line": 4, "char_index": 0, "char": "更", "tone": "仄", "pinyin": "gèng" },
+        { "line": 4, "char_index": 2, "char": "一", "tone": "仄", "pinyin": "yī" },
+        { "line": 4, "char_index": 4, "char": "楼", "tone": "平", "pinyin": "lóu", "rhyme": "下平十一尤" }
+      ],
+      "violations": []
+    }
+  ],
+  "sources": [
+    { "source_id": "ping_shui_106", "title": "平水韵（106 部）", "version": "2026.12", "license": "public-domain" },
+    { "source_id": "unihan", "title": "Unicode Han Database (Unihan)", "version": "15.1.0", "license": "Unicode-3.0" },
+    { "source_id": "poetry_fixture", "title": "唐诗测试夹具", "version": "fixture-v1", "license": "public-domain" }
+  ],
+  "dataset_version": {
+    "id": "poetry-core",
+    "version": "2026.12.1",
+    "schema_version": "1.0.0"
+  },
+  "explain": "五言绝句（平起首句不入韵）。四句平仄、粘对全部合律，第 2、4 句押下平十一尤韵。"
+}

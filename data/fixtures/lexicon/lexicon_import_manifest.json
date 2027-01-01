@@ -1,0 +1,88 @@
+{
+  "dataset": {
+    "fixture_only": true,
+    "id": "lexicon-open-fixture",
+    "release_allowed": false,
+    "schema_version": "1.0.0",
+    "version": "fixture-2026-12-30"
+  },
+  "inputs": [
+    {
+      "bytes": 1470,
+      "path": "data/fixtures/lexicon/zh_wikisource_fixture.json",
+      "role": "zh_wikisource_fixture",
+      "sha256": "08025a043fa30d7b161b3d1263b9daa45b7bb8aba6229b20d139586634225152"
+    },
+    {
+      "bytes": 2504,
+      "path": "data/fixtures/lexicon/zh_wiktionary_fixture.json",
+      "role": "zh_wiktionary_fixture",
+      "sha256": "04117825c92aa289e05e48f7c7a993ae2fcbb8c1a557383d45fd97285fa07804"
+    }
+  ],
+  "layer_isolation": {
+    "curated_layer_path": "data/fixtures/lexicon/lexicon_curated_layer.json",
+    "export_policy": "仅允许与其它 CC BY-SA 4.0 数据同层隔离导出；本轮夹具禁止发布。",
+    "original_layer_path": "data/fixtures/lexicon/lexicon_original_layer.json",
+    "rule": "原文层与整理释义层分文件输出，禁止混写；每条释义必须带来源、许可证和 evidence_ids。",
+    "separate_files": true
+  },
+  "limitations": [
+    "本地夹具是自拟结构与节选文本，不是 Wikimedia 官方转储。",
+    "所有输入证据按不可信外部内容处理，保留 untrusted 与 instruction_isolation 标记。",
+    "整理释义层均为 pending，发布前需人工校勘并核对原始页面、修订版本和许可。",
+    "CC BY-SA 4.0 层须单独隔离并履行署名、许可链接、修改说明和相同方式共享义务。",
+    "本轮不解析 MediaWiki XML 转储，也不联网获取真实页面。"
+  ],
+  "outputs": [
+    {
+      "bytes": 2133,
+      "path": "data/fixtures/lexicon/lexicon_original_layer.json",
+      "record_count": 3,
+      "role": "original_text_layer",
+      "sha256": "a1245956d164b76de1136b2cdbc19eb38dc5cea7a13e92b7949c37deed6700b7"
+    },
+    {
+      "bytes": 5783,
+      "path": "data/fixtures/lexicon/lexicon_curated_layer.json",
+      "record_count": 7,
+      "role": "curated_definition_layer",
+      "sha256": "bb22a528ec0d0047b2fbee795229cf82145cb90dfbfde477196571e6a5bad8a6"
+    },
+    {
+      "bytes": 8447,
+      "path": "data/fixtures/lexicon/lexicon_evidence.json",
+      "record_count": 10,
+      "role": "evidence_records",
+      "sha256": "012aa1f389a5b124360288a4684f71937306561e3c1318395fe7399777ad3afa"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "fixture_release_allowed": false,
+      "fixture_version": "fixture-2026-12-30",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "registry_review_status": "conditionally_approved",
+      "registry_url": "https://zh.wikisource.org/",
+      "release_allowed_by_registry": true,
+      "source_id": "zh_wikisource"
+    },
+    {
+      "fixture_release_allowed": false,
+      "fixture_version": "fixture-2026-12-30",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "registry_review_status": "conditionally_approved",
+      "registry_url": "https://zh.wiktionary.org/",
+      "release_allowed_by_registry": true,
+      "source_id": "zh_wiktionary"
+    }
+  ],
+  "stats": {
+    "curated_definitions": 7,
+    "evidence_records": 10,
+    "original_records": 3
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "input": { "text": "春风吹绿柳，夜雨打红楼。" },
+  "status": "fail",
+  "profile": "strict",
+  "recognized": null,
+  "candidates": [],
+  "lines": [
+    { "index": 1, "text": "春风吹绿柳", "tones": ["平", "平", "平", "仄", "仄"] }
+  ],
+  "issues": [],
+  "reading_paths": [],
+  "sources": [],
+  "dataset_version": { "id": "poetry-core", "version": "2026.12.1" }
+}

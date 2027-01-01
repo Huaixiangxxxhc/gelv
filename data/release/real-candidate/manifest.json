@@ -1,0 +1,95 @@
+{
+  "checksum": "sha256:aca534344e29c0794f675affda0c1fbb8f263e28270eff0291fa741056c20818",
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "min_core_version": "0.1.0"
+  },
+  "components": [
+    {
+      "checksum": "sha256:14fbb024fa3e54073dd228fb6f5a965b82ec85bd3787d1ea72c4baad0712dbf1",
+      "kind": "poetry",
+      "license": "Apache-2.0",
+      "name": "poetry_real_subset",
+      "path": "components/poetry_real.json",
+      "source_ids": [
+        "shici_puppylab"
+      ],
+      "version": "local-clones-2026-12-30"
+    },
+    {
+      "checksum": "sha256:62ab8dca4213f8f18162c51d7d20985b67c109ed2f82e2557084e7a45a7a51a6",
+      "kind": "spectrum",
+      "license": "MIT (README declaration)",
+      "name": "ci_spectrum_real",
+      "path": "components/spectrum_real.json",
+      "source_ids": [
+        "chinese_poetry_analyzer"
+      ],
+      "version": "local-clones-2026-12-30"
+    },
+    {
+      "checksum": "sha256:4b4f150fbe0bb89dbc3d035e1a173fea6d3c36dc5590cbf4ac77723fefae2da4",
+      "kind": "allusion",
+      "license": "MIT (README declaration)",
+      "name": "allusion_real",
+      "path": "components/allusion_real.json",
+      "source_ids": [
+        "allusion_resource_database"
+      ],
+      "version": "local-clones-2026-12-30"
+    },
+    {
+      "checksum": "sha256:c37c54df8a87d6f2254090ac6f208073da5487fae0212bf7625eb9702becc4da",
+      "kind": "lexicon",
+      "license": "MIT",
+      "name": "lexicon_real_subset",
+      "path": "components/lexicon_real.json",
+      "source_ids": [
+        "yiyi_dictionary"
+      ],
+      "version": "local-clones-2026-12-30"
+    }
+  ],
+  "contract_version": "1.0.0",
+  "created_at": "2026-12-30",
+  "dataset_id": "poetry-core",
+  "name": "诗词格律核心数据集（真实源候选子集）",
+  "notes": "release_status=published；仅纳入四个 approved_for_release 真实来源的稳定子集，许可审查已按用户授权签字；隔离来源未纳入。",
+  "release_channel": "beta",
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "license": "MIT",
+      "snapshot": "34d02423529e07c66f42b738efacae2b065c0d86",
+      "source_id": "allusion_resource_database",
+      "title": "古汉语典故资源库",
+      "url": "https://github.com/KaijieMo-kj/Ancient-Chinese-Allusion-Resource-Database",
+      "version": "34d02423529e07c66f42b738efacae2b065c0d86"
+    },
+    {
+      "license": "MIT",
+      "snapshot": "d1cc97cac64b9d4b2aafc1e3409b1a7102642496",
+      "source_id": "chinese_poetry_analyzer",
+      "title": "flystar233/chinese-poetry-analyzer（本地真实快照）",
+      "url": "https://github.com/flystar233/chinese-poetry-analyzer",
+      "version": "d1cc97cac64b9d4b2aafc1e3409b1a7102642496"
+    },
+    {
+      "license": "Apache-2.0",
+      "snapshot": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+      "source_id": "shici_puppylab",
+      "title": "michaelliao/shici.puppylab.org",
+      "url": "https://github.com/michaelliao/shici.puppylab.org",
+      "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+    },
+    {
+      "license": "MIT",
+      "snapshot": "8ab317bb185d839f77652b4226e52cc1edffab30",
+      "source_id": "yiyi_dictionary",
+      "title": "HumSunTT/yiyi-dictionary（本地真实快照）",
+      "url": "https://github.com/HumSunTT/yiyi-dictionary",
+      "version": "8ab317bb185d839f77652b4226e52cc1edffab30"
+    }
+  ],
+  "version": "real-candidate-2026-12-30"
+}

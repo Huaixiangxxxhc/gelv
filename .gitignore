@@ -1,0 +1,49 @@
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local tooling and build output
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+dist/
+tmp/
+*.tmp
+*.bak
+node_modules/
+target/
+**/target/
+*.log
+.pnpm-store/
+*.tsbuildinfo
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Secrets and local user data
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secret/
+secrets/
+
+# Harness Mix local runtime data
+.harness-mix/
+
+# Wave 2 本地构建产物（由 CI / 打包脚本生成，不入库）
+apps/mobile/windows/runner/metre_ffi.dll
+apps/mobile/dist/
+apps/mobile/android/app/src/main/jniLibs/
+apps/mobile/android/.gradle/
+apps/mobile/android/local.properties
+apps/mobile/ios/Flutter/ephemeral/

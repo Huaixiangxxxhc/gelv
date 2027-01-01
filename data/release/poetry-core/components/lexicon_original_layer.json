@@ -1,0 +1,70 @@
+{
+  "dataset": {
+    "fixture_only": true,
+    "id": "lexicon-open-fixture",
+    "release_allowed": false,
+    "schema_version": "1.0.0",
+    "version": "fixture-2026-12-30"
+  },
+  "layer": "original_text",
+  "layer_policy": {
+    "evidence_schema": "https://schemas.gelv.local/ai/evidence.schema.json",
+    "mixed_license_allowed": false,
+    "original_and_curated_separated": true,
+    "share_alike": true
+  },
+  "records": [
+    {
+      "evidence_ids": [
+        "ev_ws_cc883a411c2630d0381b"
+      ],
+      "headword": "一",
+      "id": "lex_orig_cc883a411c2630d0381b",
+      "layer": "original_text",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "review_status": "pending",
+      "section": "一部",
+      "share_alike": true,
+      "source_id": "zh_wikisource",
+      "source_version": "fixture-2026-12-30",
+      "text": "惟初太始，道立于一，造分天地，化成万物。",
+      "work": "说文解字"
+    },
+    {
+      "evidence_ids": [
+        "ev_ws_8466a0078f61eabfab7b"
+      ],
+      "headword": "山",
+      "id": "lex_orig_8466a0078f61eabfab7b",
+      "layer": "original_text",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "review_status": "pending",
+      "section": "山部",
+      "share_alike": true,
+      "source_id": "zh_wikisource",
+      "source_version": "fixture-2026-12-30",
+      "text": "山，宣也。宣气散，生万物，有石而高。",
+      "work": "说文解字"
+    },
+    {
+      "evidence_ids": [
+        "ev_ws_6005663696c64e25aeec"
+      ],
+      "headword": "日",
+      "id": "lex_orig_6005663696c64e25aeec",
+      "layer": "original_text",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "review_status": "pending",
+      "section": "日部",
+      "share_alike": true,
+      "source_id": "zh_wikisource",
+      "source_version": "fixture-2026-12-30",
+      "text": "日，实也。太阳之精不亏。",
+      "work": "说文解字"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

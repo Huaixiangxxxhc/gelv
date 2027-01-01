@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/ai/tool-definition.schema.json",
+  "title": "AI 工具定义",
+  "description": "单个工具的输入输出 schema、网络与只读属性、超时和条数上限。",
+  "type": "object",
+  "required": [
+    "name",
+    "title",
+    "description",
+    "category",
+    "input_schema",
+    "output_schema",
+    "network_access",
+    "read_only",
+    "requires_user_consent",
+    "credential_policy",
+    "timeout_ms",
+    "max_results",
+    "max_quote_chars"
+  ],
+  "properties": {
+    "name": {
+      "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/toolName"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "enum": ["validation", "spectrum", "matching", "lexicon", "web"]
+    },
+    "input_schema": {
+      "type": ["object", "boolean"],
+      "description": "工具参数 JSON Schema"
+    },
+    "output_schema": {
+      "type": ["object", "boolean"],
+      "description": "工具成功返回 result 的 JSON Schema"
+    },
+    "network_access": {
+      "type": "boolean",
+      "description": "是否需要外部网络"
+    },
+    "read_only": {
+      "type": "boolean",
+      "description": "是否只读，不产生业务侧写操作"
+    },
+    "requires_user_consent": {
+      "type": "boolean",
+      "description": "调用前是否必须取得用户显式授权"
+    },
+    "credential_policy": {
+      "const": "never_in_payload",
+      "description": "API Key 等凭据不得出现在工具参数中"
+    },
+    "timeout_ms": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 30000
+    },
+    "max_results": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50
+    },
+    "max_quote_chars": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1200
+    }
+  },
+  "additionalProperties": false
+}

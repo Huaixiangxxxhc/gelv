@@ -1,0 +1,574 @@
+{
+  "dataset": {
+    "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+    "id": "poetry-real-fixture",
+    "license": "Apache-2.0",
+    "sample_rule": "11 个朝代目录按名称排序，每朝代相对路径升序取前 3 首；total=53057",
+    "source_id": "shici_puppylab",
+    "version": "sample-33-of-53057"
+  },
+  "records": [
+    {
+      "author": "傅玄",
+      "dynasty": "三国两晋",
+      "form": "未知",
+      "id": "poetry_real_a5784dc45fcf1b75",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "03.三国两晋/傅玄/吴楚歌.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "燕人美兮赵女佳，\n其室则迩兮限层崖。\n云为车兮风为马，\n玉在山兮兰在野。\n云无期兮风有止，\n思多端兮谁能理？",
+      "title": "吴楚歌"
+    },
+    {
+      "author": "傅玄",
+      "dynasty": "三国两晋",
+      "form": "未知",
+      "id": "poetry_real_a8625b7555dd1c77",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "03.三国两晋/傅玄/西长安行.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "所思兮何在？\n乃在西长安。\n何用存问妾？\n香□双珠环。\n何用重存问？\n羽爵翠琅玕。\n今我兮闻君，\n更有兮异心。\n香亦不可烧，\n环亦不可沉。\n香烧日有歇，\n环沉日自深。",
+      "title": "西长安行"
+    },
+    {
+      "author": "傅玄",
+      "dynasty": "三国两晋",
+      "form": "未知",
+      "id": "poetry_real_d44f30aaa2674599",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "03.三国两晋/傅玄/豫章行苦相篇.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "苦相身为女，\n卑陋难再陈。\n男儿当门户，\n堕地自生神。\n雄心志四海，\n万里望风尘。\n女育无欣爱，\n不为家所珍。\n长大逃深室，\n藏头羞见人。\n垂泪适他乡，\n忽如雨绝云。\n低头和颜色，\n素齿结朱唇。\n跪拜无复数，\n婢妾如严宾。\n情合同云汉，\n葵藿仰阳春。\n心乖甚水火，\n百恶集其身。\n玉颜随年变，\n丈夫多好新。\n昔为形与影，\n今为胡与秦。\n胡秦时相见，\n一绝逾参辰。",
+      "title": "豫章行苦相篇"
+    },
+    {
+      "author": "三于真人",
+      "dynasty": "元代",
+      "form": "词",
+      "id": "poetry_real_8d754213c990c95d",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "08.元代/三于真人/无愁可解.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "古往今来，\n多忧少喜，\n淳化太平难值。\n幸逢圣贤出世。\n布道德、谈罗天地。\n上界真人权下世。\n御万国、不劳神器。\n中外偃武修文，\n敬贤尚德，\n致清平瑞。\n何以上答天恩，\n佳时念、因循等闲虚费。\n要先崇俭约，\n务饱暖、不贪名利。\n向玄门求奥秘。\n戒嗜欲、保安和气。\n更心上物物，\n头放下，",
+      "title": "无愁可解"
+    },
+    {
+      "author": "三于真人",
+      "dynasty": "元代",
+      "form": "词",
+      "id": "poetry_real_415d10076d606d72",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "08.元代/三于真人/满庭芳.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "落魄闲人，\n逍遥懒汉，\n逢人不语西东。\n腾腾兀兀，\n来往似尘中。\n乞化前街后巷，\n安居住、古庙闲宫。\n傍人问，\n这般懒汉，\n却是甚家风。\n诸公。\n休分辩，\n三清上圣，\n钟吕为宗。\n拜丘刘谭马，\n斡运神功。\n得处玄玄妙用，\n清虚志、款款朦胧。\n真空就，\n长生话，\n三教习习通。",
+      "title": "满庭芳"
+    },
+    {
+      "author": "三于真人",
+      "dynasty": "元代",
+      "form": "词",
+      "id": "poetry_real_9580f5ae91a551c6",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "08.元代/三于真人/绣停针.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "道难说。\n要□悟般般，\n尽皆明彻。\n剔透玲珑，\n回光返照，\n不在拈花摘叶。\n动生差别。\n休举念、强生枝节。\n本来模样，\n清清净净，\n有何言说。\n须凭志猛烈。\n仗慧剑落处，\n斩钉截铁。\n击碎恩山，\n跳出爱海，\n打破虚空休歇。\n气神欢悦。\n运九阳、炼成红雪。\n彩霞影里，\n捧出一轮皓月。",
+      "title": "绣停针"
+    },
+    {
+      "author": "伯夷叔齐",
+      "dynasty": "先秦",
+      "form": "未知",
+      "id": "poetry_real_f4f1c1478ebded61",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "01.先秦/伯夷叔齐/采薇歌.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "登彼西山兮，\n采其薇矣。\n以暴易暴兮，\n不知其非矣。\n神农虞夏，\n忽焉没兮。\n吾适安归矣。\n吁嗟徂兮，\n命之衰矣。",
+      "title": "采薇歌"
+    },
+    {
+      "author": "先秦无名氏",
+      "dynasty": "先秦",
+      "form": "未知",
+      "id": "poetry_real_7b64ce307a593c19",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "01.先秦/先秦无名氏/三秦民谣.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "武功太白，\n去天三百。\n孤云两角，\n去天一握。\n山水险阻，\n黄金子午。\n蛇盘鸟栊，\n势与天通。",
+      "title": "三秦民谣"
+    },
+    {
+      "author": "先秦无名氏",
+      "dynasty": "先秦",
+      "form": "未知",
+      "id": "poetry_real_6fbe73e5521b3365",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "01.先秦/先秦无名氏/击壤歌.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "日出而作，\n日入而息。\n凿井而饮，\n耕田而食。\n帝力于我何有哉。",
+      "title": "击壤歌"
+    },
+    {
+      "author": "何逊",
+      "dynasty": "南北朝",
+      "form": "五律",
+      "id": "poetry_real_7031c2120dc9e4e6",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "04.南北朝/何逊/与胡兴安夜别.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "居人行转轼，\n客子暂维舟。\n念此一筵笑，\n分为两地愁。\n路湿寒塘草，\n月映清淮流。\n方抱新离恨，\n独守故园秋。",
+      "title": "与胡兴安夜别"
+    },
+    {
+      "author": "何逊",
+      "dynasty": "南北朝",
+      "form": "未知",
+      "id": "poetry_real_8559ed109a03c682",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "04.南北朝/何逊/与苏九德别.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "宿昔梦颜色，\n咫尺思言偃。\n何况杳来期，\n各在天一面。\n踟蹰暂举酒，\n倏忽不相见。\n春草似青袍，\n秋月如团扇。\n三五出重云，\n当知我忆君。\n萋萋若被径，\n怀抱不相闻。",
+      "title": "与苏九德别"
+    },
+    {
+      "author": "何逊",
+      "dynasty": "南北朝",
+      "form": "五律",
+      "id": "poetry_real_3e677fac5cf8d224",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "04.南北朝/何逊/临行与故游夜别.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "历稔共追随，\n一旦辞群匹。\n复如东注水，\n未有西归日。\n夜雨滴空阶，\n晓灯暗离室。\n相悲各罢酒，\n何时同促膝？",
+      "title": "临行与故游夜别"
+    },
+    {
+      "author": "丁仙芝",
+      "dynasty": "唐代",
+      "form": "五律",
+      "id": "poetry_real_41030b1e331db98f",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "06.唐代/丁仙芝/京中守岁.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "守岁多然烛，\n通宵莫掩扉。\n客愁当暗满，\n春色向明归。\n玉斗巡初匝，\n银河落渐微。\n开正献岁酒，\n千里间庭闱。",
+      "title": "京中守岁"
+    },
+    {
+      "author": "丁仙芝",
+      "dynasty": "唐代",
+      "form": "五律",
+      "id": "poetry_real_10259f0a05f4780a",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "06.唐代/丁仙芝/剡谿馆闻笛.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "夜久闻羌笛，\n寥寥虚客堂。\n山空响不散，\n谿静曲宜长。\n草木生边气，\n城池泛夕凉。\n虚然异风出，\n仿佛宿平阳。",
+      "title": "剡谿馆闻笛"
+    },
+    {
+      "author": "丁仙芝",
+      "dynasty": "唐代",
+      "form": "未知",
+      "id": "poetry_real_2b26421530da8db7",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "06.唐代/丁仙芝/句.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "穷花常闭户，\n秋城闻捣衣。\n树回早秋色，\n川长迟落晖。\n（见《吟窗杂录》）",
+      "title": "句"
+    },
+    {
+      "author": "丁仙现",
+      "dynasty": "宋代",
+      "form": "词",
+      "id": "poetry_real_5c5e648c4a972550",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "07.宋代/丁仙现/绛都春.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "融和又报。\n乍瑞霭霁色，\n皇州春早。\n翠幰竞飞，\n玉勒争驰都门道。\n鳌山彩结蓬莱岛。\n向晚色、双龙衔照。\n绛绡楼上，\n彤芝盖底，\n仰瞻天表。\n缥缈。\n风传帝乐，\n庆三殿共赏，\n群仙同到。\n迤逦御香，\n飘满人间闻嬉笑。\n须臾一点星球小。\n渐隐隐、鸣鞘声杳。\n游人月下归来，\n洞天未晓。",
+      "title": "绛都春"
+    },
+    {
+      "author": "丁几仲",
+      "dynasty": "宋代",
+      "form": "词",
+      "id": "poetry_real_e605e4e43f4bde36",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "07.宋代/丁几仲/贺新郎.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "喜溢蟾宫梦。\n起推衣、平章宝桂，\n湿鸦飞动。\n果报佳音传络秀，\n丹穴雏生彩凤。\n想孔释、亲来抱送。\n不羡徐卿秋水澈，\n试闻声、识破真英种。\n培杞梓，\n待时用。\n当年绛帐承新宠。\n问何如归来，\n碧荷香重。\n都是刘郎看承处，\n多少温柔从臾。\n会起我嘉宾钦竦。\n左氏公羊，\n从初所学，\n看家传、声誉今腾涌。\n拚醉舞，\n与谁共。",
+      "title": "贺新郎"
+    },
+    {
+      "author": "丁宥",
+      "dynasty": "宋代",
+      "form": "词",
+      "id": "poetry_real_9cea0df255a22716",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "07.宋代/丁宥/水龙吟.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "雁风吹裂云痕，\n小楼一线斜阳影。\n残蝉抱柳，\n寒蛩入户，\n凄音忍听。\n愁不禁秋，\n梦还惊客，\n青灯孤枕。\n未更深，\n早是梧桐泫露，\n那更度、兰宵永。\n空叹银屏金井。\n醉乡醒、温柔乡冷。\n征尘倦扑，\n闲花谩舞，\n何心管领。\n葱指冰弦，\n蕙怀春锦，\n楚梅风韵。\n怅芙蓉城杳，\n蓝云依黯，\n锁巫峰暝。",
+      "title": "水龙吟"
+    },
+    {
+      "author": "于谦",
+      "dynasty": "明代",
+      "form": "七绝",
+      "id": "poetry_real_06a9c64538dcb008",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "09.明代/于谦/入京.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "绢帕麻菇与线香，\n本资民用反为殃。\n清风两袖朝天去，\n免得闾阎话短长。",
+      "title": "入京"
+    },
+    {
+      "author": "于谦",
+      "dynasty": "明代",
+      "form": "七律",
+      "id": "poetry_real_ca6c0cc9595952c8",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "09.明代/于谦/岳忠武王祠.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "匹马南来渡浙河，\n汴城宫阙远嵯峨。\n中兴诸将谁降敌，\n负国奸臣主议和。\n黄叶古祠寒雨积，\n清山荒冢白云多。\n如何一别朱仙镇，\n不见将军奏凯歌。",
+      "title": "岳忠武王祠"
+    },
+    {
+      "author": "于谦",
+      "dynasty": "明代",
+      "form": "七绝",
+      "id": "poetry_real_9f0b7300cfb08138",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "09.明代/于谦/石灰吟.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "千锤万凿出深山，\n烈火焚烧若等闲。\n粉骨碎身全不怕，\n要留清白在人间。",
+      "title": "石灰吟"
+    },
+    {
+      "author": "两汉乐府",
+      "dynasty": "汉代",
+      "form": "未知",
+      "id": "poetry_real_26d7185912c156cf",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "02.汉代/两汉乐府/上山采蘼芜.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "上山采蘼芜，\n下山逢故夫。\n长跪问故夫，\n新人复何如？\n新人虽完好，\n未若故人姝。\n颜色类相似，\n手爪不相如。\n新人从门入，\n故人从閤去。\n新人工织缣，\n故人工织素。\n织缣日一匹，\n织素五丈余。\n将缣来比素，\n新人不如故。",
+      "title": "上山采蘼芜"
+    },
+    {
+      "author": "两汉乐府",
+      "dynasty": "汉代",
+      "form": "未知",
+      "id": "poetry_real_14e1c6cb7d185f75",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "02.汉代/两汉乐府/平陵东.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "平陵东，\n松柏桐，\n不知何人劫义公。\n劫义公，\n在高堂下，\n交钱百万两走马。\n两走马，\n亦诚难，\n顾见追吏心中恻。\n心中恻，\n血出漉，\n归告我家卖黄犊。",
+      "title": "平陵东"
+    },
+    {
+      "author": "两汉乐府",
+      "dynasty": "汉代",
+      "form": "五律",
+      "id": "poetry_real_f477c9d1c2b85c41",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "02.汉代/两汉乐府/悲歌.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "悲歌可以当泣，\n远望可以当归。\n思念故乡，\n郁郁累累。\n欲归家无人，\n欲渡河无船。\n心思不能言，\n肠中车轮转。",
+      "title": "悲歌"
+    },
+    {
+      "author": "严复",
+      "dynasty": "清代",
+      "form": "五律",
+      "id": "poetry_real_50e35bd1a224e5ab",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "10.清代/严复/戊戍八月感事.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "求治翻为罪，\n明时误爱才。\n伏尸名士贱，\n称疾诏书哀。\n燕市天如晦，\n宣南雨又来。\n临河鸣犊叹，\n莫遣才心灰。",
+      "title": "戊戍八月感事"
+    },
+    {
+      "author": "何绍基",
+      "dynasty": "清代",
+      "form": "七绝",
+      "id": "poetry_real_2773d891dd68cd7c",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "10.清代/何绍基/沪上杂书.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "新闸才开老闸过，\n楼台金碧照江波。\n愁风闷雨人无寐，\n海国平分鬼气多。",
+      "title": "沪上杂书"
+    },
+    {
+      "author": "冯班",
+      "dynasty": "清代",
+      "form": "七绝",
+      "id": "poetry_real_c999ef83c46bbaa7",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "10.清代/冯班/有赠.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "隔岸吹唇日沸天，\n羽书惟道欲投鞭。\n八公山色还苍翠，\n虚对围棋忆谢玄。",
+      "title": "有赠"
+    },
+    {
+      "author": "吉鸿昌",
+      "dynasty": "近现代",
+      "form": "五绝",
+      "id": "poetry_real_5169de0a46c20b6e",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "11.近现代/吉鸿昌/恨不抗日死.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "恨不抗日死，\n留作今日羞。\n国破尚如此，\n我何惜此头。",
+      "title": "恨不抗日死"
+    },
+    {
+      "author": "弘一",
+      "dynasty": "近现代",
+      "form": "五绝",
+      "id": "poetry_real_81047b7e763a36c7",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "11.近现代/弘一/咏菊.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "亭亭菊一支，\n高标矗晚节。\n云何色殷红，\n殉道夜流血。",
+      "title": "咏菊"
+    },
+    {
+      "author": "毛泽东",
+      "dynasty": "近现代",
+      "form": "七绝",
+      "id": "poetry_real_e31d7e52d7aed198",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "11.近现代/毛泽东/七古.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "独坐池塘如虎踞，\n绿荫树下养精神。\n春来我不先开口，\n哪个虫儿敢作声。",
+      "title": "七古"
+    },
+    {
+      "author": "孙万寿",
+      "dynasty": "隋代",
+      "form": "未知",
+      "id": "poetry_real_2effb45fb9cb1b59",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "05.隋代/孙万寿/早发扬州还乡邑.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "关不再见，\n怅望穷此晨。\n山烟蔽钟阜。\n水雾隐江津。\n洲渚敛寒色，\n杜若变芳春。\n无复归飞羽，\n空悲沙塞尘。",
+      "title": "早发扬州还乡邑"
+    },
+    {
+      "author": "尹式",
+      "dynasty": "隋代",
+      "form": "未知",
+      "id": "poetry_real_9e3a93e2908eb912",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "05.隋代/尹式/别宋常侍.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "人杜陵北，\n送客汉川东。\n无论去与住，\n俱是一飘蓬。\n秋鬓含霜白，\n衰颜倚酒红。\n别有相思处，\n啼鸟杂夜风。",
+      "title": "别宋常侍"
+    },
+    {
+      "author": "明余庆",
+      "dynasty": "隋代",
+      "form": "未知",
+      "id": "poetry_real_624c976187d5316d",
+      "rhythm": null,
+      "source": {
+        "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "license": "Apache-2.0",
+        "source_id": "shici_puppylab",
+        "source_path": "05.隋代/明余庆/从军行.txt",
+        "version": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba"
+      },
+      "tags": [],
+      "text": "边烽乱惊，\n十万且横行。\n风卷常山阵，\n笳喧细柳营。\n剑花寒不落，\n弓月晓逾明。\n会取淮南地，\n持作朔方城。",
+      "title": "从军行"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

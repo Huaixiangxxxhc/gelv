@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "report_id": "rpt_fail_0001",
+  "generated_at": "2026-12-30T08:05:00Z",
+  "input": {
+    "text": "春风吹绿柳，夜雨打红楼。举杯邀明月，低眉念故人。",
+    "genre": "shi",
+    "profile": "strict",
+    "rhyme_system": "ping_shui_106",
+    "script": "simplified",
+    "include_explain": true
+  },
+  "status": "fail",
+  "profile": "strict",
+  "recognized": {
+    "genre": "shi",
+    "form": "五言绝句",
+    "variant_id": "shi.wuyan.jueju.pingqi",
+    "standard": "ping_shui_106",
+    "confidence": 0.97
+  },
+  "candidates": [
+    {
+      "genre": "shi",
+      "form": "五言绝句",
+      "variant_id": "shi.wuyan.jueju.pingqi",
+      "score": 0.97,
+      "matched": ["句数=4", "每句 5 字"],
+      "conflicts": ["第 3 句第 2 字平仄不合", "第 3、4 句失粘失对", "第 4 句韵脚出韵"]
+    }
+  ],
+  "lines": [
+    {
+      "index": 1,
+      "text": "春风吹绿柳",
+      "tones": ["平", "平", "平", "仄", "仄"],
+      "issue_ids": []
+    },
+    {
+      "index": 2,
+      "text": "夜雨打红楼",
+      "tones": ["仄", "仄", "仄", "平", "平"],
+      "rhyme": "下平十一尤",
+      "issue_ids": []
+    },
+    {
+      "index": 3,
+      "text": "举杯邀明月",
+      "tones": ["仄", "平", "平", "平", "仄"],
+      "issue_ids": ["iss_1", "iss_2"]
+    },
+    {
+      "index": 4,
+      "text": "低眉念故人",
+      "tones": ["平", "平", "仄", "仄", "平"],
+      "rhyme": "上平十一真",
+      "issue_ids": ["iss_3", "iss_4"]
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "iss_1",
+      "rule_id": "shi.wuyan.jueju.line3.fixed_tone",
+      "rule_type": "fixed_tone",
+      "severity": "error",
+      "line": 3,
+      "char_index": 1,
+      "expected": "仄",
+      "actual": "平",
+      "message": "第三句第二字应为仄声，“杯”读平声。",
+      "status": "confirmed"
+    },
+    {
+      "issue_id": "iss_2",
+      "rule_id": "shi.wuyan.jueju.adhesion",
+      "rule_type": "adhesion",
+      "severity": "error",
+      "line": 3,
+      "char_index": 1,
+      "expected": "仄",
+      "actual": "平",
+      "message": "第三句与第二句第二字失粘（第二句“雨”仄，第三句“杯”平）。",
+      "status": "confirmed"
+    },
+    {
+      "issue_id": "iss_3",
+      "rule_id": "shi.wuyan.jueju.opposition",
+      "rule_type": "opposition",
+      "severity": "error",
+      "line": 4,
+      "char_index": 1,
+      "expected": "仄",
+      "actual": "平",
+      "message": "第四句与第三句第二字失对（第三句“杯”平，第四句“眉”平）。",
+      "status": "confirmed"
+    },
+    {
+      "issue_id": "iss_4",
+      "rule_id": "shi.wuyan.jueju.rhyme",
+      "rule_type": "rhyme",
+      "severity": "error",
+      "line": 4,
+      "char_index": 4,
+      "expected": "下平十一尤",
+      "actual": "上平十一真",
+      "message": "第四句韵脚“人”属上平十一真，与第二句韵脚“楼”（下平十一尤）不押韵。",
+      "suggestion": "改为同属下平十一尤的韵字，如“愁”“舟”“秋”。",
+      "status": "confirmed",
+      "source": { "source_id": "ping_shui_106", "title": "平水韵（106 部）", "version": "2026.12", "license": "public-domain" }
+    }
+  ],
+  "reading_paths": [
+    {
+      "path_id": "path_default",
+      "label": "默认读音路径",
+      "status": "invalid",
+      "score": 0.71,
+      "selection": "杯=bēi（平），眉=méi（平），人=rén（上平十一真）",
+      "chars": [
+        { "line": 3, "char_index": 1, "char": "杯", "tone": "平", "pinyin": "bēi" },
+        { "line": 4, "char_index": 1, "char": "眉", "tone": "平", "pinyin": "méi" },
+        { "line": 4, "char_index": 4, "char": "人", "tone": "平", "pinyin": "rén", "rhyme": "上平十一真" }
+      ],
+      "violations": ["iss_1", "iss_2", "iss_3", "iss_4"]
+    }
+  ],
+  "sources": [
+    { "source_id": "ping_shui_106", "title": "平水韵（106 部）", "version": "2026.12", "license": "public-domain" },
+    { "source_id": "poetry_fixture", "title": "自拟测试夹具（非真实作品）", "version": "fixture-v1", "license": "public-domain" }
+  ],
+  "dataset_version": {
+    "id": "poetry-core",
+    "version": "2026.12.1",
+    "schema_version": "1.0.0"
+  },
+  "explain": "按五言绝句（平起首句不入韵）判定：第三句第二字平仄不合、失粘；第四句失对且韵脚出韵。"
+}

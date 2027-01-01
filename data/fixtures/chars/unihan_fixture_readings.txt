@@ -1,0 +1,13 @@
+# Fixture-only synthetic excerpt for DS-003. Not fetched from Unicode.
+# Intended Unicode version: 15.1.0
+# kHanyuPinlu frequency counts below are illustrative test values, not official data.
+U+4E00	kMandarin	yī
+U+5973	kMandarin	nǚ
+U+5C71	kMandarin	shān
+U+65E5	kMandarin	rì
+U+767D	kMandarin	bái
+U+770B	kMandarin	kàn kān
+U+770B	kHanyuPinlu	kàn(20) kān(2)
+U+9732	kMandarin	lù lòu
+U+99AC	kMandarin	mǎ
+U+9A6C	kMandarin	mǎ

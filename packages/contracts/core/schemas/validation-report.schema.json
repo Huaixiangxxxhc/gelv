@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/core/validation-report.schema.json",
+  "title": "格律校验报告",
+  "description": "规则引擎的统一输出契约：包含输入、识别结果、逐句逐字明细、问题列表、多音字读音路径、来源与数据集版本。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "input",
+    "status",
+    "profile",
+    "recognized",
+    "candidates",
+    "lines",
+    "issues",
+    "reading_paths",
+    "sources",
+    "dataset_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "description": "报告契约版本，如 1.0.0"
+    },
+    "report_id": {
+      "type": "string",
+      "description": "报告唯一标识（落库或导出时使用）"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "报告生成时间（RFC 3339）"
+    },
+    "input": {
+      "type": "object",
+      "description": "校验输入参数",
+      "required": ["text"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1, "description": "用户输入的原文" },
+        "genre": {
+          "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/genre"
+        },
+        "profile": {
+          "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/profile"
+        },
+        "rhyme_system": {
+          "type": "string",
+          "description": "指定韵书体系；auto 表示自动"
+        },
+        "script": {
+          "type": "string",
+          "enum": ["auto", "simplified", "traditional"],
+          "description": "输入文字字形：auto=自动，simplified=简体，traditional=繁体"
+        },
+        "include_explain": {
+          "type": "boolean",
+          "description": "是否返回逐条解释"
+        }
+      },
+      "additionalProperties": false
+    },
+    "status": {
+      "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/validationStatus"
+    },
+    "profile": {
+      "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/profile"
+    },
+    "recognized": {
+      "description": "自动识别出的文体与格体；无法识别时为 null",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["genre", "form"],
+          "properties": {
+            "genre": {
+              "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/genre"
+            },
+            "form": { "type": "string", "description": "体裁名称，如 五言绝句、七言律诗" },
+            "variant_id": { "type": "string", "description": "命中的格体/谱体 id" },
+            "standard": { "type": "string", "description": "判定所用标准配置或韵书体系" },
+            "confidence": { "type": "number", "minimum": 0, "maximum": 1, "description": "识别置信度（0-1）" }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "candidates": {
+      "type": "array",
+      "description": "候选文体/格体列表（含得分与冲突条件）",
+      "items": {
+        "type": "object",
+        "required": ["form", "score"],
+        "properties": {
+          "genre": {
+            "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/genre"
+          },
+          "form": { "type": "string", "description": "候选体裁" },
+          "variant_id": { "type": "string", "description": "候选格体 id" },
+          "score": { "type": "number", "minimum": 0, "maximum": 1, "description": "候选得分（0-1）" },
+          "matched": { "type": "array", "items": { "type": "string" }, "description": "命中的条件" },
+          "conflicts": { "type": "array", "items": { "type": "string" }, "description": "冲突条件" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "description": "逐句明细",
+      "items": {
+        "type": "object",
+        "required": ["index", "text", "tones"],
+        "properties": {
+          "index": { "type": "integer", "minimum": 1, "description": "句号（从 1 开始）" },
+          "text": { "type": "string", "description": "该句原文" },
+          "tones": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/tone" },
+            "description": "逐字平仄序列"
+          },
+          "rhyme": { "type": "string", "description": "该句韵脚所属韵部；不押韵时省略" },
+          "rhyme_group": { "type": "string", "description": "韵部信息（与 rhyme 同义，供前端展示）" },
+          "chars": {
+            "type": "array",
+            "description": "逐字明细（可选，用于逐字高亮与多音字候选展示）",
+            "items": {
+              "type": "object",
+              "required": ["index", "char", "tone"],
+              "properties": {
+                "index": { "type": "integer", "minimum": 0, "description": "字索引（从 0 开始）" },
+                "char": { "type": "string", "minLength": 1, "description": "汉字" },
+                "tone": { "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/tone" },
+                "pinyin": { "type": "string", "description": "采用的拼音" },
+                "rhyme": { "type": "string", "description": "所属韵部" },
+                "ok": { "type": "boolean", "description": "该字是否满足当前格律约束" },
+                "candidates": {
+                  "type": "array",
+                  "description": "该字的多音字候选读音",
+                  "items": {
+                    "type": "object",
+                    "required": ["tone", "pinyin", "source_id"],
+                    "properties": {
+                      "tone": { "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/tone" },
+                      "pinyin": { "type": "string" },
+                      "rhyme": { "type": "string" },
+                      "source_id": { "type": "string" },
+                      "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "issue_ids": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "本句命中的 issue_id 列表"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "issues": {
+      "type": "array",
+      "description": "问题列表；每项定位到句、字与规则编号",
+      "items": {
+        "type": "object",
+        "required": ["issue_id", "rule_id", "rule_type", "severity", "message"],
+        "properties": {
+          "issue_id": { "type": "string", "description": "问题唯一标识" },
+          "rule_id": { "type": "string", "description": "命中的规则编号" },
+          "rule_type": { "type": "string", "description": "规则类型（与规则 DSL 的 rule_type 对应）" },
+          "severity": { "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/severity" },
+          "line": { "type": "integer", "minimum": 1, "description": "句号（从 1 开始）" },
+          "char_index": { "type": "integer", "minimum": 0, "description": "字索引（从 0 开始）" },
+          "expected": { "type": "string", "description": "期望值（如 仄）" },
+          "actual": { "type": "string", "description": "实际值（如 平）" },
+          "message": { "type": "string", "description": "面向用户的中文说明" },
+          "suggestion": { "type": "string", "description": "可选的修改建议" },
+          "status": {
+            "type": "string",
+            "enum": ["confirmed", "pending"],
+            "description": "问题状态：confirmed=确定，pending=待确认（如多音字歧义）"
+          },
+          "source": {
+            "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/sourceRef"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "reading_paths": {
+      "type": "array",
+      "description": "多音字与歧义的读音路径：优先返回满足度最高的路径，同时保留其他可行路径",
+      "items": {
+        "type": "object",
+        "required": ["path_id", "status", "score", "chars"],
+        "properties": {
+          "path_id": { "type": "string", "description": "路径唯一标识" },
+          "label": { "type": "string", "description": "路径的中文说明" },
+          "status": {
+            "type": "string",
+            "enum": ["valid", "invalid", "pending"],
+            "description": "该路径的判定结果"
+          },
+          "score": { "type": "number", "minimum": 0, "maximum": 1, "description": "路径整体满足度（0-1）" },
+          "selection": { "type": "string", "description": "该路径选用的读音摘要" },
+          "chars": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["line", "char_index", "char", "tone", "pinyin"],
+              "properties": {
+                "line": { "type": "integer", "minimum": 1 },
+                "char_index": { "type": "integer", "minimum": 0 },
+                "char": { "type": "string" },
+                "tone": { "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/tone" },
+                "pinyin": { "type": "string" },
+                "rhyme": { "type": "string" }
+              },
+              "additionalProperties": false
+            }
+          },
+          "violations": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "该路径命中的 issue_id 列表"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "description": "本次判定引用的全部来源",
+      "items": { "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/sourceRef" }
+    },
+    "dataset_version": {
+      "$ref": "https://schemas.gelv.local/core/common.schema.json#/$defs/datasetRef"
+    },
+    "explain": {
+      "type": "string",
+      "description": "可选的完整解释文本（include_explain=true 时返回）"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": { "status": { "const": "pending" } },
+        "required": ["status"]
+      },
+      "then": {
+        "properties": {
+          "reading_paths": { "minItems": 2 }
+        },
+        "description": "待确认（pending）报告必须至少给出两条读音路径"
+      }
+    },
+    {
+      "if": {
+        "properties": { "status": { "const": "fail" } },
+        "required": ["status"]
+      },
+      "then": {
+        "properties": {
+          "issues": {
+            "minItems": 1,
+            "contains": {
+              "type": "object",
+              "required": ["severity"],
+              "properties": { "severity": { "const": "error" } }
+            }
+          }
+        },
+        "description": "失败（fail）报告必须至少包含一条 error 级别问题"
+      }
+    }
+  ]
+}

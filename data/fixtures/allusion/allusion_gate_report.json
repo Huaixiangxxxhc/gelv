@@ -1,0 +1,483 @@
+{
+  "allowed_fixture_source_ids": [
+    "tongjiazi_resources",
+    "zh_wikisource"
+  ],
+  "candidate_decisions": [
+    {
+      "allowed_for_fixture": false,
+      "allowed_for_release": false,
+      "conditions": [],
+      "decision": "denied",
+      "license": {
+        "id": null,
+        "name": "README 声明 MIT，但仓库缺少 LICENSE 文件",
+        "scope_note": "缺少正式 LICENSE 文件且数据上游未核清，不能依据 README 声明认定整包数据可再分发。",
+        "status": "unverified",
+        "url": null
+      },
+      "name": "古汉语典故资源库",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed_by_registry": false,
+      "review_conclusion": "禁用。先在仓库补齐正式 LICENSE 并证明释义和语料来源可用于再分发，之后才能重新审核；当前不得进入生产数据集或发布包。",
+      "review_status": "prohibited",
+      "scraping_status": "unknown",
+      "share_alike": false,
+      "snapshot": {
+        "basis": "调研文档第 5 节记录的仓库状态；未在本轮联网复核。",
+        "commit": "34d02423529e07c66f42b738efacae2b065c0d86",
+        "fixed": true,
+        "version": "34d02423529e07c66f42b738efacae2b065c0d86"
+      },
+      "source_id": "allusion_resource_database",
+      "upstream_source": "维护者汇编的典故条目与标注语料；具体第三方辞书、释义和例句来源未核清。",
+      "url": "https://github.com/KaijieMo-kj/Ancient-Chinese-Allusion-Resource-Database"
+    },
+    {
+      "allowed_for_fixture": true,
+      "allowed_for_release": true,
+      "conditions": [
+        "固定 commit；保留 MIT 声明；逐条附上游出处；完成专家抽样复核并记录修订。",
+        "保留 MIT 版权与许可声明。",
+        "逐条保存借字、本字、音义关系和原始书证。",
+        "通假边界与书证须经专家复核后才能改为 approved。"
+      ],
+      "decision": "allowed_with_conditions",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "scope_note": "调研记录仓库采用 MIT；发布须保留版权与许可声明，并逐项核对义项和书证上游。",
+        "status": "clear",
+        "url": "https://spdx.org/licenses/MIT.html"
+      },
+      "name": "通假字资源库",
+      "quarantine_required": false,
+      "reasons": [],
+      "release_allowed_by_registry": true,
+      "review_conclusion": "通假专题核心候选。许可证明确，可进入导入与校勘流程；义项、书证和通假边界须抽样及专家复核后才能发布。",
+      "review_status": "conditionally_approved",
+      "scraping_status": "not_scraping",
+      "share_alike": false,
+      "snapshot": {
+        "basis": "调研文档第 5 节记录的仓库状态；导入前仍须重新固定版本并核对 LICENSE。",
+        "commit": "ac5273e854724ef33b8912e050afb984695a1065",
+        "fixed": true,
+        "version": "ac5273e854724ef33b8912e050afb984695a1065"
+      },
+      "source_id": "tongjiazi_resources",
+      "upstream_source": "维护者整理的通假字节点、关系对、标注语料与评测集；原始义项和书证需逐项回溯。",
+      "url": "https://github.com/frederick-wang/tongjiazi-resources"
+    },
+    {
+      "allowed_for_fixture": true,
+      "allowed_for_release": true,
+      "conditions": [
+        "使用官方转储固定快照；逐页保留来源和修订信息；履行署名、许可链接、修改说明和相同方式共享义务；隔离受限数据集。",
+        "仅使用固定的官方转储或明确本地快照作为书证。",
+        "履行 CC BY-SA 4.0 署名、许可链接、修改说明和相同方式共享义务。",
+        "CC BY-SA 书证与 MIT 关系元数据必须分层隔离导出。"
+      ],
+      "decision": "allowed_with_conditions",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0",
+        "scope_note": "页面文本适用 CC BY-SA 4.0；须署名、附许可链接、说明修改并以相同方式共享改编内容。",
+        "status": "clear",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "name": "中文维基文库",
+      "quarantine_required": false,
+      "reasons": [],
+      "release_allowed_by_registry": true,
+      "review_conclusion": "可作为核心古义与原文书证来源。必须固定转储、落实 CC BY-SA 4.0 署名与相同方式共享，并把原文层和产品整理释义层分开。",
+      "review_status": "conditionally_approved",
+      "scraping_status": "not_scraping",
+      "share_alike": true,
+      "snapshot": {
+        "basis": "调研文档只记录站点；生产导入应使用 Wikimedia 官方转储并固定转储日期。",
+        "commit": null,
+        "fixed": false,
+        "version": "unfixed"
+      },
+      "source_id": "zh_wikisource",
+      "upstream_source": "Wikimedia 社区编辑内容，其中收录《康熙字典》《说文解字》《尔雅》《广韵》《集韵》《玉篇》《方言》《释名》《广雅》《佩文韵府》等古籍文本。",
+      "url": "https://zh.wikisource.org/"
+    }
+  ],
+  "denied_registry_sources": [
+    {
+      "entry_kind": "dataset",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "古汉语典故资源库",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "allusion_resource_database"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": null,
+      "license_status": "missing",
+      "name": "lwl5219/ancient_chinese",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=missing",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true",
+        "scraping_status=scraping_based"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "lwl5219_ancient_chinese"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": "MIT",
+      "license_status": "code_only",
+      "name": "aeilot/ancient-chinese-dict-cli",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=code_only",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true",
+        "scraping_status=derived_from_unverified_scrape"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "aeilot_ancient_chinese_dict_cli"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": "MIT",
+      "license_status": "code_only",
+      "name": "charlesix59/chinese_word_rhyme",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=code_only",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true",
+        "scraping_status=derived_from_unverified_scrape"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "charlesix59_chinese_word_rhyme"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": "GPL-3.0-only",
+      "license_status": "code_only",
+      "name": "guyuefangpan/Classical-Chinese-Dictionary",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=code_only",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "guyuefangpan_classical_chinese_dictionary"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": null,
+      "license_status": "missing",
+      "name": "ksanaforge/guhanyu",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=missing",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true",
+        "scraping_status=derived_from_unverified_scrape"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "ksanaforge_guhanyu"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": "MIT",
+      "license_status": "unverified",
+      "name": "abusilulei/Oldspeak-Classical-Chinese-Collocation-Dictionary",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "abusilulei_oldspeak_collocation"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": null,
+      "license_status": "missing",
+      "name": "iris2hu/ancient_chinese_sense_annotation",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=missing",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "iris2hu_ancient_chinese_sense_annotation"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": null,
+      "license_status": "missing",
+      "name": "Kanripo 汉籍仓库",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=missing",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "kanripo"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "平水韵（待选底本）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "pingshui_rhyme_candidate"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "词林正韵（待选底本）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "cilin_zhengyun_candidate"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "中原音韵（待选底本）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "zhongyuan_yinyun_candidate"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "中华新韵（待选版本）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "zhonghua_xinyun_candidate"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "中华通韵（待选版本）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "zhonghua_tongyun_candidate"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "获授权词谱（待登记谱书）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "licensed_spectrum_books_candidate"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "获授权北曲/南曲谱（待登记谱书）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "licensed_qu_spectra_candidate"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "中古音研究资料（待登记）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "medieval_phonology_research"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "已有韵表（待溯源）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "existing_rhyme_tables"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "unverified",
+      "name": "本项目自建韵表/规则表（待定开放许可）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "project_curated_rhyme_rules"
+    }
+  ],
+  "eligible_data_source_ids": [
+    "cc_cedict",
+    "chinese_poetry",
+    "shici_puppylab",
+    "tongjiazi_resources",
+    "unicode_unihan",
+    "wikimedia_zhwikisource_dump",
+    "wikimedia_zhwiktionary_dump",
+    "zh_wikisource",
+    "zh_wiktionary"
+  ],
+  "fixture_rule": "本轮只允许 allowed_fixture_source_ids 中的来源进入本地夹具；禁止来源数据不得进入任何夹具或发布包。",
+  "forbidden_fixture_source_ids": [
+    "abusilulei_oldspeak_collocation",
+    "aeilot_ancient_chinese_dict_cli",
+    "allusion_resource_database",
+    "charlesix59_chinese_word_rhyme",
+    "cilin_zhengyun_candidate",
+    "existing_rhyme_tables",
+    "guyuefangpan_classical_chinese_dictionary",
+    "iris2hu_ancient_chinese_sense_annotation",
+    "kanripo",
+    "ksanaforge_guhanyu",
+    "licensed_qu_spectra_candidate",
+    "licensed_spectrum_books_candidate",
+    "lwl5219_ancient_chinese",
+    "medieval_phonology_research",
+    "pingshui_rhyme_candidate",
+    "project_curated_rhyme_rules",
+    "zhonghua_tongyun_candidate",
+    "zhonghua_xinyun_candidate",
+    "zhongyuan_yinyun_candidate"
+  ],
+  "gate_id": "allusion-tongjiazi-source-gate",
+  "policy": {
+    "default_fixture_allowed": false,
+    "deny_scraping_statuses": [
+      "derived_from_unverified_scrape",
+      "scraping_based"
+    ],
+    "require_license_status": "clear",
+    "require_release_allowed": true,
+    "require_review_status": "conditionally_approved",
+    "rule": "被拒绝来源不得出现在任何夹具记录、证据或发布包中；夹具输出仍固定 release_allowed=false。"
+  },
+  "registry": {
+    "path": "data/sources/registry.json",
+    "registry_id": "poetry-data-sources",
+    "sha256": "ab80b0d9d901684dfdd25c7e80905053ffce9c581e2b7db7a73c8cf07614def4",
+    "updated_at": "2026-12-29"
+  },
+  "schema_version": "1.0.0",
+  "summary": {
+    "allowed_candidate_count": 2,
+    "candidate_count": 3,
+    "denied_candidate_count": 1,
+    "denied_data_entry_count": 19,
+    "eligible_data_entry_count": 9,
+    "registry_data_entry_count": 28
+  }
+}

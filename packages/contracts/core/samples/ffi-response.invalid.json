@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "abi_version": 1,
+  "error": {
+    "code": "MISSING_FIELD",
+    "message": "ok=true 却携带 error 且缺少 report，应被契约拒绝。",
+    "retryable": false
+  }
+}

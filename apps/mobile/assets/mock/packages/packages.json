@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_version": "mock-2026-12-30",
+  "packages": [
+    {
+      "id": "poetry-core",
+      "name": "诗词核心基础包",
+      "description": "基础规则、核心校验夹具与诗词索引",
+      "is_base": true,
+      "source_id": "poetry_core_mock",
+      "license": "public-domain",
+      "initial_version": "1.0.0",
+      "components": ["rules", "validation-fixtures", "poetry-index"],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "size_bytes": 4096,
+          "checksum": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+          "artifact_checksum": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+          "release_notes": "基础离线包"
+        },
+        {
+          "version": "2.0.0",
+          "size_bytes": 4608,
+          "checksum": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+          "artifact_checksum": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+          "release_notes": "补充规则来源元数据"
+        }
+      ]
+    },
+    {
+      "id": "chars-core",
+      "name": "字音基础扩展包",
+      "description": "常用字音、多音字与异体字基础数据",
+      "is_base": false,
+      "source_id": "chars_core_mock",
+      "license": "Unicode-3.0",
+      "initial_version": "1.0.0",
+      "components": ["char-readings", "variants"],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "size_bytes": 5120,
+          "checksum": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+          "artifact_checksum": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+          "release_notes": "基础字音表"
+        },
+        {
+          "version": "1.1.0",
+          "size_bytes": 5632,
+          "checksum": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+          "artifact_checksum": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+          "release_notes": "补充常见异读标签"
+        }
+      ]
+    },
+    {
+      "id": "lexicon-core",
+      "name": "词典典故扩展包",
+      "description": "古汉语词典、典故、通假字与证据索引",
+      "is_base": false,
+      "source_id": "lexicon_core_mock",
+      "license": "CC-BY-SA-4.0",
+      "initial_version": null,
+      "components": ["lexicon", "allusion", "tongjiazi", "evidence-index"],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "size_bytes": 7168,
+          "checksum": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+          "artifact_checksum": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+          "release_notes": "初始开放词典夹具"
+        },
+        {
+          "version": "1.1.0",
+          "size_bytes": 7680,
+          "checksum": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+          "artifact_checksum": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+          "release_notes": "补充证据 ID 关联"
+        }
+      ]
+    },
+    {
+      "id": "spectrum-core",
+      "name": "词谱扩展包",
+      "description": "词牌正体、变体和句型数据",
+      "is_base": false,
+      "source_id": "spectrum_core_mock",
+      "license": "public-domain",
+      "initial_version": "1.0.0",
+      "components": ["spectra", "variant-index"],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "size_bytes": 6144,
+          "checksum": "sha256:7777777777777777777777777777777777777777777777777777777777777777",
+          "artifact_checksum": "sha256:7777777777777777777777777777777777777777777777777777777777777777",
+          "release_notes": "忆江南正体与双调变格"
+        },
+        {
+          "version": "2.0.0",
+          "size_bytes": 8192,
+          "checksum": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+          "artifact_checksum": "sha256:9999999999999999999999999999999999999999999999999999999999999999",
+          "release_notes": "坏校验和演示版本，必须拒绝安装"
+        }
+      ]
+    }
+  ]
+}

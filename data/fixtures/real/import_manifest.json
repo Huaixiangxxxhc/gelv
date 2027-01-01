@@ -1,0 +1,253 @@
+{
+  "approved_sources": [
+    "shici_puppylab",
+    "chinese_poetry_analyzer",
+    "allusion_resource_database",
+    "yiyi_dictionary"
+  ],
+  "checks": {
+    "all_json_std_lib": true,
+    "isolated_license_risk_excluded_from_release": true,
+    "no_network": true,
+    "signed_by_human": false
+  },
+  "contains_isolated_data": true,
+  "dataset_id": "real-open-source-fixtures",
+  "fixture_only": true,
+  "generated_at": "2026-12-30",
+  "isolated_sources": [
+    "shici_yunwei",
+    "iris2hu_ancient_chinese_sense_annotation",
+    "chinese_classics"
+  ],
+  "network_access": false,
+  "outputs": [
+    {
+      "bytes": 9247883,
+      "kind": "allusion",
+      "license_risk": false,
+      "path": "allusion/allusion_normalized.json",
+      "record_count": 1494,
+      "release_allowed": true,
+      "sha256": "4b4f150fbe0bb89dbc3d035e1a173fea6d3c36dc5590cbf4ac77723fefae2da4",
+      "source_ids": [
+        "allusion_resource_database"
+      ]
+    },
+    {
+      "bytes": 95592,
+      "kind": "classics",
+      "license_risk": true,
+      "path": "classics/classics_normalized.json",
+      "record_count": 40,
+      "release_allowed": false,
+      "sha256": "61620c3ce39b6388d6acdfcc2fc5e52bb37a5251da25946f16a6668c561cae2e",
+      "source_ids": [
+        "chinese_classics"
+      ]
+    },
+    {
+      "bytes": 356529,
+      "kind": "lexicon",
+      "license_risk": false,
+      "path": "lexicon/lexicon_normalized.json",
+      "record_count": 500,
+      "release_allowed": true,
+      "sha256": "c37c54df8a87d6f2254090ac6f208073da5487fae0212bf7625eb9702becc4da",
+      "source_ids": [
+        "yiyi_dictionary"
+      ]
+    },
+    {
+      "bytes": 24188,
+      "kind": "poetry",
+      "license_risk": false,
+      "path": "poetry/poetry_normalized.json",
+      "record_count": 33,
+      "release_allowed": true,
+      "sha256": "14fbb024fa3e54073dd228fb6f5a965b82ec85bd3787d1ea72c4baad0712dbf1",
+      "source_ids": [
+        "shici_puppylab"
+      ]
+    },
+    {
+      "bytes": 1166728,
+      "kind": "rhyme",
+      "license_risk": true,
+      "path": "rhyme/rhyme_normalized.json",
+      "record_count": 4,
+      "release_allowed": false,
+      "sha256": "0f78b0d8346264bb54bcb8c316137dc6ae3edc7ebb32509843a8a54a82103814",
+      "source_ids": [
+        "shici_yunwei"
+      ]
+    },
+    {
+      "bytes": 237888,
+      "kind": "sense",
+      "license_risk": true,
+      "path": "sense/sense_normalized.json",
+      "record_count": 20,
+      "release_allowed": false,
+      "sha256": "dd544ef9c3a72f8dd1a984f958bd7107638680fc8d199e77f952e2883895988a",
+      "source_ids": [
+        "iris2hu_ancient_chinese_sense_annotation"
+      ]
+    },
+    {
+      "bytes": 1756,
+      "kind": "spectrum_manifest",
+      "license_risk": false,
+      "path": "spectrum/spectrum_manifest.json",
+      "record_count": 1,
+      "release_allowed": true,
+      "sha256": "99c528d0e086fe11bf45e3f3b3771a1d33ca98b77b7470f92b772ce86fe3751d",
+      "source_ids": [
+        "chinese_poetry_analyzer"
+      ]
+    },
+    {
+      "bytes": 14140971,
+      "kind": "spectrum",
+      "license_risk": false,
+      "path": "spectrum/spectrum_normalized.json",
+      "record_count": 2241,
+      "release_allowed": true,
+      "sha256": "62ab8dca4213f8f18162c51d7d20985b67c109ed2f82e2557084e7a45a7a51a6",
+      "source_ids": [
+        "chinese_poetry_analyzer"
+      ]
+    }
+  ],
+  "pending_sources": [
+    {
+      "note": "GitHub/HuggingFace 未找到同名公开仓库，未导入数据。",
+      "source_id": "discocc",
+      "status": "pending_user_url_or_paper"
+    }
+  ],
+  "release_note": "仅 approved_for_release 来源可按 release candidate 规则进入 data/release；license_risk=true 的隔离输出禁止进入 data/release。",
+  "schema_version": "1.0.0",
+  "source_reports": {
+    "allusion": {
+      "commit": "34d02423529e07c66f42b738efacae2b065c0d86",
+      "derived_forms": 14070,
+      "examples": 23477,
+      "extracted": 1494,
+      "input_total": 1494,
+      "license": "MIT（README 声明，无独立 LICENSE 文件）",
+      "related_forms": 23494,
+      "sample_rule": "全量 1,494 条；JSONL 行号作为原记录定位。",
+      "source_id": "allusion_resource_database"
+    },
+    "classics": {
+      "commit": "73fa1df7c03cd5555aa6ff3a9e2a403fcc1dc086",
+      "extracted": 40,
+      "input_total": 77814,
+      "license": "NOASSERTION",
+      "license_risk": true,
+      "release_allowed": false,
+      "reported_totals": {
+        "chengyu": 30896,
+        "shangxi": 46918
+      },
+      "sample_rule": "chengyu 与 shangxi 各按文件/标题顺序取前 20 条含授权行的条目。",
+      "scanned_category_files": {
+        "chengyu": 14,
+        "shangxi": 20
+      },
+      "source_id": "chinese_classics"
+    },
+    "lexicon": {
+      "commit": "8ab317bb185d839f77652b4226e52cc1edffab30",
+      "extracted": 500,
+      "input_total": 52783,
+      "license": "MIT",
+      "parse_failures": 0,
+      "sample_rule": "ancient_dict ORDER BY id ASC LIMIT 500",
+      "source_id": "yiyi_dictionary",
+      "table": "ancient_dict",
+      "table_counts": {
+        "ancient_dict": 52783,
+        "chinese_dict": 112626,
+        "english_dict": 768763,
+        "history": 116,
+        "vocabulary": 0
+      },
+      "table_schema": "CREATE TABLE ancient_dict (\n            id INTEGER PRIMARY KEY AUTOINCREMENT,\n            word TEXT NOT NULL,\n            pinyin TEXT,\n            definition TEXT NOT NULL,\n            examples TEXT,\n            source TEXT,\n            frequency INTEGER DEFAULT 0\n        )"
+    },
+    "poetry": {
+      "commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+      "extracted": 33,
+      "input_files": [
+        {
+          "license_file": "LICENSE",
+          "license_sha256": "e03ba41d7fab20700769fe4118bab50d800cb74f990353a05d2f5fff1c228363",
+          "path": "web/src/main/resources/text"
+        }
+      ],
+      "license": "Apache-2.0",
+      "sample_rule": "按朝代目录排序，每朝代取相对路径前 3 首",
+      "source_id": "shici_puppylab",
+      "source_total": 53057
+    },
+    "rhyme": {
+      "commit": "f58a7d33023721f9814d3e45d11c262813125927",
+      "extracted": 4,
+      "group_counts": {
+        "cilin": 33,
+        "guangyun": 206,
+        "pingshui": 106,
+        "xinyun": 28
+      },
+      "input_total": 4,
+      "license": "NOASSERTION / repository has no license declaration",
+      "license_risk": true,
+      "release_allowed": false,
+      "sample_rule": "导出全部 4 套韵书系统与全部韵组；不导出 t2s/pinyin 辅助映射。",
+      "source_id": "shici_yunwei"
+    },
+    "sense": {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "extracted": 20,
+      "files": [
+        {
+          "corpus_rows_total": 53681,
+          "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+          "selected_senses": 200,
+          "selected_words": 10,
+          "senses_total": 3455,
+          "words_total": 324
+        },
+        {
+          "corpus_rows_total": 58244,
+          "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+          "selected_senses": 200,
+          "selected_words": 10,
+          "senses_total": 3396,
+          "words_total": 324
+        }
+      ],
+      "input_total": 6851,
+      "license": "README 未见许可证；需引用论文",
+      "license_risk": true,
+      "release_allowed": false,
+      "sample_rule": "每版按义项数降序取前 10 个词；每词最多 20 个义项，每义项最多 3 条例句。",
+      "source_id": "iris2hu_ancient_chinese_sense_annotation"
+    },
+    "spectrum": {
+      "commit": "d1cc97cac64b9d4b2aafc1e3409b1a7102642496",
+      "extracted": 2241,
+      "input_total": 2268,
+      "invalid_rows": 27,
+      "license": "MIT（README 声明）",
+      "sample_rule": "全部有效谱式；按源 CSV 顺序稳定生成变体 ID。",
+      "source_id": "chinese_poetry_analyzer",
+      "tune_count": 806
+    }
+  },
+  "total_output_bytes": 25271535,
+  "upstream_root": "upstream",
+  "version": "local-clones-2026-12-30",
+  "whole_fixture_root_release_allowed": false
+}

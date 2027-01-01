@@ -1,0 +1,52 @@
+{
+  "groups": [
+    {
+      "chars": "流楼舟愁秋游休悠头投侯猴喉鸥",
+      "name": "下平十一尤",
+      "order": 1,
+      "tone": "平"
+    },
+    {
+      "chars": "山间还关弯环颜斑班攀删",
+      "name": "上平十五删",
+      "order": 2,
+      "tone": "平"
+    },
+    {
+      "chars": "来开醅杯灰回梅雷催堆推",
+      "name": "上平十灰",
+      "order": 3,
+      "tone": "平"
+    },
+    {
+      "chars": "深心金簪寻林音今琴衾吟",
+      "name": "下平十二侵",
+      "order": 4,
+      "tone": "平"
+    },
+    {
+      "chars": "寒看盘桓栏丹残欢官冠",
+      "name": "上平十四寒",
+      "order": 5,
+      "tone": "平"
+    },
+    {
+      "chars": "看汉岸翰旦算",
+      "name": "去声十五翰",
+      "order": 6,
+      "tone": "仄"
+    },
+    {
+      "chars": "目木独屋竹福宿",
+      "name": "入声一屋",
+      "order": 7,
+      "tone": "入"
+    }
+  ],
+  "rhyme_system": {
+    "id": "ping_shui_106",
+    "name": "平水韵（106 部，测试夹具）",
+    "version": "fixture-2026-12-30"
+  },
+  "schema_version": "1.0.0"
+}

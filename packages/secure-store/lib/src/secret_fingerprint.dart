@@ -1,0 +1,185 @@
+import 'dart:convert';
+
+class SecretFingerprint {
+  const SecretFingerprint._();
+
+  static String sha256Prefix(String secret, {int hexChars = 12}) {
+    final digest = _sha256(utf8.encode(secret));
+    final hex = StringBuffer();
+    for (final byte in digest) {
+      hex.write(byte.toRadixString(16).padLeft(2, '0'));
+    }
+    final full = hex.toString();
+    final length = hexChars < 8 ? 8 : (hexChars > 64 ? 64 : hexChars);
+    return 'sha256:${full.substring(0, length)}';
+  }
+}
+
+const int _mask32 = 0xFFFFFFFF;
+
+const List<int> _initialHash = [
+  0x6a09e667,
+  0xbb67ae85,
+  0x3c6ef372,
+  0xa54ff53a,
+  0x510e527f,
+  0x9b05688c,
+  0x1f83d9ab,
+  0x5be0cd19,
+];
+
+const List<int> _roundConstants = [
+  0x428a2f98,
+  0x71374491,
+  0xb5c0fbcf,
+  0xe9b5dba5,
+  0x3956c25b,
+  0x59f111f1,
+  0x923f82a4,
+  0xab1c5ed5,
+  0xd807aa98,
+  0x12835b01,
+  0x243185be,
+  0x550c7dc3,
+  0x72be5d74,
+  0x80deb1fe,
+  0x9bdc06a7,
+  0xc19bf174,
+  0xe49b69c1,
+  0xefbe4786,
+  0x0fc19dc6,
+  0x240ca1cc,
+  0x2de92c6f,
+  0x4a7484aa,
+  0x5cb0a9dc,
+  0x76f988da,
+  0x983e5152,
+  0xa831c66d,
+  0xb00327c8,
+  0xbf597fc7,
+  0xc6e00bf3,
+  0xd5a79147,
+  0x06ca6351,
+  0x14292967,
+  0x27b70a85,
+  0x2e1b2138,
+  0x4d2c6dfc,
+  0x53380d13,
+  0x650a7354,
+  0x766a0abb,
+  0x81c2c92e,
+  0x92722c85,
+  0xa2bfe8a1,
+  0xa81a664b,
+  0xc24b8b70,
+  0xc76c51a3,
+  0xd192e819,
+  0xd6990624,
+  0xf40e3585,
+  0x106aa070,
+  0x19a4c116,
+  0x1e376c08,
+  0x2748774c,
+  0x34b0bcb5,
+  0x391c0cb3,
+  0x4ed8aa4a,
+  0x5b9cca4f,
+  0x682e6ff3,
+  0x748f82ee,
+  0x78a5636f,
+  0x84c87814,
+  0x8cc70208,
+  0x90befffa,
+  0xa4506ceb,
+  0xbef9a3f7,
+  0xc67178f2,
+];
+
+List<int> _sha256(List<int> input) {
+  final bitLength = input.length * 8;
+  final bytes = List<int>.from(input);
+  bytes.add(0x80);
+  while (bytes.length % 64 != 56) {
+    bytes.add(0);
+  }
+  final highBits = (bitLength ~/ 0x100000000) & _mask32;
+  final lowBits = bitLength & _mask32;
+  for (var shift = 24; shift >= 0; shift -= 8) {
+    bytes.add((highBits >>> shift) & 0xFF);
+  }
+  for (var shift = 24; shift >= 0; shift -= 8) {
+    bytes.add((lowBits >>> shift) & 0xFF);
+  }
+
+  final hash = List<int>.from(_initialHash);
+  final schedule = List<int>.filled(64, 0);
+  for (var offset = 0; offset < bytes.length; offset += 64) {
+    for (var i = 0; i < 16; i++) {
+      final base = offset + i * 4;
+      schedule[i] = ((bytes[base] << 24) |
+              (bytes[base + 1] << 16) |
+              (bytes[base + 2] << 8) |
+              bytes[base + 3]) &
+          _mask32;
+    }
+    for (var i = 16; i < 64; i++) {
+      final s0 = _rotr(schedule[i - 15], 7) ^
+          _rotr(schedule[i - 15], 18) ^
+          (schedule[i - 15] >>> 3);
+      final s1 = _rotr(schedule[i - 2], 17) ^
+          _rotr(schedule[i - 2], 19) ^
+          (schedule[i - 2] >>> 10);
+      schedule[i] = (schedule[i - 16] + s0 + schedule[i - 7] + s1) & _mask32;
+    }
+
+    var a = hash[0];
+    var b = hash[1];
+    var c = hash[2];
+    var d = hash[3];
+    var e = hash[4];
+    var f = hash[5];
+    var g = hash[6];
+    var h = hash[7];
+
+    for (var i = 0; i < 64; i++) {
+      final sum1 = _rotr(e, 6) ^ _rotr(e, 11) ^ _rotr(e, 25);
+      final choose = (e & f) ^ ((~e & _mask32) & g);
+      final temp1 =
+          (h + sum1 + choose + _roundConstants[i] + schedule[i]) & _mask32;
+      final sum0 = _rotr(a, 2) ^ _rotr(a, 13) ^ _rotr(a, 22);
+      final majority = (a & b) ^ (a & c) ^ (b & c);
+      final temp2 = (sum0 + majority) & _mask32;
+
+      h = g;
+      g = f;
+      f = e;
+      e = (d + temp1) & _mask32;
+      d = c;
+      c = b;
+      b = a;
+      a = (temp1 + temp2) & _mask32;
+    }
+
+    hash[0] = (hash[0] + a) & _mask32;
+    hash[1] = (hash[1] + b) & _mask32;
+    hash[2] = (hash[2] + c) & _mask32;
+    hash[3] = (hash[3] + d) & _mask32;
+    hash[4] = (hash[4] + e) & _mask32;
+    hash[5] = (hash[5] + f) & _mask32;
+    hash[6] = (hash[6] + g) & _mask32;
+    hash[7] = (hash[7] + h) & _mask32;
+  }
+
+  final output = <int>[];
+  for (final word in hash) {
+    output.add((word >>> 24) & 0xFF);
+    output.add((word >>> 16) & 0xFF);
+    output.add((word >>> 8) & 0xFF);
+    output.add(word & 0xFF);
+  }
+  return output;
+}
+
+int _rotr(int value, int count) {
+  return ((value >>> count) | (value << (32 - count))) & _mask32;
+}

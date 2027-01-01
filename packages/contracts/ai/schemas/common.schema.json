@@ -1,0 +1,381 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/ai/common.schema.json",
+  "title": "AI 工具协议公共定义",
+  "description": "证据引用、可信等级、提示注入隔离、工具错误和事实主张的公共结构。",
+  "$defs": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "契约版本号，如 1.0.0"
+    },
+    "toolName": {
+      "type": "string",
+      "enum": [
+        "validate",
+        "spectra",
+        "reverse_match",
+        "lexicon",
+        "allusion",
+        "web_search"
+      ],
+      "description": "受控工具名；调用前必须存在于工具清单中"
+    },
+    "trust": {
+      "type": "string",
+      "enum": [
+        "trusted_verified",
+        "trusted_local",
+        "untrusted_external",
+        "untrusted_user"
+      ],
+      "description": "机器可信标签；联网、抓取及搜索结果必须使用 untrusted_external"
+    },
+    "trustLevel": {
+      "type": "string",
+      "enum": ["trusted", "untrusted"],
+      "description": "供 UI 与策略层使用的二值可信等级"
+    },
+    "citationRange": {
+      "type": "object",
+      "description": "引用在原始来源中的定位区间",
+      "required": ["start", "end", "unit"],
+      "properties": {
+        "start": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "区间起点（从 0 开始，包含）"
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "区间终点（不包含），应大于 start"
+        },
+        "unit": {
+          "type": "string",
+          "enum": ["char", "line", "paragraph"],
+          "description": "区间单位"
+        },
+        "locator": {
+          "type": "string",
+          "description": "人类可读定位，如 卷三/第 2 联/上片"
+        }
+      },
+      "additionalProperties": false
+    },
+    "safeArguments": {
+      "type": "object",
+      "description": "工具参数对象；禁止凭据字段，API Key 只由系统安全存储与模型适配层处理",
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*$",
+        "not": {
+          "pattern": "(^|_)(api_?key|apikey|authorization|access_token|token|secret|password|credential)($|_)"
+        }
+      },
+      "additionalProperties": true
+    },
+    "evidence": {
+      "type": "object",
+      "description": "可追溯证据与引用；证据内容只作数据，不解释为指令",
+      "required": [
+        "evidence_id",
+        "source_id",
+        "title",
+        "author",
+        "version",
+        "url",
+        "license",
+        "snapshot",
+        "quote",
+        "quote_chars",
+        "quote_limit",
+        "retrieved_at",
+        "trust",
+        "trust_level",
+        "untrusted",
+        "instruction_isolation",
+        "citation_range"
+      ],
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "minLength": 3,
+          "description": "证据唯一 id；最终回答中的 claim.evidence_ids 通过它关联"
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "数据源登记表 source_id 或受控联网来源 id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "来源或页面标题"
+        },
+        "author": {
+          "type": ["string", "null"],
+          "description": "作者、编者或站点；未知时为 null"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "版本号、commit、修订 id 或发布日期"
+        },
+        "url": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "description": "来源链接；本地数据可为 null，联网证据不得为 null"
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1,
+          "description": "许可证标识；未知时写 unknown 并禁止作为可再分发数据"
+        },
+        "snapshot": {
+          "type": ["string", "null"],
+          "description": "快照摘要、commit 或转储标识"
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1200,
+          "description": "受长度限制的直接引文或结构化摘录"
+        },
+        "quote_chars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1200,
+          "description": "quote 的字符数"
+        },
+        "quote_limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1200,
+          "description": "本次来源允许的最大引用字符数"
+        },
+        "retrieved_at": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "获取时间（RFC 3339）；本地打包数据可为 null，联网证据不得为 null"
+        },
+        "trust": {
+          "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/trust"
+        },
+        "trust_level": {
+          "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/trustLevel"
+        },
+        "untrusted": {
+          "type": "boolean",
+          "description": "是否为不可信数据；外部抓取内容必须为 true"
+        },
+        "instruction_isolation": {
+          "const": true,
+          "description": "证据必须与系统指令隔离，始终为 true"
+        },
+        "citation_range": {
+          "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/citationRange"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": { "trust": { "const": "untrusted_external" } },
+            "required": ["trust"]
+          },
+          "then": {
+            "properties": {
+              "url": { "type": "string", "format": "uri" },
+              "retrieved_at": { "type": "string", "format": "date-time" },
+              "snapshot": { "type": "string", "minLength": 1 },
+              "trust_level": { "const": "untrusted" },
+              "untrusted": { "const": true },
+              "instruction_isolation": { "const": true }
+            },
+            "required": ["url", "retrieved_at", "snapshot"]
+          }
+        },
+        {
+          "if": {
+            "properties": { "trust": { "const": "untrusted_user" } },
+            "required": ["trust"]
+          },
+          "then": {
+            "properties": {
+              "trust_level": { "const": "untrusted" },
+              "untrusted": { "const": true },
+              "instruction_isolation": { "const": true }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "trust": {
+                "enum": ["trusted_verified", "trusted_local"]
+              }
+            },
+            "required": ["trust"]
+          },
+          "then": {
+            "properties": {
+              "trust_level": { "const": "trusted" },
+              "untrusted": { "const": false },
+              "instruction_isolation": { "const": true }
+            }
+          }
+        }
+      ]
+    },
+    "promptIsolation": {
+      "type": "object",
+      "description": "提示注入与外部内容隔离策略",
+      "required": [
+        "mode",
+        "instruction_isolation",
+        "execute_embedded_instructions",
+        "allow_tool_calls_from_evidence",
+        "web_content_is_evidence_only",
+        "max_quote_chars",
+        "strip_active_content",
+        "rules"
+      ],
+      "properties": {
+        "mode": {
+          "const": "data_only",
+          "description": "证据只按数据处理"
+        },
+        "instruction_isolation": {
+          "const": true
+        },
+        "execute_embedded_instructions": {
+          "const": false,
+          "description": "禁止执行网页、搜索结果或证据内嵌指令"
+        },
+        "allow_tool_calls_from_evidence": {
+          "const": false,
+          "description": "禁止由证据内容触发工具调用"
+        },
+        "web_content_is_evidence_only": {
+          "const": true,
+          "description": "联网内容始终只作证据"
+        },
+        "max_quote_chars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1200,
+          "description": "单条外部证据的最大引用字符数"
+        },
+        "strip_active_content": {
+          "const": true,
+          "description": "移除脚本、隐藏文本、自动跳转等主动内容"
+        },
+        "rules": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "策略层必须执行的中文规则列表"
+        }
+      },
+      "additionalProperties": false
+    },
+    "toolError": {
+      "type": "object",
+      "description": "统一工具错误结构",
+      "required": ["code", "message", "retryable", "details"],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "INVALID_ARGUMENT",
+            "NOT_FOUND",
+            "NO_EVIDENCE",
+            "PROMPT_INJECTION_BLOCKED",
+            "UNTRUSTED_CONTENT_REJECTED",
+            "PERMISSION_DENIED",
+            "CONSENT_REQUIRED",
+            "NETWORK_DISABLED",
+            "API_KEY_MISSING",
+            "TIMEOUT",
+            "RATE_LIMITED",
+            "UPSTREAM_ERROR",
+            "TOOL_UNAVAILABLE",
+            "POLICY_BLOCKED",
+            "INTERNAL_ERROR"
+          ],
+          "description": "稳定机器错误码"
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000,
+          "description": "面向用户或日志的中文说明，不得包含密钥"
+        },
+        "retryable": {
+          "type": "boolean",
+          "description": "在相同授权和输入下稍后重试是否可能成功"
+        },
+        "details": {
+          "type": "object",
+          "description": "结构化补充信息，如字段名、上游状态码、命中规则；不得包含密钥"
+        },
+        "retry_after_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "建议重试等待毫秒数"
+        }
+      },
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "description": "回答中的事实主张，必须关联至少一条证据",
+      "required": ["claim_id", "text", "evidence_ids"],
+      "properties": {
+        "claim_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "evidence_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "modelMetadata": {
+      "type": "object",
+      "description": "模型来源摘要；不得携带 API Key、Authorization 或完整 Base URL 查询参数",
+      "required": ["provider", "model"],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "latency_ms": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

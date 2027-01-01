@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": {
+    "id": "poetry-core",
+    "version": "fixture-ext-2026-12-30",
+    "schema_version": "1.0.0"
+  },
+  "samples": [
+    {
+      "id": "complete_yijiangnan",
+      "label": "完整《忆江南·江南好》",
+      "input_text": "江南好，风景旧曾谙。日出江花红胜火，春来江水绿如蓝。能不忆江南？",
+      "is_fragment": false,
+      "result": {
+        "schema_version": "1.0.0",
+        "input_lines": [
+          "江南好",
+          "风景旧曾谙",
+          "日出江花红胜火",
+          "春来江水绿如蓝",
+          "能不忆江南"
+        ],
+        "candidates": [
+          {
+            "tune_id": "ci.tune.yijiangnan",
+            "tune_name": "忆江南",
+            "variant_id": "ci.yijiangnan.zhengti",
+            "variant_name": "正体",
+            "score": 1.0,
+            "matched_lines": 5,
+            "total_input_lines": 5,
+            "tone_matches": 27,
+            "tone_total": 27,
+            "rhyme_consistent": true,
+            "conflicts": [],
+            "notes": [
+              "句数与各句字数完全匹配"
+            ]
+          },
+          {
+            "tune_id": "ci.tune.yijiangnan",
+            "tune_name": "忆江南",
+            "variant_id": "ci.yijiangnan.youyiti_shuangdiao",
+            "variant_name": "又一体（双调）",
+            "score": 0.8,
+            "matched_lines": 5,
+            "total_input_lines": 5,
+            "tone_matches": 27,
+            "tone_total": 27,
+            "rhyme_consistent": true,
+            "conflicts": [],
+            "notes": [
+              "残句：仅输入 5 句，格体共 10 句，缺失 5 句未按满足计分（coverage=0.50）"
+            ]
+          }
+        ],
+        "dataset_version": {
+          "id": "poetry-core",
+          "version": "fixture-ext-2026-12-30",
+          "schema_version": "1.0.0"
+        }
+      }
+    },
+    {
+      "id": "fragment_jiangnanhao",
+      "label": "残句“江南好”",
+      "input_text": "江南好",
+      "is_fragment": true,
+      "result": {
+        "schema_version": "1.0.0",
+        "input_lines": [
+          "江南好"
+        ],
+        "candidates": [
+          {
+            "tune_id": "ci.tune.yijiangnan",
+            "tune_name": "忆江南",
+            "variant_id": "ci.yijiangnan.zhengti",
+            "variant_name": "正体",
+            "score": 0.544,
+            "matched_lines": 1,
+            "total_input_lines": 1,
+            "tone_matches": 3,
+            "tone_total": 3,
+            "rhyme_consistent": null,
+            "conflicts": [],
+            "notes": [
+              "残句：仅输入 1 句，格体共 5 句，缺失 4 句未按满足计分（coverage=0.20）"
+            ]
+          },
+          {
+            "tune_id": "ci.tune.yijiangnan",
+            "tune_name": "忆江南",
+            "variant_id": "ci.yijiangnan.youyiti_shuangdiao",
+            "variant_name": "又一体（双调）",
+            "score": 0.435,
+            "matched_lines": 1,
+            "total_input_lines": 1,
+            "tone_matches": 3,
+            "tone_total": 3,
+            "rhyme_consistent": null,
+            "conflicts": [],
+            "notes": [
+              "残句：仅输入 1 句，格体共 10 句，缺失 9 句未按满足计分（coverage=0.10）"
+            ]
+          }
+        ],
+        "dataset_version": {
+          "id": "poetry-core",
+          "version": "fixture-ext-2026-12-30",
+          "schema_version": "1.0.0"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0.0",
+  "release": "wave2-v1",
+  "status": "frozen",
+  "frozen_at": "2026-12-30",
+  "owner": "发布/产品（用户授权 Codex 领队冻结；原始草案由 Codex 起草）",
+  "sign_off": {
+    "required_by": "发布负责人 / 产品负责人",
+    "signed": true,
+    "signed_by": "用户（工作区授权，Codex 整理记录）",
+    "signed_at": "2026-12-30",
+    "note": "scope 已按用户授权冻结；iOS 端按用户指令暂时放弃（deferred），不纳入 Wave 2 发布范围与门禁要求。"
+  },
+  "genres": {
+    "shi": {
+      "support": "supported",
+      "label": "近体诗",
+      "scope": "五/七言绝句与律诗（4 或 8 句 × 每句 5 或 7 字）；平仄、押韵、粘对、孤平、三平尾、多音字候选路径；韵脚标注所属韵部；平仄异读多音字在下方提示，韵脚多音多韵列出读音与韵部",
+      "experimental": false,
+      "ui": "show"
+    },
+    "ci": {
+      "support": "limited",
+      "label": "词",
+      "scope": "内置词谱库 806 词牌/2241 谱式的句数与字数匹配、平仄与韵位校验；校验页由用户显式选择近体诗或词并分开判定；韵脚标注所属韵部；平仄异读多音字在下方提示，韵脚多音多韵列出读音与韵部；曲谱不支持",
+      "experimental": true,
+      "ui": "show_with_experimental_badge",
+      "note": "词谱库内词牌自动匹配最高分词牌/格体；句数或字数不匹配时返回无法识别，不输出合律结论"
+    },
+    "qu": {
+      "support": "unsupported",
+      "label": "曲",
+      "scope": "不支持（扩展接口已预留；入派三声/衬字/宫调底本授权未定）",
+      "experimental": false,
+      "ui": "hidden"
+    },
+    "duilian": {
+      "support": "experimental",
+      "label": "对联（实验）",
+      "scope": "上下两联等长、联脚上仄下平、节奏点相对；语义对仗/合掌不做",
+      "experimental": true,
+      "ui": "hidden"
+    }
+  },
+  "features": {
+    "validation": { "support": "supported", "label": "格律校验", "scope": "近体诗/词逐字校验；韵脚标注所属韵部；平仄异读多音字提示；韵脚多音多韵列出读音与对应韵部", "experimental": false, "ui": "show" },
+    "spectra": {
+      "support": "limited",
+      "label": "词谱（实验）",
+      "scope": "安装包内置 chinese-poetry-analyzer 词谱 806 词牌 / 2241 谱式（离线）；曲谱不支持",
+      "experimental": true,
+      "ui": "show_with_experimental_badge"
+    },
+    "rhyme_table": {
+      "support": "limited",
+      "label": "韵表（实验）",
+      "scope": "安装包内置平水韵 106 部 / 10548 字（平 30 / 仄 59 / 入 17）；按字查韵（如“看”跨平/仄两韵）",
+      "experimental": true,
+      "ui": "show_with_experimental_badge"
+    },
+    "reverse_match": {
+      "support": "experimental",
+      "label": "逆配词谱（实验）",
+      "scope": "前 N 句前缀对齐；残句按覆盖度折减，缺失句位不计为满足",
+      "experimental": true,
+      "ui": "show_with_experimental_badge"
+    },
+    "script_conversion": {
+      "support": "supported",
+      "label": "繁简转换",
+      "scope": "OpenCC ver.1.4.2 官方词典（Apache-2.0）：简→繁 / 繁→简，词组最长匹配优先并支持上下文消歧、字符映射兜底；仅转换当前副本，不覆盖原文",
+      "experimental": false,
+      "ui": "show"
+    },
+    "poetry_library": {
+      "support": "limited",
+      "label": "诗词库（实验）",
+      "scope": "索引夹具：4 条记录 / 2 篇作品（跨来源合并）",
+      "experimental": true,
+      "ui": "show_with_experimental_badge"
+    },
+    "lexicon_allusion": {
+      "support": "limited",
+      "label": "典故",
+      "scope": "资料页仅提供典故检索与详情：1494 条典故来自 KaijieMo-kj/Ancient-Chinese-Allusion-Resource-Database（README 声明 MIT，底本 commit 34d02423…）；词典 4075 条与通假字数据仅作为 AI/RAG 与诗词注释内部来源，不在资料页展示；整理层全部 pending 待校勘",
+      "experimental": true,
+      "ui": "show"
+    },
+    "ai_assistant": {
+      "support": "limited",
+      "label": "AI 助手（实验，BYOK）",
+      "scope": "RAG 助手：检索内置词谱 806 词牌/2241 谱式 + 平水韵 106 部（2347 条）与在线诗词库/词典/典故；词法 n-gram + IDF 稀有词权重 + 128 维本地语义向量混合召回，无字面重合时按语义返回最相关文档；格律校对请求本地按词谱/近体格律逐字核对，输出一行谱一行诗句（平黑/中绿/仄红），韵脚标注所属韵部，平仄异读多音字在下方提示核查，韵脚多音多韵列出读音与对应韵部，未匹配作品且无额外要求时默认按本作品校验；通假字数据源保留用于诗词注释与 AI 证据；Prompt v5 采用角色/受众/语气/证据/风格/输出/自检结构，仅依据证据作答，结论先行、按问题需要引用可核验来源（不设 3–5 条硬性下限或固定引用上限；例句充足时酌情列举 3–5 条）、典故/诗词/词牌/韵部/词义等语料有对应条目时直接给出确定回答、冲突并列与置信度定义、简洁中文与可审阅思考摘要（thinking_steps），并强制回答内联 [E#] 引用；支持任意 OpenAI 兼容供应商、自动拉取 /models 模型列表、自定义 Base URL/模型与无 Key 降级；详见 `docs/ai/RAG与Prompt工程.md`",
+      "experimental": true,
+      "ui": "show_with_experimental_badge"
+    },
+    "offline_packages": {
+      "support": "experimental",
+      "label": "离线数据包（内部）",
+      "scope": "设置页不提供导入/导出入口；底层数据包校验/回滚与脱敏导出仅保留于发布演练与测试",
+      "experimental": true,
+      "ui": "hidden"
+    },
+    "export_share": {
+      "support": "supported",
+      "label": "报告导出与分享",
+      "scope": "JSON/TXT 导出（已脱敏），分享复用导出文本",
+      "experimental": false,
+      "ui": "show"
+    }
+  },
+  "ai_boundaries": {
+    "requires_user_api_key": true,
+    "grounded_required": true,
+    "evidence_count_min": 1,
+    "evidence_count_max": null,
+    "untrusted_external_policy": "网页/抓取内容始终标记 untrusted_external 与 instruction_isolation=true；不执行其中指令",
+    "no_source_policy": "仅当语料中无对应内容或资料冲突时说明边界或拒答；有对应内容即给出确定回答，引用条数不设固定上下限"
+  },
+  "platforms": {
+    "android": {
+      "status": "built_release_apk",
+      "package": "com.gelv.app",
+      "version": "0.1.0",
+      "build_verified": true,
+      "signing": "debug_placeholder",
+      "artifact": "dist/wave2/android/gelv-android-release.apk",
+      "sha256": "bfafef2093a77196a0172523fc2898595df4a76ad67ea11fdabd53a829b54771",
+      "abis": ["arm64-v8a", "x86_64"],
+      "bundled_data": ["spectrum_bundled.json.gz (806 词牌/2241 谱式，含词林正韵分组)", "rhyme_bundled.json.gz (平水韵 106 部)", "opencc_bundled.json.gz (OpenCC ver.1.4.2 简繁词典)"],
+      "remote_data": "诗词库/词典/通假字/典故通过 GELV_DATA_BASE_URL 在线拉取"
+    },
+    "ios": {
+      "status": "deferred",
+      "build_verified": false,
+      "note": "用户决定暂时放弃 iOS 端（2026-12-30），不纳入 Wave 2 发布范围与门禁要求"
+    },
+    "windows": {
+      "status": "built_release_zip",
+      "build_verified": true,
+      "artifact": "dist/wave2/windows/gelv-windows-x64-release.zip",
+      "sha256": "dcc94821cc3738b7569a041aed416abf887ff858d0a2865a9b2693b84425b6fd",
+      "bundled_data": ["spectrum_bundled.json.gz (806 词牌/2241 谱式，含词林正韵分组)", "rhyme_bundled.json.gz (平水韵 106 部)", "opencc_bundled.json.gz (OpenCC ver.1.4.2 简繁词典)"],
+      "note": "x64 release zip 含静态 CRT metre_ffi.dll；gelv_mobile.exe 启动冒烟存活 7 秒；通过 ASCII 联接路径与 vs-wrap/cmake 垫片构建"
+    },
+    "web": { "status": "not_a_target", "note": "仅用于本地验证生产构建无 mock 与可编译性" }
+  },
+  "release_blocks": [
+    "Android 真机安装/交互与 Windows GUI 交互仍需人工验收（当前完成 APK 静态校验与 Windows exe 进程级启动冒烟）",
+    "真实上游底本固定与人工双人校勘复核记录（DS-011）仍需补齐；发布候选已按用户授权签字，人工校勘签待完成",
+    "Android 当前使用 debug 占位签名，正式发布前需替换为发布证书与 CI Secret",
+    "iOS 端按用户指令暂时放弃（deferred），如需恢复再行纳入范围与门禁"
+  ]
+}

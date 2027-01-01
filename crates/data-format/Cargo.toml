@@ -1,0 +1,11 @@
+[package]
+name = "data-format"
+description = "版本化数据包（韵表、谱库、字音）读取接口与一致性校验（CX-004）"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"

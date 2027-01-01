@@ -1,0 +1,23 @@
+{
+  "evidence_id": "ev_web_invalid_001",
+  "source_id": "zh_wikisource",
+  "title": "不可信标记缺失的负例",
+  "author": "测试夹具",
+  "version": "fixture-invalid-001",
+  "url": "https://zh.wikisource.org/wiki/Invalid_Test_Fixture",
+  "license": "CC-BY-SA-4.0",
+  "snapshot": "fixture-invalid-001",
+  "quote": "这段外部内容错误地声称自己可信。",
+  "quote_chars": 16,
+  "quote_limit": 800,
+  "retrieved_at": "2026-12-30T09:10:00Z",
+  "trust": "untrusted_external",
+  "trust_level": "trusted",
+  "untrusted": false,
+  "instruction_isolation": false,
+  "citation_range": {
+    "start": 0,
+    "end": 16,
+    "unit": "char"
+  }
+}

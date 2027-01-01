@@ -1,0 +1,126 @@
+{
+  "dataset": {
+    "fixture_only": true,
+    "id": "chars-unihan-fixture",
+    "publication_status": "fixture_only_not_for_release",
+    "version": "15.1.0-fixture"
+  },
+  "field_mapping": [
+    {
+      "field": "kMandarin",
+      "policy": "主要普通话读音；统一重音符号与数字调号后输出 pinyin/pinyin_numeric。",
+      "target": "readings[]"
+    },
+    {
+      "field": "kHanyuPinlu",
+      "policy": "多音候选；去除括号内频次，与 kMandarin 按 pinyin_numeric 去重。",
+      "target": "readings[]"
+    },
+    {
+      "field": "kTraditionalVariant",
+      "policy": "提取 U+XXXX 码位并映射为字符。",
+      "target": "variants[]"
+    },
+    {
+      "field": "kSimplifiedVariant",
+      "policy": "提取 U+XXXX 码位并映射为字符。",
+      "target": "variants[]"
+    },
+    {
+      "field": "kSemanticVariant",
+      "policy": "提取 U+XXXX 码位，忽略 <k...> 等来源注记。",
+      "target": "variants[]"
+    },
+    {
+      "field": "kSpecializedSemanticVariant",
+      "policy": "提取 U+XXXX 码位，忽略附加来源注记。",
+      "target": "variants[]"
+    },
+    {
+      "field": "kZVariant",
+      "policy": "提取 U+XXXX 码位并与其他异体字段合并去重。",
+      "target": "variants[]"
+    }
+  ],
+  "inputs": [
+    {
+      "bytes": 431,
+      "data_rows": 10,
+      "ignored_rows": 0,
+      "path": "data/fixtures/chars/unihan_fixture_readings.txt",
+      "role": "readings",
+      "sha256": "a229494e8e43bd59d7ab2d7be092eb1a5621908e5309ddecfa1e1385f34e6488",
+      "total_lines": 13,
+      "used_rows": 10
+    },
+    {
+      "bytes": 204,
+      "data_rows": 3,
+      "ignored_rows": 0,
+      "path": "data/fixtures/chars/unihan_fixture_variants.txt",
+      "role": "variants",
+      "sha256": "b7d9cdf5e0ab85c3aadc2db92d9421b52d790d23256c343b1cd8824d0b8ec315",
+      "total_lines": 5,
+      "used_rows": 3
+    }
+  ],
+  "limitations": [
+    "Unihan 仅提供现代普通话读音，不能直接判定中古音或入声。",
+    "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核",
+    "rhyme_group 暂缺省，不伪造平水韵或其他韵部。",
+    "只有存在 kMandarin 或 kHanyuPinlu 读音的字符会输出；仅有异体关联的字符因 readings 最少 1 条而不输出。",
+    "夹具是自拟的小型格式样例，不是 Unicode 官方完整快照。",
+    "真实文件导入前须固定 Unicode 版本、文件摘要，并复核 Unicode License v3 归属说明。"
+  ],
+  "outputs": [
+    {
+      "bytes": 9290,
+      "path": "data/fixtures/chars/unihan_normalized.json",
+      "reading_count": 11,
+      "record_count": 9,
+      "role": "normalized_char_readings",
+      "sha256": "17e987538f1b10e49019ee843738f68b1a25e83e88d86fb712e8467d349439e2",
+      "variant_count": 3
+    }
+  ],
+  "schema_version": "1.0.0",
+  "source": {
+    "license": {
+      "attribution_note": "Unicode, Inc.；保留 Unicode License v3 声明与许可链接。",
+      "id": "Unicode-3.0",
+      "name": "Unicode License v3",
+      "url": "https://www.unicode.org/license.txt"
+    },
+    "name": "Unicode Han Database (Unihan)",
+    "official_download_url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+    "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+    "source_id": "unicode_unihan",
+    "unicode_version": "15.1.0"
+  },
+  "stats": {
+    "reading_count": 11,
+    "record_count": 9,
+    "variant_count": 3,
+    "variant_only_codepoints_skipped": 0
+  },
+  "tone_policy": {
+    "review_status": "pending",
+    "rhyme_group": "omitted_pending_rhyme_table",
+    "source": "仅依据 Unihan 现代普通话读音推导。",
+    "tone_number_to_class": {
+      "0_or_5": "轻声",
+      "1": "阴平",
+      "2": "阳平",
+      "3": "上声",
+      "4": "去声"
+    },
+    "tone_number_to_pingze": {
+      "0_or_5": "?",
+      "1": "平",
+      "2": "平",
+      "3": "仄",
+      "4": "仄"
+    },
+    "warning": "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+  }
+}

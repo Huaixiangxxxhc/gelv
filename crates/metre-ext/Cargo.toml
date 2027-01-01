@@ -1,0 +1,12 @@
+[package]
+name = "metre-ext"
+description = "词/曲/对联规则引擎扩展骨架与逆配词谱基础算法（CX-006）"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+metre-core = { path = "../metre-core" }
+data-format = { path = "../data-format" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

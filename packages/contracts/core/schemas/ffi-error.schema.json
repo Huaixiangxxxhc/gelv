@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/core/ffi-error.schema.json",
+  "title": "共享核心 FFI 错误结构",
+  "description": "跨端 FFI 错误信封中的 error 对象，保证三端与脚本语言的错误类型映射一致。",
+  "type": "object",
+  "required": ["code", "message", "retryable"],
+  "properties": {
+    "code": {
+      "type": "string",
+      "enum": [
+        "NULL_POINTER",
+        "INVALID_REQUEST_JSON",
+        "MISSING_FIELD",
+        "INVALID_ARGUMENT",
+        "INVALID_DATAPACK",
+        "INTERNAL"
+      ],
+      "description": "稳定错误码：NULL_POINTER=空指针，INVALID_REQUEST_JSON=请求 JSON 非法，MISSING_FIELD=缺少必填字段，INVALID_ARGUMENT=参数取值非法，INVALID_DATAPACK=数据包无法加载，INTERNAL=内部错误"
+    },
+    "message": {
+      "type": "string",
+      "minLength": 1,
+      "description": "面向开发者的中文错误说明"
+    },
+    "retryable": {
+      "type": "boolean",
+      "description": "是否可以在修正输入或稍后重试后成功"
+    },
+    "details": {
+      "type": "object",
+      "description": "可选上下文（如 field、value、argument 等）",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,11 @@
+analyzer:
+  exclude:
+    - build/**
+  errors:
+    # Flutter 3.50 的 Material 弃用提示不适用于本包；保留与客户端一致的配置口径。
+    deprecated_member_use: ignore
+
+linter:
+  rules:
+    - avoid_print
+    - use_key_in_widget_constructors

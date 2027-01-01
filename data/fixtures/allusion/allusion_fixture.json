@@ -1,0 +1,51 @@
+{
+  "fixture_only": true,
+  "release_allowed": false,
+  "fixture_notice": "DS-005 本地典故夹具：仅含公有领域古书短句和自拟整理，不是真实站点或仓库快照，禁止发布。",
+  "snapshot": {
+    "source_id": "zh_wikisource",
+    "version": "fixture-2026-12-30",
+    "license_id": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved_at": "2026-12-30T11:00:00Z",
+    "author": "中文维基文库测试夹具"
+  },
+  "records": [
+    {
+      "record_id": "fixture-allusion-wangmei-zhike",
+      "headword": "望梅止渴",
+      "aliases": ["望梅解渴"],
+      "source_work": "世说新语",
+      "source_chapter": "假谲",
+      "source_author": "刘义庆",
+      "source_dynasty": "南朝宋",
+      "source_text": "魏武行役，失汲道，军皆渴，乃令曰：‘前有大梅林，饶子，甘酸可以解渴。’士卒闻之，口皆出水，乘此得及前源。",
+      "allusion_fact": "曹操行军途中以“前有梅林”激励口渴士卒继续前进。",
+      "persons": ["曹操"],
+      "places": ["行军途中", "梅林"],
+      "definition": "比喻用空想或幻想安慰自己。",
+      "url": "https://zh.wikisource.org/wiki/Fixture/Shishuo_Xinyu_Jiaxue",
+      "revision": "oldid-fixture-shishuo-wangmei-001",
+      "confidence": null,
+      "review_status": "pending"
+    },
+    {
+      "record_id": "fixture-allusion-pofuchenzhou",
+      "headword": "破釜沉舟",
+      "aliases": ["沉舟破釜"],
+      "source_work": "史记",
+      "source_chapter": "项羽本纪",
+      "source_author": "司马迁",
+      "source_dynasty": "西汉",
+      "source_text": "项羽乃悉引兵渡河，皆沉船，破釜甑，烧庐舍，持三日粮，以示士卒必死，无一还心。",
+      "allusion_fact": "项羽渡河后沉船破釜，向士卒表示决一死战的决心。",
+      "persons": ["项羽"],
+      "places": ["渡河处"],
+      "definition": "比喻下定决心，不顾一切干到底。",
+      "url": "https://zh.wikisource.org/wiki/Fixture/Shiji_Xiangyu_Benji",
+      "revision": "oldid-fixture-shiji-pofuchenzhou-001",
+      "confidence": null,
+      "review_status": "pending"
+    }
+  ]
+}

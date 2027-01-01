@@ -1,0 +1,5710 @@
+{
+  "dataset": {
+    "citation": "Shu et al. 2021 CCL, https://aclanthology.org/2021.ccl-1.50",
+    "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+    "id": "sense-annotated-isolated",
+    "license": "README_NO_LICENSE_CITATION_REQUIRED",
+    "license_risk": true,
+    "quarantine_reason": "BNU 研究语料，仓库无 LICENSE；语料来自语料库在线/CCL，使用需引用 Shu et al. 2021 论文。",
+    "release_allowed": false,
+    "sample_rule": "每版按义项数降序取前 10 个词；每词最多 20 个义项，每义项最多 3 条例句。",
+    "source_id": "iris2hu_ancient_chinese_sense_annotation",
+    "version": "789512e9dbd7245732393e70e807b0e2c6360944"
+  },
+  "records": [
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w125",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "yao1",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "名词。“腰”的古字，腰。yāo",
+          "example_column": "昔者，楚灵王好细要。",
+          "examples": [
+            "夫[要]绖服事，出于孔门；墨衰従政，见于鲁史。",
+            "河伯怜娇态，冯夷[要]姝妓。",
+            "两[要]各缺一长方，长一寸六分，阔七分，扣于直距中空之间。"
+          ],
+          "frequency": "4",
+          "pos": "名",
+          "reading": "yāo",
+          "sense_id": "s1",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "用作动词，系在腰间",
+          "example_column": "闵子要经而服事。",
+          "examples": [
+            "闵子[要]经而服事。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "用作量词",
+          "example_column": "赐衣一袭及被褥，并御所服十三环金带一要、中厩马一匹",
+          "examples": [
+            "赐衣一袭及被褥，并御所服十三环金带一[要]、中厩马一匹"
+          ],
+          "frequency": "1",
+          "pos": "量",
+          "reading": "待定",
+          "sense_id": "s3",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "约请，邀请",
+          "example_column": "便要还家，设酒杀鸡作食。",
+          "examples": [
+            "便[要]还家，设酒杀鸡作食。",
+            "九日明朝是，相[要]旧俗非。",
+            "如招后房宴，却[要]白头人。"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s4",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "通“徼”。探求，求取",
+          "example_column": "今之人修其天爵，以要人爵。",
+          "examples": [
+            "今之人修其天爵，以[要]人爵。",
+            "王德道：“你有所不知，衙门里的差人，因妹丈有碗饭吃；他们做事，只拣有头发的抓，若说不管，他就更[要]的人紧了。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s5",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "通“邀”。拦阻，截击",
+          "example_column": "且前日要政， 政徒以老母。",
+          "examples": [
+            "且前日[要]政， 政徒以老母。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s6",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "通“约”(yuē)。胁迫",
+          "example_column": "虽不要君，吾不信也。",
+          "examples": [
+            "虽不[要]君，吾不信也。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "yūē",
+          "sense_id": "s7",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "和，跟着唱",
+          "example_column": "叔兮伯兮，倡予要女。",
+          "examples": [
+            "叔兮伯兮，倡予[要]女。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s8",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "用作动词，缝裳腰",
+          "example_column": "要之襋之，好人服之。",
+          "examples": [
+            "[要]之襋之，好人服之。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s10",
+          "wangli_semantic_family": "6.1（远引申义）"
+        },
+        {
+          "definition": "要领，关键",
+          "example_column": "故其治国也，察要而已矣。",
+          "examples": [
+            "“今天师广开天道之路，悉拘校古者道书之文，以为真[要]秘道。",
+            "抱朴子曰：玄一之道，亦[要]法也。",
+            "从头至尾，看了一遍，共一十三篇，皆用兵之[要]法。"
+          ],
+          "frequency": "24",
+          "pos": "名",
+          "reading": "yào",
+          "sense_id": "s11",
+          "wangli_semantic_family": "7.0（远引申义）"
+        },
+        {
+          "definition": "地位显要",
+          "example_column": "北收要害之郡",
+          "examples": [
+            "北收[要]害之郡",
+            "分地 塞 [要] ， 殄 怪 禁 淫 之 事 也 。",
+            "姑孰襟[要]，崤、函所凭，寇虏据其关梁，大盗负其扃鐍。"
+          ],
+          "frequency": "12",
+          "pos": "形",
+          "reading": "yào",
+          "sense_id": "s12",
+          "wangli_semantic_family": "7.1（远引申义）"
+        },
+        {
+          "definition": "重要，重大",
+          "example_column": "增减要语。",
+          "examples": [
+            "或绣文锦章，依微[要]妙，绵邈凌虚，轻翔浮漂。",
+            "今皇上诏大小臣工尽言，臣以为平治天下，莫[要]于信。",
+            "今所谓党者，诬善蔽忠，附下罔上，车马驰驱，以趋权势，昼夜合谋，美官[要]选，悉引其党为之，否则抑压以退。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "yào",
+          "sense_id": "s13",
+          "wangli_semantic_family": "7.1（远引申义）"
+        },
+        {
+          "definition": "指重要的地位或职务",
+          "example_column": "以吾二人久居内要，常有不善之言，恐祸及人，深宜虑之。",
+          "examples": [
+            "臣谓黜陟宜责岁限，若任[要]重未当迁者，加爵或秩。",
+            "且握兵之[要]，可则夺之，所谓受命不受辞也。",
+            "以吾二人久居内[要]，常有不善之言，恐祸及人，深宜虑之。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "yào",
+          "sense_id": "s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "总括，概括",
+          "example_column": "要以成功为统纪",
+          "examples": [
+            "[要]以成功为统纪",
+            "[要]之，此生、此世，两人终不能断绝关系，揆情度势，两人俱有必病之理由，且俱有必死之理由。",
+            "[要]之，只‘动而无动，静而无静’说为善。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "待定",
+          "sense_id": "s15",
+          "wangli_semantic_family": "8.0（远引申义）"
+        },
+        {
+          "definition": "简要",
+          "example_column": "故明主好要，而暗主好详。",
+          "examples": [
+            "故明主好[要]，而暗主好详。"
+          ],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "yào",
+          "sense_id": "s16",
+          "wangli_semantic_family": "8.1（远引申义）"
+        },
+        {
+          "definition": "需要，想要",
+          "example_column": "要汝知闻。",
+          "examples": [
+            "[要]补谁就补谁罢咧，又问什么[要]不[要]呢。”",
+            "[要]汝知闻。",
+            "把道袍、鞋、袜慢慢的逐件搬将出来，无非[要]延捱时刻，误其美事。"
+          ],
+          "frequency": "128",
+          "pos": "动",
+          "reading": "yào",
+          "sense_id": "s17",
+          "wangli_semantic_family": "9.0（远引申义）"
+        },
+        {
+          "definition": "将要，快要",
+          "example_column": "人生要死，何为苦心。",
+          "examples": [
+            "人生[要]死，何为苦心。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "yào",
+          "sense_id": "s18",
+          "wangli_semantic_family": "9.1（远引申义）"
+        },
+        {
+          "definition": "计数的簿书",
+          "example_column": "大役与虑，事属其植。受其要，以待考而赏诛。",
+          "examples": [
+            "大役与虑，事属其植。受其[要]，以待考而赏诛。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "yào",
+          "sense_id": "s19",
+          "wangli_semantic_family": "10.0（远引申义）"
+        },
+        {
+          "definition": "约言，约誓，以明誓的方式对某事作承诺",
+          "example_column": "岂要黄河誓，须勒燕然石。",
+          "examples": [
+            "岂[要]黄河誓，须勒燕然石。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s20",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "权柄",
+          "example_column": "事在四方，要在中央，圣人执要，四方来效。",
+          "examples": [
+            "偏躬无慝，兵[要]远灾，亲以无灾，又何患焉？”",
+            "事在四方，[要]在中央，圣人执[要]，四方来效。"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "yào",
+          "sense_id": "s21",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w125"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "要",
+      "word_id": "w125"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w174",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "bi3",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "并列",
+          "example_column": "比物四骊。——《诗·小雅·六月》 南方有比翼鸟焉，不比不飞，其名谓之鹣鹣。——《尔雅·释鸟》 危东六星，两两相比曰司空。——《史记·天官书》 比其具。——《周礼·世妇》。注:“次也。” 及献比禽。——《周礼·田仆》 子比而同之，是乱天下也。——《孟子·滕文公上》 比诸侯之列，给贡职如郡县。——《战国策·燕策》 纳比笼中。——《聊斋志异·促织》",
+          "examples": [
+            "[比] 诸侯之列，给贡职如郡县。",
+            "夫世愚学之人 [比] 有术之士也，犹蚁垤之 [比] 大陵也，其相去远矣。",
+            "六师自道无般 [比] ，化出两个黄头鬼，"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "bì",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "连接",
+          "example_column": "家人失火，屋比延烧。——《史记·汲黯列传》",
+          "examples": [
+            "当时以 [比] 接舆也。",
+            "复大集大聚大贤、中贤、下贤乃及人民男女口辞诀事，以类相从，还以相证明，书文且大合， [比] 若与重规合矩，无殊异也。",
+            "家人失火，屋 [比] 延烧。"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "bì",
+          "sense_id": "s2",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "比较",
+          "example_column": "比其大小。——《周礼·天官》 曹操比于 袁绍。——《三国志·诸葛亮传》",
+          "examples": [
+            "[比] 牺尊于沟中之断",
+            "[比] 先所错，上下相承，古今疑惑，皆从此起。",
+            "[比] 于文王，其德靡悔。"
+          ],
+          "frequency": "21",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s3",
+          "wangli_semantic_family": "8.0（远引申义）"
+        },
+        {
+          "definition": "考校，考核",
+          "example_column": "及三年，则大比。——《周礼·地官》",
+          "examples": [
+            "及三年，则大 [比] 。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s4",
+          "wangli_semantic_family": "8.1（远引申义）"
+        },
+        {
+          "definition": "比照，依照",
+          "example_column": "人之救死者，比死敌之赏。——《韩非子》 为之驾，比门下之客。——《战国策》",
+          "examples": [
+            "[比] 之为蚓蚁，又言虫可狎而骑，蛇、马之类明矣。",
+            "八年，省准：“和林兵马司掌管案牍人等， [比] 依下州，合设吏目一员，于籍记吏目外发补，任回从九品迁用，添一资升转。",
+            "当此之时，平原君不敢自 [比] 於人。"
+          ],
+          "frequency": "19",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s5",
+          "wangli_semantic_family": "9.0（远引申义）"
+        },
+        {
+          "definition": "及，等到",
+          "example_column": "比至定陶，再破 秦军。——《史记·项羽本纪》 比至陈，车六七百乘，骑千余。——《史记·陈涉世家》 比至南郡，而 琮已降。——《资治通鉴》 比去，以手阖门。——明· 归有光《项脊轩志》",
+          "examples": [
+            "[比] 去，以手阖门。",
+            "[比] 至陈，车六七百乘，骑千余。",
+            "[比] 至定陶，再破 秦军。"
+          ],
+          "frequency": "5",
+          "pos": "介",
+          "reading": "bì",
+          "sense_id": "s6",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "合，亲和",
+          "example_column": "故夫知效一官，行比一乡，德合一君。——《庄子》",
+          "examples": [
+            "故夫知效一官，行 [比] 一乡，德合一君。",
+            "如当队不足，均抽 [比] 队、 [比] 营。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "bì",
+          "sense_id": "s7",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "篦子",
+          "example_column": "镜籢梳比各异工。——《急救篇》",
+          "examples": [
+            "[比] 及黄昏时分，只见几个闲汉，用大红毡条裹着，抬板进门，放在前厅天井内。",
+            "[比] 及天明，沙水冻紧，土城已筑完。",
+            "[比] 鹢首而有裕，迈馀皇於往初。"
+          ],
+          "frequency": "14",
+          "pos": "名",
+          "reading": "bì",
+          "sense_id": "s8",
+          "wangli_semantic_family": "6.0（远引申义）"
+        },
+        {
+          "definition": "勾结",
+          "example_column": "君子周而不比，小人比而不周。——《论语·为政》 立其子，不为比(偏爱)。——《左传·襄公三年》",
+          "examples": [
+            "君子周而不 [比] ，小人 [比] 而不周。",
+            "立其子，不为 [比] (偏爱)。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "bì",
+          "sense_id": "s9",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "具备",
+          "example_column": "比乐官，展乐器。——《周礼·大胥》 及祭祀，比其具。——《周礼·世妇》 以敦比其事业。——《荀子·荣辱》",
+          "examples": [
+            "[比] 乐官，展乐器。",
+            "及祭祀， [比] 其具。",
+            "以敦 [比] 其事业。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s10",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "对拘捕犯人或缴纳赋税定的期限",
+          "example_column": "比捕正犯。——《水浒全传》",
+          "examples": [
+            "顷属奸回擅权，挠乱纲纪，互相引进，递为 [比] 周，点汙清朝，实繇於此。",
+            "如是，下 [比] 周賁潰以離上矣，傾覆滅亡，可立而待也，夫是之謂狂妄之威。",
+            "上不忠乎君，下善取譽乎民，不恤公道通義，朋黨 [比] 周，以環主圖私為崐務，是篡臣者也。"
+          ],
+          "frequency": "8",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "亲近",
+          "example_column": "使小国事大国，大国比小国。——《周礼·夏官》",
+          "examples": [
+            "使小国事大国，大国 [比] 小国。"
+          ],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "bì",
+          "sense_id": "s12",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "细密，细致",
+          "example_column": "比，密也。——《说文》 其比如栉。——《诗·周颂·良耜》 是与比周。——《左传·文公十八年》。注:“比，近也。周密也。”",
+          "examples": [
+            "苏松巡按秦世桢条奏八事：曰，田地令业主自丈，明註印册；曰，额定钱粮，俱填易知由单，设有增减，另给小单，以免奸胥藉口；曰，由单详开总散数目，花户姓名，以便磨对；曰，设立滚单，以次追 [比] ；曰，收粮听里户自纳簿櫃，加钤司府印信；曰，解放先急后缓，勒限掣销；曰，民差查田均派，与排门册对验；曰，备用银两，不得额外透支，徵解银册，布政司按季提取，年终报部。",
+            "乙丑，四川提督岳升龙疏报大凉山倮目马 [比] 必率众内附，请授土千户，给印信。"
+          ],
+          "frequency": "2",
+          "pos": "形",
+          "reading": "bì",
+          "sense_id": "s13",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "调顺，和谐",
+          "example_column": "声比则应。——班固《汉书》",
+          "examples": [
+            "[比] 者上疏虽多，而遂无可采者。”",
+            "成而上 [比] 者，与古为徒。"
+          ],
+          "frequency": "2",
+          "pos": "形",
+          "reading": "bì",
+          "sense_id": "s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "比喻，比方",
+          "example_column": "古之学者，比物丑类。——《礼记·学记》",
+          "examples": [
+            "古之学者， [比] 物丑类。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "bǐ",
+          "sense_id": "s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "姓",
+          "example_column": "商裔，比干之后。——《世本》",
+          "examples": [
+            "商裔， [比] 干之后。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "bǐ",
+          "sense_id": "s16",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "皆，都",
+          "example_column": "再战比胜。——《战国策·齐策》",
+          "examples": [
+            "白头豕，用给盘餐，居民 [比] 屋充常膳。",
+            "都城之中，列肆为之昼闭；兴役之所，百工 [比] 于幽囚。"
+          ],
+          "frequency": "2",
+          "pos": "副",
+          "reading": "bì",
+          "sense_id": "s17",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "连续，频频",
+          "example_column": "比投不释。——《礼记·投壶》 间者数年比不登。——《汉书·文帝纪》 比年日蚀。——《汉书·张延寿传》 三人比坐事死。——《汉书·公孙贺传》 地比震动。——《汉书·翼奉传》 比三年日蚀。——《汉书·外戚传》 始至之时，岁比不登。(登:丰收)——苏轼《超然台记》",
+          "examples": [
+            "[比] 年动曰御前，奸赃之老吏，迹捕之凶渠，一窜名其间，则有司不得举手。",
+            "[比] 日起居何如，未由披奉，万万以时自重。",
+            "[比] 三年日蚀。"
+          ],
+          "frequency": "9",
+          "pos": "副",
+          "reading": "bì",
+          "sense_id": "s18",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "顺从，和顺",
+          "example_column": "王此大邦，克顺克比。——《诗经·大雅·黄矣》",
+          "examples": [
+            "王此大邦，克顺克 [比] 。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s19",
+          "wangli_semantic_family": "7.0（远引申义）"
+        },
+        {
+          "definition": "近来",
+          "example_column": "臣比在晋也，不敢直言。——《吕氏春秋·先织》",
+          "examples": [
+            "[比] 忘上乐战，不顾成败如安、史者，今复何有？",
+            "[比] 为势力不加，所以蹉跎年岁。",
+            "[比] 闻川省风潮日烈，皆以盛宣怀丧权误国，欲得而甘心。"
+          ],
+          "frequency": "7",
+          "pos": "副",
+          "reading": "bì",
+          "sense_id": "s20",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w174"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "比",
+      "word_id": "w174"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w190-1",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "扶，扶进",
+          "example_column": "无将大车，祇自尘兮。无思百忧，祇自疧兮。——《小雅·无将大车》",
+          "examples": [],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "扶持，扶助",
+          "example_column": "将，扶也——《广雅》 无将大车——《诗·小雅·无将大车》 天不我将——《诗·大雅·桑柔》 爷娘闻女来，出郭相扶将——《乐府诗集·木兰诗》 为人将车——《史记·田叔传》索隐:“犹御车也” 吏谨将之——《荀子·成相》注:“持也”",
+          "examples": [],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "送，送行",
+          "example_column": "耒者弗迎，去者弗将——《淮南子·诠言》",
+          "examples": [],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s3",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "奉行，秉承",
+          "example_column": "使臣将王命，岂不如贼焉?——元结《贼退示官吏》",
+          "examples": [],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s4",
+          "wangli_semantic_family": "1.3（近引申义）"
+        },
+        {
+          "definition": "行，进",
+          "example_column": "日就月将——《诗·敬之》",
+          "examples": [],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s5",
+          "wangli_semantic_family": "1.4（近引申义）"
+        },
+        {
+          "definition": "供养，奉养",
+          "example_column": "不遑将父——《诗·小雅·四牡》 不遑将母",
+          "examples": [],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s6",
+          "wangli_semantic_family": "1.5（近引申义）"
+        },
+        {
+          "definition": "携带",
+          "example_column": "将家就鱼麦，归老江湖边——元结《贼退示官吏》 初，董卓之诛也，父瑞，知王允必败，京师不可居，乃命萌[将]家属至荆州依刘表。",
+          "examples": [],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s7",
+          "wangli_semantic_family": "1.6（近引申义）"
+        },
+        {
+          "definition": "顺从，随从",
+          "example_column": "备物以将形——《庄子·庚桑楚》 将自何所至——《左传·僖公三十三年》 九夷宾将。颜师古注：将，从也。——《汉书礼乐志》",
+          "examples": [],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s8",
+          "wangli_semantic_family": "1.7（近引申义）"
+        },
+        {
+          "definition": "就要，将要，会",
+          "example_column": "君将若之何?——《左传·隐公六年》 夫吴民离矣，体有所倾，譬如群兽然，一个负矢，[将]百群皆奔，王其无方收也。 天将降大任——《孟子·告子下》 将以实笾豆——明· 刘基《卖柑者言》 将衒外 将恐深——《韩非子·喻老》 将益深 将以有为也(这是唐朝名将南霁云的话，见于韩愈《张中丞传后序》文天祥引用此语，说明自己想忍辱留生，以图大举)——宋· 文天祥《后序》 柳条将舒——明· 袁宏道《满井游记》 将自此始夫吴民离矣，体有所倾，譬如群兽然，一个负矢，[将]百群皆奔，王其无方收也。",
+          "examples": [],
+          "frequency": "46",
+          "pos": "副",
+          "reading": "jiāng",
+          "sense_id": "1s9",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "相当于“以”，“用”",
+          "example_column": "将身后托汝——清· 袁枚《祭妹文》 安之者必将道也。 苏秦始连横说秦惠王。",
+          "examples": [],
+          "frequency": "2",
+          "pos": "介",
+          "reading": "jiāng",
+          "sense_id": "1s10",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "抑，或",
+          "example_column": "将有人主张之乎？将无人主张之乎？——唐·孟郊《上常州卢使君书》",
+          "examples": [],
+          "frequency": "2",
+          "pos": "连",
+          "reading": "jiāng",
+          "sense_id": "1s11",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "共，与",
+          "example_column": "支道林在白马寺中,将冯太常共语,因及《逍遥》,支卓然标新理于二家之表,立异义于众贤之外。——南朝·宋·刘义庆《世说新语·文学》",
+          "examples": [],
+          "frequency": "1",
+          "pos": "介",
+          "reading": "jiāng",
+          "sense_id": "1s12",
+          "wangli_semantic_family": "5.0（后起义）"
+        },
+        {
+          "definition": "词尾，表示处置式，用在动词后面，以助语气",
+          "example_column": "宫使驱将惜不得——唐· 白居易《卖炭翁》 大虫去了一盏茶时，方才扒将起来——《水浒传》",
+          "examples": [],
+          "frequency": "6",
+          "pos": "助",
+          "reading": "jiāng",
+          "sense_id": "1s13",
+          "wangli_semantic_family": "6.0（后起义）"
+        },
+        {
+          "definition": "大，壮",
+          "example_column": "嘉我未老，鲜我方将。旅力方刚，经营四方。——《诗经·北山》",
+          "examples": [],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "jiāng",
+          "sense_id": "1s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "侧，旁",
+          "example_column": "度其鲜原,居岐之阳,在渭之将,万邦之方,下民之王。——《诗经·黄矣》",
+          "examples": [],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "jiāng",
+          "sense_id": "1s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "长，长久",
+          "example_column": "以假以享，我受命溥将。自天降康，丰年穰穰。——《商颂·烈祖》",
+          "examples": [],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "jiāng",
+          "sense_id": "1s16",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "传达，表达",
+          "example_column": "",
+          "examples": [],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s17",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "方言，兽类生仔",
+          "example_column": "如:钱放着也没有用，又不能将羔",
+          "examples": [],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s18",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "表示性态，相当于“这才”，“乃”",
+          "example_column": "如:将在(刚刚)",
+          "examples": [],
+          "frequency": "1",
+          "pos": "副",
+          "reading": "jiāng",
+          "sense_id": "1s19",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "表示数量差不多，相当于“接近”",
+          "example_column": "将五十里也——《孟子·滕文公》",
+          "examples": [],
+          "frequency": "1",
+          "pos": "副",
+          "reading": "jiāng",
+          "sense_id": "1s20",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w190-1"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "",
+      "word_id": "w190-1"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w245",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "xia4",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "下面",
+          "example_column": "下，底也。——《说文》 在南山之下。——《诗·召南·殷其靁》 十月蟋蟀入我床下。——《诗·豳风·七月》 下声肆。——《周礼·典同》。注:“谓钟形下大。” 君臣上下。——《礼记·曲礼》 阴山下。——《乐府诗集·杂歌谣辞·敕勒歌》 放之山下。——唐· 柳宗元《三戒》 愬至城下。——《资治通鉴·唐纪》 奔倚其下。——《聊斋志异·狼三则》 帝曰:“畴若予上下草木鸟兽”。——《书·舜典》",
+          "examples": [
+            "又用制作未定，上自公侯， [下] 至小吏，皆不得奉禄，而私赋敛，货赂上流，狱讼不决。",
+            "削基憎峻，而不觉 [下] 堕则上崩，故倾颓莫之扶也。",
+            "太祖常得名珰数具，命后自选一具，后取其中者，太祖问其故，对曰：“取其上者为贪，取其 [下] 者为伪，故取其中者。”"
+          ],
+          "frequency": "18",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "地，地表之下",
+          "example_column": "西南四百里，曰昆仑之丘，是实为帝之下都。——《山海经·西山经》 夫子疾，莫养于下，请以殉葬。——《礼记》",
+          "examples": [
+            "西南四百里，曰昆仑之丘，是实为帝之[下]都。",
+            "夫子疾，莫养于[下]，请以殉葬。"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s2",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "下巴，下颌",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s3",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "内，里面",
+          "example_column": "众军心下大乱，不敢交战，各自奔走。——《三国演义》 我养活你，你意下如何？——《货郎旦》",
+          "examples": [
+            "众军心[下]大乱，不敢交战，各自奔走。",
+            "我养活你，你意[下]如何？"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s4",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "旧时时间单位，相当于“点”",
+          "example_column": "三下一刻了。——《二十年目睹之怪现状》",
+          "examples": [
+            "三[下]一刻了。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s5",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "表示属于一定的范围、处所、条件等",
+          "example_column": "九年，都下大水。 忽然见林南下有一股子黑气，骨都都的冒将上来。——《西游记》",
+          "examples": [
+            "命行人修春秋之礼于天 [下] 诸候通天下遇者兼如，",
+            "67.天 [下] 皆谓我道大似不肖。",
+            "故拘之以利，结之以信，示之以武，故天 [下] 小国诸侯既许桓公，莫之敢背，就其利而信其仁、畏其武。"
+          ],
+          "frequency": "40",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s6",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "下属，卑辈",
+          "example_column": "不耻下问。——《论语》 不忍为之下。——《史记·廉颇蔺相如列传》 上下齐同。——《资治通鉴》 与其群下",
+          "examples": [
+            "庆郑曰：“ [下] 有直言，臣之行也；上有直刑，君之明也。",
+            "函掩其迹，匿有端， [下] 不能原；去其智，绝其能，下不能意。",
+            "二世愈甚，惠不 [下] 施，情不上达；君臣相疑，骨肉相疏；化道浅薄，纲纪坏败；民不见义，而悬于不宁。"
+          ],
+          "frequency": "7",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s7",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "从高处到低处，降落",
+          "example_column": "下，落也。——《尔雅》 飞流直下三千尺，疑是银河落九天。——李白《望庐山瀑布》",
+          "examples": [
+            "故舜命九贤，则无所用心，弹五弦之琴，咏南风之诗，不 [下] 堂庙而天下治也。",
+            "突厥入寇，左鹰扬卫大将军黑齿常之拒之；至两井，遇突厥三千馀人，见唐兵，皆 [下] 马擐甲，常之以二百馀骑冲之，皆弃甲走。",
+            "卓拄杖，喝一喝， [下] 座。"
+          ],
+          "frequency": "8",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s8",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "退出，离开",
+          "example_column": "归轩下宾馆，送盖出河堤。 下，视其辙，登，轼而望之。——《左传》 下车引之。——《世说新语·方正》 下见小潭。——唐· 柳宗元《至小丘西小石潭记》 客驰下。——明· 魏禧《大铁椎传》",
+          "examples": [
+            "令策 [下] 马：“此草深，卒有惊急，马不及萦策，但牵之，执弓矢以步。",
+            "正斗到酣闹处，豹子头林冲大喝一声，只一矛将伍肃戳 [下] 马来。",
+            "天明 [下] 榻，生嘱曰：“仆为卿来。"
+          ],
+          "frequency": "8",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s9",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "拆除，卸掉",
+          "example_column": "宾主下尘榻。——沈约《和谢宣城》 下担捋髭须。——《乐府诗集·陌上桑》",
+          "examples": [
+            "宾主[下]尘榻。",
+            "[下]担捋髭须。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s10",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "投入，置入其中",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "投送",
+          "example_column": "",
+          "examples": [
+            "冬十一月癸酉，锦衣指挥钟法保请采珠东莞，帝曰：“是欲扰民以求利也”， [下] 之狱。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s12",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "下达，发布",
+          "example_column": "令初下。——《战国策·齐策》 诏既下。——清· 梁启超《谭嗣同传》 谕旨将下 而卒不下",
+          "examples": [
+            "建初中，章帝 [下] 诏曪宠义，赐谷千斛，",
+            "平以手斫师颈一 [下] ，从此领旨。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s13",
+          "wangli_semantic_family": "2.1（远引申义）"
+        },
+        {
+          "definition": "去、往",
+          "example_column": "便下襄阳。—— 唐· 杜甫《闻官军收河南河北》 顺江东下。——《资治通鉴》 水陆俱下 买舟而下。——清· 彭端淑《为学一首示子侄》",
+          "examples": [
+            "孤鸟西北飞，离兽东南 [下] 。",
+            "即从巴峡穿巫峡，便[下]襄阳向洛阳",
+            "曹操自江陵将顺江东[下]，诸葛亮谓刘备曰：“事急矣，请奉命求救于孙将军。”"
+          ],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s14",
+          "wangli_semantic_family": "2.2（远引申义）"
+        },
+        {
+          "definition": "指动物生产",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "（棋类）用，从事",
+          "example_column": "",
+          "examples": [
+            "孙息以棋子置 [下] ，加九鸡子其上。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s16",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "攻下",
+          "example_column": "皆下之。——《史记·陈涉世家》 乐毅抉持微弱之 燕，下 齐七十余城。——《三国演义》",
+          "examples": [
+            "癸亥，陟州刺史李育德攻 [下] 王世充河内堡聚三十一所。",
+            "壬午，完颜匡攻 [下] 棘阳。",
+            "皇子术赤、察合台、窝阔台分徇云内、东胜、武、朔等州， [下] 之。"
+          ],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s17",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "留宿，安扎",
+          "example_column": "徐孺下陈蕃之榻。—— 王勃《滕王阁序》 官人要下呵，俺这里有干净店房。——《西厢记》 各依本方下营。——诸葛亮《兵要》",
+          "examples": [
+            "徐孺[下]陈蕃之榻。",
+            "官人要[下]呵，俺这里有干净店房。",
+            "各依本方[下]营。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s18",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "以菜肴佐食",
+          "example_column": "我却不吃荤腥，有甚么素汤下饭？——《水浒传》",
+          "examples": [
+            "我却不吃荤腥，有甚么素汤[下]饭？"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s19",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "投降",
+          "example_column": "吾恐不能守矣，欲以城下，何国之可下?——《韩非子》",
+          "examples": [
+            "吾恐不能守矣，欲以城[下]，何国之可[下]?"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s20",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w245"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "下",
+      "word_id": "w245"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w281",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "zheng4",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "农历每年的第一个月",
+          "example_column": "正，岁之首月，夏以建寅月为正， 殷以建丑月为正，周以建子月为正。——《集韵·清韵》",
+          "examples": [
+            "【传】二十九年春，王 [正] 月，公在楚，释不朝 [正] 于庙也。",
+            "惟尹躬暨汤，咸有一德，克享天心，受天明命，以有九有之师，爰革夏 [正] 。",
+            "夏五月，诏曰：“朕以眇身奉承祖宗，夙夜惟念孝武皇帝躬履仁义，选明将，讨不服，匈奴远遁，平氐、羌、昆明、南越，百蛮乡风，款塞来享；建太学，修郊祀，定 [正] 朔，协音律；封泰山，塞宣房，符瑞应，宝鼎出，白麟获。"
+          ],
+          "frequency": "10",
+          "pos": "名",
+          "reading": "zhēng",
+          "sense_id": "2s1",
+          "wangli_semantic_family": "8.0（远引申义）"
+        },
+        {
+          "definition": "箭靶的中心,目标",
+          "example_column": "终日射候，不出正兮。——《诗·齐风·猗嗟》 刑(形)名已立，声号已建，则无所逃迹若正匿。——《马王堆汉墓帛书》",
+          "examples": [
+            "终日射候，不出[正]兮。",
+            "刑(形)名已立，声号已建，则无所逃迹若[正]匿。"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "zhēng",
+          "sense_id": "2s2",
+          "wangli_semantic_family": "10.0（远引申义）"
+        },
+        {
+          "definition": "通“征”，赋税，征伐",
+          "example_column": "正其货贿。——《周礼·地官·司门》。郑注:“正，读为征。” 唯加田无国正。——《周礼·夏官·司勋》 谨正盐筴。——《管子·海王》。李哲明云:“正，税也，正、征古字通用。”",
+          "examples": [
+            "其时太宗 [正] 用兵征伐河东，遣人问先生胜负消息。",
+            "九解什一税，维 [正] 供，求民之莫饬司农。",
+            "今者风雨咸若，京坻可望，若贷粮地税，庸调 [正] 租一时并徵，必无办法。"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "zhēng",
+          "sense_id": "2s3",
+          "wangli_semantic_family": "9.0（通假义）"
+        },
+        {
+          "definition": "不偏，不斜",
+          "example_column": "席不正不坐。——《论语·乡党》 有绳不以正。——《吕氏春秋·君守》。注:“正，直也。” 稍稍正坐。——《虞初新志·秋声诗自序》 四十五里，道皆砌石为磴，其级七千有余。泰山正南面有三谷。——清· 姚鼐《登泰山记》 正则无景。——清· 龚自珍《病梅馆记》 斫其正。 宾客意少舒，稍稍正坐。——《虞初新志·秋声诗自序》",
+          "examples": [
+            "则不得其 [正] ；有所忧患，则不得其 [正] 。",
+            "无视无听，抱神以静，形将自 [正] 。",
+            "!以刚处柔，不中不 [正] ，陷于二阴之间，不能自震也。"
+          ],
+          "frequency": "15",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "图形各边、角都相等。",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s2",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "作风正派，正直",
+          "example_column": "平心持正。——《汉书·李广苏建传》",
+          "examples": [
+            "之私，或原于性命之 [正] ，而所以为知觉者不同，是以或危殆而不安，或微妙而难见耳。",
+            "视其所为，因与之化；观其邪 [正] ，以制其命。",
+            "又诏謇 [正] 之士，并听进见陈事；军人战亡死王事者，以时申闻，当加荣赠。"
+          ],
+          "frequency": "8",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s3",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "纯正不杂(多指色、味)",
+          "example_column": "古书之正。——唐· 韩愈《朱文公校昌黎先生集》 正而不至焉。 正赤如丹。(纯红得像朱砂。正:纯;丹:朱砂。)——清· 姚鼐《登泰山记》",
+          "examples": [
+            "瑞者，清也，端也， [正] 也，专也，一也。",
+            "镜纯粹之至精，聆清和之 [正] 声，易曰：刚健中 [正] ，纯粹精也。",
+            "然后识古书之[正]伪"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s4",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "作为主体者，与“副”“支”等相对",
+          "example_column": "而十四司正副郎好事者。——方苞《狱中杂记》",
+          "examples": [
+            "商张右傍，其馀大小相次，不失其次序，则君臣之位 [正] 矣。",
+            "张子房道亚黄中，照邻殆庶，周易曰：君子黄中通理， [正] 位居体。",
+            "家语，季康子曰：吾闻玄冥为水 [正] ，此即五行之主也。"
+          ],
+          "frequency": "11",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s5",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "正当，合适",
+          "example_column": "虽成败事异，而同居正号者，竝列于篇。——《后汉书·皇后纪序》 名不正则言不顺。——《论语·子路》",
+          "examples": [
+            "《彖》曰：颐，贞吉，养 [正] 则吉也。",
+            "故铭者，名也，观器必也 [正] 名，审用贵乎慎德。",
+            "过去诸佛亦有比丘众，所行 [正] 事，如今此众；未来诸佛所有诸众，亦当如是，所行 [正] 事，如今此众。"
+          ],
+          "frequency": "8",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s6",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "正面，与反面相对",
+          "example_column": "从搭连中取出个正反两面皆可照人的镜子来。——《红楼梦》",
+          "examples": [
+            "从搭连中取出个[正]反两面皆可照人的镜子来。"
+          ],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s7",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "通“整”( zhěng)。表后无余数",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s8",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "使正",
+          "example_column": "居者思正其家，行者乐出其途。——柳宗元《全义县复北门记》 立必正方，不倾听。——《礼记·曲礼上》 正尔容。 正冠而缨绝。——《庄子·让王》 以正晋国。——《国语·晋语》 正法则，选贤良。——《荀子·王制》 政以治民，刑以正邪。——《左传·隐公十一年》 就有道而正焉。——《论语·学而》 正身以黜恶。——唐· 魏征《谏太宗十思疏》",
+          "examples": [
+            "夫民有好惡之情，而無喜怒之應則亂；先王惡其亂也，故修其行， [正] 其樂，而天下順焉。",
+            "祖己曰：“惟先假王， [正] 厥事。”",
+            "当于世事，行于人理，顺于天地，祥于鬼神，则可以 [正] 治矣。"
+          ],
+          "frequency": "17",
+          "pos": "动",
+          "reading": "zhèng",
+          "sense_id": "1s9",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "正法，治罪",
+          "example_column": "贼杀其亲，则正之。——《周礼·夏官·大司马》",
+          "examples": [
+            "地讼，以图 [正] 之。",
+            "诏又以秀干翼朝政，有勋绩于王室，不可以小疵掩大德，使推 [正] 尚罪而解秀禁止焉。",
+            "及元明善为礼部尚书， [正] 孔氏宗法，以宣圣五十四代孙思晦当袭封衍圣公，奏上，帝亲取孔氏谱牒按之，曰：’以嫡应袭封者，思晦也。"
+          ],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "zhèng",
+          "sense_id": "1s10",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "定，更正，考订，测量",
+          "example_column": "以土圭正日景。——张昭远《旧唐书》",
+          "examples": [
+            "贵女子，女子所言，丈夫乃决 [正] 。",
+            "除君侧之众恶，流凶族于四裔，拥兵持疆，直道守法，严操柯斧， [正] 色拱绳，明赏必罚，有犯无赦，官贤任能，唯忠是与，事无专擅，请而后行；君有违谬，据理 [正] 谏。",
+            "故德祥以松等塞，诏各受 [正] 。"
+          ],
+          "frequency": "8",
+          "pos": "动",
+          "reading": "zhèng",
+          "sense_id": "1s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "君长，长官",
+          "example_column": "昔先正保衡，作我先王。——《书·说命下》",
+          "examples": [
+            "大官、珍饈、良醖、掌醢四署，满、汉署 [正] 各一人；满洲署丞各一人，康熙三十八年各增一人。",
+            "昔先[正]保衡，作我先王。"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s12",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "常例,准则,规律",
+          "example_column": "百岁之命，是其正也。——王充《论衡》 尽璇机之正。——《后汉书·张衡传》",
+          "examples": [
+            "百岁之命，是其[正]也。",
+            "尽璇机之[正]。"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s13",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "嫡，与“庶”相对",
+          "example_column": "诸侯与正而不贤也。——《谷梁传》",
+          "examples": [
+            "诸侯与[正]而不贤也。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "政治，政教。后作“政”",
+          "example_column": "有不贡士谓之不率正者。——《尚书大传·皋繇谟》 古者文武为正均分。——《墨子·兼爱下》 虽天子三公问正。——《荀子·大略》",
+          "examples": [
+            "庞子曰：“何若滑 [正] 之智？”",
+            "有不贡士谓之不率[正]者。",
+            "古者文武为[正]均分。"
+          ],
+          "frequency": "4",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "姓",
+          "example_column": "",
+          "examples": [
+            "戚，欲杀 [正] 和以免其负，乃访之于勋。",
+            "【铜雀台】陈·张 [正] 见",
+            "于是，诏尚书省移文宋国，理索张中孚、张中彦、郑亿年、杜充、张孝纯、宇文虚中、王进家属，发遣李 [正] 民、毕良史还宋，惟孟庾去留听其所欲。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "s0-1",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "正好，恰好",
+          "example_column": "六合正相应。——《玉台新咏·古诗为焦仲卿妻作》",
+          "examples": [
+            "[正] 驼褐寒侵，燕钗春袅。",
+            "魏主曰：“汝言 [正] 合朕意。”",
+            "六合[正]相应。"
+          ],
+          "frequency": "3",
+          "pos": "副",
+          "reading": "zhèng",
+          "sense_id": "1s17",
+          "wangli_semantic_family": "6.0（远引申义）"
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w281"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "正",
+      "word_id": "w281"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w287",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "zhong1/zhong4",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "表面，中间，中央",
+          "example_column": "中，和也。——《说文》 中离维纲。——《仪礼·大射仪》 与太史数射中。——《周礼·射人》 持弓矢审固，然后可以言中。故盛算之器即曰中。——《礼记·射义》 古者天子地方千里，中之而为都。——《新书·属远》 中有都柱。——《后汉书·张衡传》 天门中断。——唐· 李白《望天门山》 中通外直。——宋· 周敦颐《爱莲说》 中轩敝者。——明· 魏学洢《核舟记》 中山峨冠而多髯者。",
+          "examples": [
+            "三仪者，曰上、曰 [中] 、曰下，参以立焉，以生奇；奇不知其所壅；始於古之所从。",
+            "于是乎道之以 [中] 德，咏之以 [中] 音，德音不愆，以合神人，神是以宁，民是以听。",
+            "仲春之月，招摇指卯，昏弧 [中] ，旦建星 [中] 。"
+          ],
+          "frequency": "16",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "内，里面",
+          "example_column": "五帝之中无传政。——《荀子·非相》 儒有衣冠中。——《礼记·儒行》 皮树中、闾中、虎中、兕中、鹿中，是也。——《礼记·乡射礼记》 以益中外之累。——《后汉书·列女传》 中有鲁人 冯三保者、精技击。—— 清· 徐珂《清稗类钞·战事类》 一旦事变中起，衅孽外乘，辄屈膝叩首迎款，惟恐或后。——清· 周容《芋老人传》",
+          "examples": [
+            "入人身 [中] 为根本，持其半，乃先言之。",
+            "子谓公冶长：“可妻也，虽在缧绁之 [中] ，非其罪也！”",
+            "变化者，《易》 [中] 蓍策卦爻，阴变为阳，阳化为阴"
+          ],
+          "frequency": "28",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s2",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "半",
+          "example_column": "夜中，星殒如雨。——《春秋》",
+          "examples": [
+            "夜[中]，星殒如雨。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s3",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "方位名，泛指一个地区内或一个时期内",
+          "example_column": "晋太元中， 武陵人捕鱼为业。—— 陶渊明《桃花源记》",
+          "examples": [
+            "庄子行於山 [中] ，见木甚美长大，枝叶盛茂，伐木者止其旁而弗取。",
+            "今休：王不敢后，用顾畏于民碞；王来绍上帝，自服于土 [中] 。",
+            "下佐食又取一豕铏于房 [中] 以従。"
+          ],
+          "frequency": "31",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s4",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "指宫禁之内亦借指朝廷",
+          "example_column": "赵高用事于中。——《史记》 公来自中，天子所倚。——唐· 韩愈《祭董相公文》",
+          "examples": [
+            "赵高用事于[中]。",
+            "公来自[中]，天子所倚。"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s5",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "内心",
+          "example_column": "忧从中来。——曹操《短歌行》",
+          "examples": [
+            "忧从[中]来，不可断绝。 越陌度阡，枉用相存。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s6",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "中国的简称，也指中国的本地人、居民或其后代",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s7",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "内脏",
+          "example_column": "五中所主，何藏最贵。——《素问》",
+          "examples": [
+            "五[中]所主，何藏最贵。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s8",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "古作姓或名",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "s0-1",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "中等",
+          "example_column": "受中赏。——《战国策·齐策》 中家以上。——清· 方苞《狱中杂记》",
+          "examples": [
+            "弓长六尺有六寸，谓之上制，上士服之；弓长六尺有三寸，谓之 [中] 制， [中] 士服之；弓长六尺，谓之下制，下士服之。",
+            "岁耕种者为不易上田；休一岁者为一易 [中] 田；休二岁者为再易下田，三岁更耕之，自爰其处。",
+            "然此五事，大度、 [中] 度、小度，一由力之归命于天，归德于地，归仁于人。"
+          ],
+          "frequency": "4",
+          "pos": "形",
+          "reading": "zhōng",
+          "sense_id": "1s9",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "方言：成，行，好",
+          "example_column": "正要与姐姐、姐夫商量了，往府里讨去，可是中么?——《二刻拍案惊奇》",
+          "examples": [
+            "正要与姐姐、姐夫商量了，往府里讨去，可是[中]么?"
+          ],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "zhōng",
+          "sense_id": "1s10",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "得当，恰当",
+          "example_column": "是秦之计中， 齐燕之计过矣。——《战国策·齐策二》 余观君疏于世故，而谋国无不中。——宋· 叶适《袁声史墓志铭》",
+          "examples": [
+            "是秦之计[中]， 齐燕之计过矣。",
+            "余观君疏于世故，而谋国无不[中]。"
+          ],
+          "frequency": "2",
+          "pos": "形",
+          "reading": "zhōng",
+          "sense_id": "1s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "不偏不倚，正",
+          "example_column": "头颈必中。——《礼记·玉藻》 衣冠不中，不敢以入朝。——《晏子春秋》",
+          "examples": [
+            "立容辨卑，毋讇，头颈必[中]。",
+            "衣冠不[中]，不敢以入朝。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "zhōng",
+          "sense_id": "1s12",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "射中",
+          "example_column": "中其茎。——《考工记·桃氏》。司农注:“谓穿之也。” 敌中则夺。——《荀子·彊国》。注:“击也。” 见其发矢十中八九，但微颔之。——欧阳修《卖油翁》 射者中。——宋· 欧阳修《醉翁亭记》 中而轻发。——清· 徐珂《清稗类钞·战事类》 幸啄不中。——《聊斋志异·促织》",
+          "examples": [
+            "乐射之，不 [中] ；又注，则乘槐本而覆。",
+            "初，荣将讨葛荣，军次襄垣，遂大猎，有双兔起于马前，荣弯弓誓之曰：“ [中] 则禽葛荣，不 [中] 则否。”",
+            "如是，百姓劫则致畏，嬴则敖上，执拘则聚，得间则散，敌[中]则夺。"
+          ],
+          "frequency": "6",
+          "pos": "形",
+          "reading": "zhòng",
+          "sense_id": "2s1",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "遭受",
+          "example_column": "欲中守法。——明· 高启《书博鸡者事》 前番我王兄误中你的诡计，在 青龙山上，被你伤了十万大兵。——《说岳全传》",
+          "examples": [
+            "从者遥见，以为 [中] 恶。",
+            "或以告臧。臧怒，欲[中]守法。",
+            "前番我王兄误[中]你的诡计，在 青龙山上，被你伤了十万大兵。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s2",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "陷害，中伤",
+          "example_column": "好事者未尝不中。——《淮南子·原道》。注:“伤也。” 欲以吏事中商。——《汉书·何武传》。注:“伤之也。” 或言鹿，高因阴中诸言鹿者以法。——《史记》",
+          "examples": [
+            "好事者未尝不[中]。",
+            "欲以吏事[中]商。",
+            "或言鹿，高因阴[中]诸言鹿者以法。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s3",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "适应，适合，对应",
+          "example_column": "砉然向然，奏刀騞然，莫不中音。(中音，合乎音律。)——《庄子·养生主》 其曲中规。(它的曲度符合圆规所画出的标准。其，代车轮，相当于“它的”。中，动词，合乎。规，圆规。)——《荀子·劝学》 木直中绳。 不中于款。——《聊斋志异·促织》",
+          "examples": [
+            "大丧，大渳以鬯，则筑鬻，令外内命妇序哭，禁外内命男女之衰不 [中] 法者，且授之杖。",
+            "砉然向然，奏刀騞然，莫不[中]音。([中]音，合乎音律。)",
+            "其曲[中]规。(它的曲度符合圆规所画出的标准。其，代车轮，相当于“它的”。[中]，动词，合乎。规，圆规。)"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s4",
+          "wangli_semantic_family": "2.2（远引申义）"
+        },
+        {
+          "definition": "科举及第",
+          "example_column": "后来孟沂中了进士。——《二刻拍案惊奇》",
+          "examples": [
+            "汉旧仪云“太常博士弟子试射策， [中] 甲科补郎， [中] 乙科补掌故”也。",
+            "及至三场毕后，候至揭晓，已 [中] 五十二名举人。",
+            "后来孟沂[中]了进士。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s5",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "得到",
+          "example_column": "这龟儿，就是中了头奖，什么人还想沾你一文钱吗?——沙汀《丁跛公》",
+          "examples": [
+            "这龟儿，就是[中]了头奖，什么人还想沾你一文钱吗?"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s6",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "通“仲”",
+          "example_column": "中春，教振旅，司马以旗致民。——《周礼·夏官·司马》 中祀大交霍山。——《尚书大传·虞夏传》。注:“中，仲也。” 至中冬而盛。——《春秋繁露·循天之道》",
+          "examples": [
+            "[中]春，教振旅，司马以旗致民。",
+            "[中]祀大交霍山。",
+            "至[中]冬而盛。"
+          ],
+          "frequency": "3",
+          "pos": "形",
+          "reading": "zhòng",
+          "sense_id": "2s7",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w287"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "中",
+      "word_id": "w287"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w34",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "fa1",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "发射，发出",
+          "example_column": "其射，见敌急，非在数十步之内，度不中不发，发即应弦而倒。",
+          "examples": [
+            "番众万弩齐[发]，箭如雨点。",
+            "忽闻梆[发]，灯火齐明，箭如雨点，军士多被射伤。",
+            "李孝业暗[发]一箭，射中屈浮鲁面门，翻身落马"
+          ],
+          "frequency": "10",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "箭的单位，计量箭的枚数，相当于“支”",
+          "example_column": "弓一张，矢四[发]。",
+          "examples": [
+            "弓一张，矢四[发]。"
+          ],
+          "frequency": "1",
+          "pos": "量",
+          "reading": "fā",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "出发，上路",
+          "example_column": "卿与子敬、 程公便前发。",
+          "examples": [
+            "而汉俗屯戍从军当[发]者，其老亲岂有不自脱温厚肥美以¤送饮食行戍乎？",
+            "夫汉王[发]蜀汉，定三秦",
+            "今大行未[发]，丧礼未终，岂宜以此事干丞相哉！"
+          ],
+          "frequency": "10",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s3",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "开发",
+          "example_column": "骏[发]尔私，终三十里。",
+          "examples": [
+            "骏[发]尔私，终三十里。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s4",
+          "wangli_semantic_family": "1.3（近引申义）"
+        },
+        {
+          "definition": "发生，生长",
+          "example_column": "而大声发于水上。",
+          "examples": [
+            "初作难，[发]於陈涉",
+            "而大声[发]于水上。",
+            "而鸡齐鸣，遂[发]传出。"
+          ],
+          "frequency": "17",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s5",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "发布，宣告",
+          "example_column": "今王发政施仁，使天下仕者皆立于王之朝。",
+          "examples": [
+            "[发]令往白龙调平无累、铁柱",
+            "[发]十策，弘不得一。",
+            "榜[发]，会元则朱锦也。"
+          ],
+          "frequency": "9",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s6",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "启发",
+          "example_column": "不愤不启，不悱不[发]。",
+          "examples": [
+            "不愤不启，不悱不[发]。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s7",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "打开，拆毁",
+          "example_column": "成有子九岁，窥父不在，窃发盆。",
+          "examples": [
+            "[发]仓廪以振贫穷，补不足",
+            "成有子九岁，窥父不在，窃[发]盆。",
+            "会人有盗[发]孝文园瘗钱，丞相青翟朝，与汤约俱谢"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s8",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "“发发”，形容疾风或鱼跃的声音",
+          "example_column": "南山烈烈,飘风[发发]。",
+          "examples": [
+            "南山烈烈,飘风[发][发]。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "fā",
+          "sense_id": "s9",
+          "wangli_semantic_family": "6.0（远引申义）"
+        },
+        {
+          "definition": "征调，征集",
+          "example_column": "西门豹即发民凿十二渠。",
+          "examples": [
+            "不待[发]於远县，而临淄之卒固已二十一万矣。",
+            "令齐人水工徐伯表，悉[发]卒数万人穿漕渠",
+            "然後[发]天下丁男以守北河。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s10",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "抒发，发泄",
+          "example_column": "发其志士之悲哉。",
+          "examples": [
+            "[发]其志士之悲哉。",
+            "夫啾[发]投曲，感耳之声，合之律度",
+            "其俗剽轻，易[发]怒，地薄，寡於积聚。"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "派遣",
+          "example_column": "发闾左谪戍渔阳九百人",
+          "examples": [
+            "[发]吏攻，败亡走",
+            "[发]闾左谪戍渔阳九百人",
+            "[发]使遗诸侯书曰"
+          ],
+          "frequency": "64",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s12",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "送出，交付，与“收”相对，发出",
+          "example_column": "辽阳历都里约万余，兵部所[发]银两原有定数",
+          "examples": [
+            "澄弟十一月十九日所[发]的信",
+            "高祖且至楚，信欲[发]兵反，自度无罪，欲谒上，恐见禽。",
+            "接弟弟们十二月十二月十五日所[发]的信"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s13",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "头发",
+          "example_column": "倚柱，怒[发]上冲冠",
+          "examples": [
+            "奔母之丧，不括[发]",
+            "凤姐也摔了，一面止了哭挽头[发]",
+            "公见夫被[发]童子乎？"
+          ],
+          "frequency": "12",
+          "pos": "名",
+          "reading": "fà",
+          "sense_id": "s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "说",
+          "example_column": "别转头去，低头向壁不[发]一言。",
+          "examples": [
+            "别转头去，低头向壁不[发]一言。",
+            "及叱秦王左右，势不过诛，然士或怯懦而不敢[发]。",
+            "景公老，恶言嗣事，又爱荼母，欲立之，惮[发]之口"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "花开放",
+          "example_column": "素色不同篱下[发]，繁花疑自月中生。",
+          "examples": [
+            "素色不同篱下[发]，繁花疑自月中生。",
+            "扬翠叶，杌紫茎，[发]红华，秀朱荣",
+            "早霍地、小园花[发]。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s16",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "揭发，揭露",
+          "example_column": "戴私其邻妇，邻人闻之而不肯[发]，思掩执之。",
+          "examples": [
+            "博辩广大危其身者，[发]人之恶者也。",
+            "戴私其邻妇，邻人闻之而不肯[发]，思掩执之。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s17",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "发现，呈现",
+          "example_column": "秋八月，吏有罪未[发]觉者，赦之。",
+          "examples": [
+            "秋八月，吏有罪未[发]觉者，赦之。",
+            "郢人昆弟复上书具言定国阴事，以此[发]觉。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s18",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "产生",
+          "example_column": "东南风助暖，则尽[发]炎火，大坏苗穗，此一灾也。",
+          "examples": [
+            "东南风助暖，则尽[发]炎火，大坏苗穗，此一灾也。",
+            "金龙力敌四猛，工夫一大，觉着虎口[发]酸。",
+            "明年田有粪肥，土脉[发]烧"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s19",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "败露",
+          "example_column": "事[发]觉，公卿有司请行罚诛。",
+          "examples": [
+            "及淮南事[发]，治党与颇及江都王建。",
+            "事[发]觉，公卿有司请行罚诛。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s20",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w34"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "发",
+      "word_id": "w34"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w35",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "fang1",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "并船，也指竹木编成的筏",
+          "example_column": "就其深矣，方之舟之。",
+          "examples": [
+            "就其深矣，[方]之舟之。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "并列，并行",
+          "example_column": "蜀汉之粟，方船而下。",
+          "examples": [
+            "纷湛湛其差错兮，杂遝胶輵以[方]驰。",
+            "蜀汉之粟，[方]船而下。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "方形",
+          "example_column": "形若土狗，梅花翅，方首，长胫。",
+          "examples": [
+            "碧眼[方]瞳，服食造长生之境。",
+            "故观其志意，为度数，乃以揣说图事，尽圆[方]，齐短长。",
+            "据坤灵之正位，放泰、紫之圆[方]。"
+          ],
+          "frequency": "11",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s3",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "方向，方位(方向位置)",
+          "example_column": "今年官与太岁、太阴三合癸巳，癸为北[方]",
+          "examples": [
+            "此则尊卑[方]色，阴阳众义暢矣。",
+            "东[方]西[方]各三检。",
+            "挂席奔浪中，辨[方]竟茫昧。"
+          ],
+          "frequency": "12",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s4",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "祭名，指四方之祭",
+          "example_column": "以社以方",
+          "examples": [
+            "祈[方]社兮不莫，荐圭璧兮孔虔。",
+            "祈[方]社兮不莫，荐圭璧兮孔虔。",
+            "祈年孔夙，[方]社不莫，昊天上帝，则不我虞"
+          ],
+          "frequency": "6",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s5",
+          "wangli_semantic_family": "3.1（远引申义）"
+        },
+        {
+          "definition": "方面",
+          "example_column": "不足以亢一方之任",
+          "examples": [
+            "不足以亢一[方]之任"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s6",
+          "wangli_semantic_family": "3.3（远引申义）"
+        },
+        {
+          "definition": "品类，类别",
+          "example_column": "室家遂宗，食多方些。",
+          "examples": [
+            "后世宗诏显撰药[方]三十五卷，班布天下",
+            "室家遂宗，食多[方]些。"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s7",
+          "wangli_semantic_family": "3.4（远引申义）"
+        },
+        {
+          "definition": "古代用以书写的木板",
+          "example_column": "文武之道，布在方策",
+          "examples": [
+            "文武之道，布在[方]策"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s8",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "药方，单方",
+          "example_column": "客闻之，请买其方百金。",
+          "examples": [
+            "客闻之，请买其[方]百金。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s9",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "古代计算面积的术语",
+          "example_column": "方六七十，如五六十",
+          "examples": [
+            "[方]六七十，如五六十",
+            "[方]宅十余亩，草屋八九间。",
+            "茅田一顷中有井，四[方]纤纤不可整。"
+          ],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s10",
+          "wangli_semantic_family": "6.0（远引申义）"
+        },
+        {
+          "definition": "比拟",
+          "example_column": "则三古以还年代方之，犹瀼渴之水，比诸大江。",
+          "examples": [
+            "[方]之今臣，实难多得。",
+            "则三古以还年代[方]之，犹瀼渴之水，比诸大江。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s11",
+          "wangli_semantic_family": "7.0（远引申义）"
+        },
+        {
+          "definition": "占有",
+          "example_column": "维鹊有巢，维鸠方之。",
+          "examples": [
+            "维鹊有巢，维鸠[方]之。",
+            "西南夷传有越嶲、昆明国，有滇池，[方]三百里。",
+            "县大率[方]百里"
+          ],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s12",
+          "wangli_semantic_family": "8.0（远引申义）"
+        },
+        {
+          "definition": "违抗",
+          "example_column": "方命圮族",
+          "examples": [
+            "[方]命虐民，饮食若流",
+            "[方]命虐民，饮食若流"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s13",
+          "wangli_semantic_family": "9.0（远引申义）"
+        },
+        {
+          "definition": "适宜，等同",
+          "example_column": "今者，齐、韩相方，而国围攻焉，岂有敢曰我其以三万救是者乎哉?",
+          "examples": [
+            "今者，齐、韩相[方]，而国围攻焉，岂有敢曰我其以三万救是者乎哉?"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s14",
+          "wangli_semantic_family": "10.0（远引申义）"
+        },
+        {
+          "definition": "指谷生未结实",
+          "example_column": "既方既皂，既坚既好，不稂不莠",
+          "examples": [
+            "既[方]既皂，既坚既好，不稂不莠",
+            "既[方]既皂，既坚既好，不稂不莠"
+          ],
+          "frequency": "2",
+          "pos": "形",
+          "reading": "fāng",
+          "sense_id": "s15",
+          "wangli_semantic_family": "11.0（远引申义）"
+        },
+        {
+          "definition": "一并",
+          "example_column": "小民方兴，相为仇敌",
+          "examples": [
+            "小民[方]兴，相为仇敌"
+          ],
+          "frequency": "1",
+          "pos": "副",
+          "reading": "fāng",
+          "sense_id": "s16",
+          "wangli_semantic_family": "12.0（远引申义）"
+        },
+        {
+          "definition": "周遍",
+          "example_column": "方行天下，至于海表",
+          "examples": [
+            "[方]行天下，至于海表"
+          ],
+          "frequency": "1",
+          "pos": "副",
+          "reading": "fāng",
+          "sense_id": "s17",
+          "wangli_semantic_family": "13.0（远引申义）"
+        },
+        {
+          "definition": "正好，正当",
+          "example_column": "守门卒方熟睡。",
+          "examples": [
+            "[方]春，农桑兴，百姓戮力自尽之时也，故是月劳农劝民，无使后时。",
+            "[方]春和时，草木群生之物皆有以自乐",
+            "[方]急时，不及召下兵，以故荆轲乃逐秦王。"
+          ],
+          "frequency": "29",
+          "pos": "副",
+          "reading": "fāng",
+          "sense_id": "s18",
+          "wangli_semantic_family": "14.0（远引申义）"
+        },
+        {
+          "definition": "地名",
+          "example_column": "侵镐及方，至于泾阳。",
+          "examples": [
+            "侵镐及[方]，至于泾阳。",
+            "侵镐及[方]，至于泾阳。"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s19",
+          "wangli_semantic_family": "15.0（远引申义）"
+        },
+        {
+          "definition": "方良，魍魉，叠韵连绵字，传说中的山精鬼怪名",
+          "example_column": "",
+          "examples": [
+            "玄武扫孤蜮，蛟龙除[方]良",
+            "玄武扫孤蜮，蛟龙除[方]良"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "wǎng",
+          "sense_id": "s22",
+          "wangli_semantic_family": "18.0（待定）"
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w35"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "方",
+      "word_id": "w35"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w56",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "jie3",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "分解牛的肢体",
+          "example_column": "如庖丁解牛，会则其族，而通则其虚",
+          "examples": [
+            "如庖丁[解]牛，会则其族，而通则其虚"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "分解各种动物的肢体",
+          "example_column": "庖丁为文惠君解牛。",
+          "examples": [
+            "别为或问，以附其后。然后此书之旨，支分节[解]、脉络贯通、详略相因、巨细毕举，而凡诸说之同异得失，",
+            "将何有于君。”公曰：“然则易牙可乎？”对曰：“易牙[解]其子以食君，其子之忍，将何有于君，若用之必为诸侯笑。”",
+            "庖丁为文惠君[解]牛。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "分裂或分割其他事物",
+          "example_column": "晋文公解曹地以分诸侯",
+          "examples": [
+            "晋文公[解]曹地以分诸侯"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s3",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "把纠结的东西解开",
+          "example_column": "解鞍少驻初程。",
+          "examples": [
+            "[解]鞍少驻初程。",
+            "[解]带独裴回，秋风如水来。轩墀湿繁露，琴几拂轻埃。 晨鸟犹在叶，",
+            "’齐侯乃解兵三百里。夫柳下惠特布衣韦带之士，至[解]齐，释鲁之难，奈何无贤士圣人乎？”"
+          ],
+          "frequency": "72",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s4",
+          "wangli_semantic_family": "1.3（近引申义）"
+        },
+        {
+          "definition": "自身分解，分离",
+          "example_column": "得选兵八万人，进兵击秦军，秦军解去，遂救邯郸，存赵。",
+          "examples": [
+            "次第记诵；其所先讲，则孝经、忠经、语孟、武经七书，毋牵意[解]，不专句读。每一章务要身体神会。其义庸有诸身乎？",
+            "得选兵八万人，进兵击秦军，秦军[解]去，遂救邯郸，存赵。",
+            "而踵起者亦有惧心。宋不能大逞志于女直，而女直之兵不[解]，则女直日习于战，而不自弛其备。即使女直能窥宋而犯江、淮，"
+          ],
+          "frequency": "9",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s5",
+          "wangli_semantic_family": "1.4（近引申义）"
+        },
+        {
+          "definition": "尸解，道家的一种新年，认为修道者死后魂魄可以脱离尸体成仙",
+          "example_column": "为方仙道，形解销化，依于鬼神之事",
+          "examples": [
+            "为方仙道，形[解]销化，依于鬼神之事"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s6",
+          "wangli_semantic_family": "1.5（近引申义）"
+        },
+        {
+          "definition": "分解，熔化",
+          "example_column": "冰皮始解。",
+          "examples": [
+            "冰皮始[解]。",
+            "粉翅嫩如水，绕砌乍依风。日高山露[解]，飞入菊（一作枣）花中。",
+            "说虽或暂明于一时，终将冻[解]于西而冰坚于东，雾释于前而云于后，呶呶焉危困以死，"
+          ],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s7",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "特指武术中的解数，套路",
+          "example_column": "我见他格截架解不放空",
+          "examples": [
+            "我见他格截架[解]不放空"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s8",
+          "wangli_semantic_family": "2.1（后起义）"
+        },
+        {
+          "definition": "排泄",
+          "example_column": "到初四日早饭过后，暖雪下楼小[解]",
+          "examples": [
+            "到初四日早饭过后，暖雪下楼小[解]",
+            "到初四日早饭过后，暖雪下楼小[解]，忽听得口当口当口当的敲响，响的这件东西，唤做“报君知”，是瞎子卖卦的行头。暖雪等不及解完，慌忙检了裤腰",
+            "小厮，点灯照我往后面去登东厕。”王庆听了这句，连忙掣出那把[解]手尖刀，将身一堆儿蹲在那株梅树后。只听得呀的一声，"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s9",
+          "wangli_semantic_family": "2.2（远引申义）"
+        },
+        {
+          "definition": "分析，解释",
+          "example_column": "师者，所以传道受业解惑。",
+          "examples": [
+            "“格物”之义，前已详悉，牵合之疑，想已不俟复[解]矣。至于“多闻多见”，乃孔子因子张之务外好高，",
+            "《唐书》每删章奏。）多闻之旨不遵，慎言之训误[解]。若以形涉传疑，事通附会，含毫莫断，故牒难徵，谓当削去篇章，",
+            "安有据依，后世震于刘歆古文之名，压于君盛名之下，循用注[解]，立于学官，古文说盛行，而今文衰歇，于是尚书之义一变，"
+          ],
+          "frequency": "32",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s10",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "晓悟，明白",
+          "example_column": "其为惑也，终不解矣",
+          "examples": [
+            "不敢独伐其劳，如此者良臣也。三曰卑身贱体，夙兴夜寐，进贤不[解]，数称于往古之德行事以厉主意，庶几有益，以安国家社稷宗庙，",
+            "驰问先生。答曰：“吾昔居滁时，见诸生多务知[解]，口耳异同，无益于得，姑教之静坐；一时见光景，",
+            "崇至中书，方悸不自安，会力士宣事，因为言上意，崇且[解]且喜。"
+          ],
+          "frequency": "30",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s11",
+          "wangli_semantic_family": "3.1（远引申义）"
+        },
+        {
+          "definition": "辩解",
+          "example_column": "人有嘲雄以玄之尚白，雄解之，号曰解嘲。",
+          "examples": [
+            "人有嘲雄以玄之尚白，雄[解]之，号曰[解]嘲。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s12",
+          "wangli_semantic_family": "3.2（远引申义）"
+        },
+        {
+          "definition": "见解，见识",
+          "example_column": "融玄义无师法，而神解过人。",
+          "examples": [
+            "并易中卷为问答语，以付黄梅尹张君增刻之。庶几诳者不以知[解]承而惟以实体得，则无疑于是录矣。各靖丙辰夏四月，",
+            "垂三组，夸乡里，是三过也。失期内顾，以道恶为[解]，失尊尊之序，是四过也。欲请蜀刀，问君贾几何，",
+            "读者皆喜澄善问师善答，皆得闻所未闻。师曰：“原静所是知[解]上转，不得已与之逐节分疏：若信得良知，只在良知上用工，"
+          ],
+          "frequency": "9",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s13",
+          "wangli_semantic_family": "3.3（远引申义）"
+        },
+        {
+          "definition": "文体名。古代文体之一，旨在辩论解说。",
+          "example_column": "贤者著述曰传、曰记、曰章句、曰解、曰论、曰读。",
+          "examples": [
+            "贤者著述曰传、曰记、曰章句、曰[解]、曰论、曰读。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s14",
+          "wangli_semantic_family": "3.4（远引申义）"
+        },
+        {
+          "definition": "开，开放",
+          "example_column": "雷之动也万物启，雨之润也万物解。",
+          "examples": [
+            "雷之动也万物启，雨之润也万物[解]。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s15",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "乐曲，诗歌的章节",
+          "example_column": "中国以一章为以解",
+          "examples": [
+            "中国以一章为以[解]"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s16",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "回次",
+          "example_column": "我恰才嘱咐了三回五解",
+          "examples": [
+            "我恰才嘱咐了三回五[解]"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s17",
+          "wangli_semantic_family": "5.1（后起义）"
+        },
+        {
+          "definition": "发送，解送",
+          "example_column": "昔求府解释，侍郎为试官",
+          "examples": [
+            "昔求府[解]释，侍郎为试官"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiè",
+          "sense_id": "s18",
+          "wangli_semantic_family": "6.0（后起义）"
+        },
+        {
+          "definition": "押送财物或犯人",
+          "example_column": "并鞑狗终不顺义的一千余人，俱俘[解]人夏都，献于夏王",
+          "examples": [
+            "并鞑狗终不顺义的一千余人，俱俘[解]人夏都，献于夏王",
+            "并生擒酗徒不知悔罪的三百人，并鞑狗终不顺义的一千余人，俱俘[解]人夏都，献于夏王。其余酗徒，酒醒了，便叫爷叫娘的，叫饶命的，",
+            "奉诏缚贼，何谓天子耶？”言讫，把暐缚之，与郭庆收兵，[解]暐回邺城，入见秦王坚。坚曰：“吾以兵到此，汝何不降，反逃走乎？"
+          ],
+          "frequency": "9",
+          "pos": "动",
+          "reading": "jiè",
+          "sense_id": "s19",
+          "wangli_semantic_family": "6.1（后起义）"
+        },
+        {
+          "definition": "典当，抵押",
+          "example_column": "江北人谓以物质钱为解库",
+          "examples": [
+            "江北人谓以物质钱为[解]库"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "jiè",
+          "sense_id": "s20",
+          "wangli_semantic_family": "7.0（后起义）"
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w56"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "解",
+      "word_id": "w56"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:0826:w93",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "shi4",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "往，到……去",
+          "example_column": "逝将去女，适彼乐国。",
+          "examples": [
+            "[适]从何来，遽集于此！",
+            "[适]西阶东告于宾，遂搢扑，反位。",
+            "傲睨非吾土，踌躇[适]远嚣。"
+          ],
+          "frequency": "45",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "归向，指向",
+          "example_column": "好恶不愆，民知所适，事无不济。",
+          "examples": [
+            "好恶不愆，民知所[适]，事无不济。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "女子出嫁",
+          "example_column": "贫贱有此女，始适还家门。",
+          "examples": [
+            "朝[适]六合，夕守泥丸，坚执胎精，使心常勤。",
+            "臣笑邻之人有送 其妻[适]私家者，道见桑妇，悦而与言。",
+            "初，长广公主[适]赵慈景，生节"
+          ],
+          "frequency": "16",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s3",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "符合，适合",
+          "example_column": "处分适兄意，那得自任专!",
+          "examples": [
+            "[适]我一箪孤客性，问人三十六峰名。",
+            "处分[适]兄意，那得自任专!",
+            "次殿所以为解息之处，凡[适]尊以不显为恭，以由隐为顺"
+          ],
+          "frequency": "34",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s4",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "满足，使适合",
+          "example_column": "夫亏楚而益魏，攻楚而适秦，内嫁祸安国，此善事也。",
+          "examples": [
+            "夫亏楚而益魏，攻楚而[适]秦，内嫁祸安国，此善事也。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s5",
+          "wangli_semantic_family": "3.1（远引申义）"
+        },
+        {
+          "definition": "舒适，闲适",
+          "example_column": "是芙蕖也者，无一时一刻不适耳目之观。",
+          "examples": [
+            "当时客自[适]，运去谁能矫。",
+            "何乃有馀[适]，只缘无过求。",
+            "或行或坐卧，体[适]心悠哉。"
+          ],
+          "frequency": "18",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s6",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "正好，恰好",
+          "example_column": "适先生奓户入，闻两童子音琅琅然，不觉莞尔，连呼则则。",
+          "examples": [
+            "[适]大理国守臣安抚聂只陌丁驰驿表闻，尔邦有向风慕义之诚。",
+            "[适]君身体所服，何不恣君口腹所尝，冬被貂鼲温暖，夏当服绮罗轻凉。",
+            "[适]先生奓户入，闻两童子音琅琅然，不觉莞尔，连呼则则。"
+          ],
+          "frequency": "32",
+          "pos": "副",
+          "reading": "shì",
+          "sense_id": "s7",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "刚刚，方才",
+          "example_column": "适得府君书，明日来迎汝。",
+          "examples": [
+            "[适]报魏王平蜀，得蜀金银五十万，当悉给尔等。",
+            "[适]得府君书，明日来迎汝。",
+            "[适]间咏秋千词，虽是流丽，或者是那日看过秋千，便已有此题咏，今日偶合着题目的。"
+          ],
+          "frequency": "28",
+          "pos": "副",
+          "reading": "shì",
+          "sense_id": "s8",
+          "wangli_semantic_family": "5.1（远引申义）"
+        },
+        {
+          "definition": "通“啻”，只，仅仅",
+          "example_column": "饮食之人无有失也，则口腹岂适为尺寸之肤哉？",
+          "examples": [
+            "饮食之人无有失也，则口腹岂[适]为尺寸之肤哉？"
+          ],
+          "frequency": "1",
+          "pos": "副",
+          "reading": "chì",
+          "sense_id": "s9",
+          "wangli_semantic_family": "6.0（通假义）"
+        },
+        {
+          "definition": "专主，作主",
+          "example_column": "岂无膏沐，谁适为容？",
+          "examples": [
+            "岂无膏沐，谁[适]为容？"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "dí",
+          "sense_id": "s10",
+          "wangli_semantic_family": "7.0（远引申义）"
+        },
+        {
+          "definition": "通“嫡，宗法制度下指家庭的正支，与“庶”相对",
+          "example_column": "有嫡子者无嫡孙。",
+          "examples": [
+            "有适子者无适孙，此士礼耳。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "dí",
+          "sense_id": "s11",
+          "wangli_semantic_family": "8.0（通假义）"
+        },
+        {
+          "definition": "厚，重，亲近",
+          "example_column": "君子之于天下也，无适也，无莫也，义之与比。",
+          "examples": [
+            "君子之于天下也，无[适]也，无莫也，义之与比。"
+          ],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "dí",
+          "sense_id": "s12",
+          "wangli_semantic_family": "9.0（远引申义）"
+        },
+        {
+          "definition": "目标，对象",
+          "example_column": "奉宪之吏，莫适讨捕，踪迹不顾，主名不立。",
+          "examples": [
+            "奉宪之吏，莫[适]讨捕，踪迹不顾，主名不立。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "dí",
+          "sense_id": "s13",
+          "wangli_semantic_family": "10.0（后起义）"
+        },
+        {
+          "definition": "通“敌”，匹敌，相当",
+          "example_column": "大夫讣于同国，适者曰某不禄。",
+          "examples": [
+            "大夫讣于同国，[适]者曰某不禄。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "dí",
+          "sense_id": "s14",
+          "wangli_semantic_family": "11.0（通假义）"
+        },
+        {
+          "definition": "通“敌”，敌人",
+          "example_column": "适不得与我战者，膠其所之也。",
+          "examples": [
+            "[适]不得与我战者，膠其所之也。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "dí",
+          "sense_id": "s15",
+          "wangli_semantic_family": "11.1（通假义）"
+        },
+        {
+          "definition": "通“敌”，抵挡",
+          "example_column": "群臣百官皆畔，不适。",
+          "examples": [
+            "群臣百官皆畔，不[适]。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "dí",
+          "sense_id": "s16",
+          "wangli_semantic_family": "11.2（通假义）"
+        },
+        {
+          "definition": "通“谪”，谴责，惩罚",
+          "example_column": "发闾左适戍渔阳九百人。",
+          "examples": [
+            "而余公[适]亦有成功于南方，执事与蔡公复相继登于朝",
+            "发闾左[适]戍渔阳九百人。",
+            "又以[适]去，竟不自得。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "zhé",
+          "sense_id": "s17",
+          "wangli_semantic_family": "12.0（通假义）"
+        },
+        {
+          "definition": "通“惕”，【适适】惊恐的样子",
+          "example_column": "适适然惊，规规然自失也。",
+          "examples": [
+            "[适][适]然惊，规规然自失也。"
+          ],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "tì",
+          "sense_id": "s18",
+          "wangli_semantic_family": "13.0（通假义）"
+        },
+        {
+          "definition": "调节，节制",
+          "example_column": "能节宫室，适车舆以实藏，则国必富。",
+          "examples": [
+            "能节宫室，[适]车舆以实藏，则国必富。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s19",
+          "wangli_semantic_family": "14.0（偏僻义）"
+        },
+        {
+          "definition": "善，美好",
+          "example_column": "瑕适并见，情也。",
+          "examples": [
+            "瑕[适]并见，情也。"
+          ],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "shì",
+          "sense_id": "s20",
+          "wangli_semantic_family": "15.0（偏僻义）"
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "0826_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w93"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "适",
+      "word_id": "w93"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w125",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "yao1",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "名词。“腰”的古字，腰。yāo",
+          "example_column": "昔者，楚灵王好细要。",
+          "examples": [
+            "夫[要]绖服事，出于孔门；墨衰従政，见于鲁史。",
+            "河伯怜娇态，冯夷[要]姝妓。",
+            "两[要]各缺一长方，长一寸六分，阔七分，扣于直距中空之间。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "yāo",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "用作动词，系在腰间",
+          "example_column": "闵子要经而服事。",
+          "examples": [
+            "闵子[要]经而服事。",
+            "冠我玄冕，[要]我朱绂",
+            "解玉佩而[要]之"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "用作量词",
+          "example_column": "赐衣一袭及被褥，并御所服十三环金带一要、中厩马一匹",
+          "examples": [
+            "赐衣一袭及被褥，并御所服十三环金带一[要]、中厩马一匹"
+          ],
+          "frequency": "1",
+          "pos": "量",
+          "reading": "yāo",
+          "sense_id": "s3",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "约请，邀请",
+          "example_column": "便要还家，设酒杀鸡作食。",
+          "examples": [
+            "便[要]还家，设酒杀鸡作食。",
+            "九日明朝是，相[要]旧俗非。",
+            "如招后房宴，却[要]白头人。"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s4",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "求，求取",
+          "example_column": "今之人修其天爵，以要人爵。",
+          "examples": [
+            "今之人修其天爵，以[要]人爵。",
+            "王德道：“你有所不知，衙门里的差人，因妹丈有碗饭吃；他们做事，只拣有头发的抓，若说不管，他就更[要]的人紧了。",
+            "不庶几，不[要]幸，先其难乎而后幸，得之时其所也，失之非其罪也，可谓保其身矣。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s5",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "半路拦截",
+          "example_column": "且前日要政， 政徒以老母。",
+          "examples": [
+            "且前日[要]政， 政徒以老母。",
+            "孟仲子使数人[要]于路",
+            "乃遣兵数百于东界[要]之"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s6",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "要挟，威胁",
+          "example_column": "虽不要君，吾不信也。",
+          "examples": [
+            "虽不[要]君，吾不信也。",
+            "章邯因以三军之众[要]市与外",
+            "[要]盟可犯，而桓公不欺"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "yūē",
+          "sense_id": "s7",
+          "wangli_semantic_family": "4.1（远引申义）"
+        },
+        {
+          "definition": "通“䙅”，裳腰，下服的腰部。",
+          "example_column": "要襦，形如襦，其要上翘下齐也",
+          "examples": [
+            "[要]襦，形如襦，其[要]上翘下齐也"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "yāo",
+          "sense_id": "s9",
+          "wangli_semantic_family": "6.0（远引申义）"
+        },
+        {
+          "definition": "和，跟着唱",
+          "example_column": "叔兮伯兮，倡予要女。",
+          "examples": [
+            "叔兮伯兮，倡予[要]女。",
+            "行其缀兆，[要]其节奏",
+            "尽筋骨之力，以[要]钟鼓俯会之节"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s8",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "用作动词，缝裳腰",
+          "example_column": "要之襋之，好人服之。",
+          "examples": [
+            "[要]之襋之，好人服之。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s10",
+          "wangli_semantic_family": "6.1（远引申义）"
+        },
+        {
+          "definition": "要领，关键",
+          "example_column": "故其治国也，察要而已矣。",
+          "examples": [
+            "“今天师广开天道之路，悉拘校古者道书之文，以为真[要]秘道。",
+            "抱朴子曰：玄一之道，亦[要]法也。",
+            "从头至尾，看了一遍，共一十三篇，皆用兵之[要]法。"
+          ],
+          "frequency": "24",
+          "pos": "名",
+          "reading": "yào",
+          "sense_id": "s11",
+          "wangli_semantic_family": "7.0（远引申义）"
+        },
+        {
+          "definition": "地位显要",
+          "example_column": "北收要害之郡",
+          "examples": [
+            "北收[要]害之郡",
+            "分地 塞 [要] ， 殄 怪 禁 淫 之 事 也 。",
+            "姑孰襟[要]，崤、函所凭，寇虏据其关梁，大盗负其扃鐍。"
+          ],
+          "frequency": "12",
+          "pos": "形",
+          "reading": "yào",
+          "sense_id": "s12",
+          "wangli_semantic_family": "7.1（远引申义）"
+        },
+        {
+          "definition": "重要，重大",
+          "example_column": "增减要语。",
+          "examples": [
+            "或绣文锦章，依微[要]妙，绵邈凌虚，轻翔浮漂。",
+            "今皇上诏大小臣工尽言，臣以为平治天下，莫[要]于信。",
+            "今所谓党者，诬善蔽忠，附下罔上，车马驰驱，以趋权势，昼夜合谋，美官[要]选，悉引其党为之，否则抑压以退。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "yào",
+          "sense_id": "s13",
+          "wangli_semantic_family": "7.1（远引申义）"
+        },
+        {
+          "definition": "指重要的地位或职务",
+          "example_column": "以吾二人久居内要，常有不善之言，恐祸及人，深宜虑之。",
+          "examples": [
+            "臣谓黜陟宜责岁限，若任[要]重未当迁者，加爵或秩。",
+            "且握兵之[要]，可则夺之，所谓受命不受辞也。",
+            "以吾二人久居内[要]，常有不善之言，恐祸及人，深宜虑之。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "yào",
+          "sense_id": "s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "总括，概括",
+          "example_column": "要以成功为统纪",
+          "examples": [
+            "[要]以成功为统纪",
+            "[要]之，此生、此世，两人终不能断绝关系，揆情度势，两人俱有必病之理由，且俱有必死之理由。",
+            "[要]之，只‘动而无动，静而无静’说为善。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "yào",
+          "sense_id": "s15",
+          "wangli_semantic_family": "8.0（远引申义）"
+        },
+        {
+          "definition": "简要",
+          "example_column": "故明主好要，而暗主好详。",
+          "examples": [
+            "故明主好[要]，而暗主好详。",
+            "可谓[要]言不烦",
+            "为人迎新妇，妇上车，问：「骖马，谁马也？」御曰：「借之。」新妇谓仆曰：「拊骖，无笞服。」车至门，扶，教送母：「灭灶，将失火。」入室见臼，曰徙之牖下，妨往来者。「主人笑之。此三言者，皆[要]言也，然而不免为笑者，蚤晚之时失也。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "yào",
+          "sense_id": "s16",
+          "wangli_semantic_family": "8.1（远引申义）"
+        },
+        {
+          "definition": "需要，想要",
+          "example_column": "要汝知闻。",
+          "examples": [
+            "[要]补谁就补谁罢咧，又问什么[要]不[要]呢。”",
+            "[要]汝知闻。",
+            "把道袍、鞋、袜慢慢的逐件搬将出来，无非[要]延捱时刻，误其美事。"
+          ],
+          "frequency": "128",
+          "pos": "动",
+          "reading": "yào",
+          "sense_id": "s17",
+          "wangli_semantic_family": "9.0（远引申义）"
+        },
+        {
+          "definition": "将要，快要",
+          "example_column": "人生要死，何为苦心。",
+          "examples": [
+            "人生[要]死，何为苦心。",
+            "天子偏教词客赋，宫中[要]唱洞箫词。",
+            "是示天下[要]断山东之脊也"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "yào",
+          "sense_id": "s18",
+          "wangli_semantic_family": "9.1（远引申义）"
+        },
+        {
+          "definition": "计数的簿书",
+          "example_column": "大役与虑，事属其植。受其要，以待考而赏诛。",
+          "examples": [
+            "大役与虑，事属其植。受其[要]，以待考而赏诛。",
+            "听出入以[要]会",
+            "[要]会谓计之簿书"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "yào",
+          "sense_id": "s19",
+          "wangli_semantic_family": "10.0（远引申义）"
+        },
+        {
+          "definition": "约言，约誓，以明誓的方式对某事作承诺",
+          "example_column": "岂要黄河誓，须勒燕然石。",
+          "examples": [
+            "岂[要]黄河誓，须勒燕然石。",
+            "虽与府吏[要],渠会永无缘",
+            "见利思义，见危授命，久[要]不忘平生之言，亦可以为成人矣"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "yāo",
+          "sense_id": "s20",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w125"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "要",
+      "word_id": "w125"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w174",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "bi3",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "并列",
+          "example_column": "比物四骊。——《诗·小雅·六月》 南方有比翼鸟焉，不比不飞，其名谓之鹣鹣。——《尔雅·释鸟》 危东六星，两两相比曰司空。——《史记·天官书》 比其具。——《周礼·世妇》。注:“次也。” 及献比禽。——《周礼·田仆》 子比而同之，是乱天下也。——《孟子·滕文公上》 比诸侯之列，给贡职如郡县。——《战国策·燕策》 纳比笼中。——《聊斋志异·促织》",
+          "examples": [
+            "[比] 诸侯之列，给贡职如郡县。",
+            "夫世愚学之人 [比] 有术之士也，犹蚁垤之 [比] 大陵也，其相去远矣。",
+            "六师自道无般 [比] ，化出两个黄头鬼，"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "bì",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "连接",
+          "example_column": "家人失火，屋比延烧。——《史记·汲黯列传》",
+          "examples": [
+            "当时以 [比] 接舆也。",
+            "复大集大聚大贤、中贤、下贤乃及人民男女口辞诀事，以类相从，还以相证明，书文且大合， [比] 若与重规合矩，无殊异也。",
+            "家人失火，屋 [比] 延烧。"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "bì",
+          "sense_id": "s2",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "比较",
+          "example_column": "比其大小。——《周礼·天官》 曹操比于 袁绍。——《三国志·诸葛亮传》",
+          "examples": [
+            "[比] 牺尊于沟中之断",
+            "[比] 先所错，上下相承，古今疑惑，皆从此起。",
+            "[比] 于文王，其德靡悔。"
+          ],
+          "frequency": "21",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s3",
+          "wangli_semantic_family": "8.0（远引申义）"
+        },
+        {
+          "definition": "考校，考核",
+          "example_column": "及三年，则大比。——《周礼·地官》",
+          "examples": [
+            "及三年，则大 [比] 。",
+            "大[比]，谓使天下更简閲民数及其财物也。",
+            "朕方答气应,未能承意,是以切[比]闾里,知吏奸邪"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s4",
+          "wangli_semantic_family": "8.1（远引申义）"
+        },
+        {
+          "definition": "比照，依照",
+          "example_column": "人之救死者，比死敌之赏。——《韩非子》 为之驾，比门下之客。——《战国策》",
+          "examples": [
+            "[比] 之为蚓蚁，又言虫可狎而骑，蛇、马之类明矣。",
+            "八年，省准：“和林兵马司掌管案牍人等， [比] 依下州，合设吏目一员，于籍记吏目外发补，任回从九品迁用，添一资升转。",
+            "当此之时，平原君不敢自 [比] 於人。"
+          ],
+          "frequency": "19",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s5",
+          "wangli_semantic_family": "9.0（远引申义）"
+        },
+        {
+          "definition": "及，等到",
+          "example_column": "比至定陶，再破 秦军。——《史记·项羽本纪》 比至陈，车六七百乘，骑千余。——《史记·陈涉世家》 比至南郡，而 琮已降。——《资治通鉴》 比去，以手阖门。——明· 归有光《项脊轩志》",
+          "examples": [
+            "[比] 去，以手阖门。",
+            "[比] 至陈，车六七百乘，骑千余。",
+            "[比] 至定陶，再破 秦军。"
+          ],
+          "frequency": "5",
+          "pos": "介",
+          "reading": "bì",
+          "sense_id": "s6",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "合，亲和",
+          "example_column": "故夫知效一官，行比一乡，德合一君。——《庄子》",
+          "examples": [
+            "故夫知效一官，行 [比] 一乡，德合一君。",
+            "如当队不足，均抽 [比] 队、 [比] 营。",
+            "其容体[比]于礼,其节比于乐,而中多者,得与于祭。"
+          ],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "bì",
+          "sense_id": "s7",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "篦子",
+          "example_column": "镜籢梳比各异工。——《急救篇》",
+          "examples": [
+            "[比] 及黄昏时分，只见几个闲汉，用大红毡条裹着，抬板进门，放在前厅天井内。",
+            "[比] 及天明，沙水冻紧，土城已筑完。",
+            "[比] 鹢首而有裕，迈馀皇於往初。"
+          ],
+          "frequency": "14",
+          "pos": "名",
+          "reading": "bì",
+          "sense_id": "s8",
+          "wangli_semantic_family": "6.0（远引申义）"
+        },
+        {
+          "definition": "勾结",
+          "example_column": "君子周而不比，小人比而不周。——《论语·为政》 立其子，不为比(偏爱)。——《左传·襄公三年》",
+          "examples": [
+            "君子周而不 [比] ，小人 [比] 而不周。",
+            "立其子，不为 [比] (偏爱)。",
+            "大臣不治而迩臣[比]矣。"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "bì",
+          "sense_id": "s9",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "具备",
+          "example_column": "比乐官，展乐器。——《周礼·大胥》 及祭祀，比其具。——《周礼·世妇》 以敦比其事业。——《荀子·荣辱》",
+          "examples": [
+            "[比] 乐官，展乐器。",
+            "及祭祀， [比] 其具。",
+            "以敦 [比] 其事业。"
+          ],
+          "frequency": "3",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s10",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "对拘捕犯人或缴纳赋税定的期限",
+          "example_column": "比捕正犯。——《水浒全传》",
+          "examples": [
+            "顷属奸回擅权，挠乱纲纪，互相引进，递为 [比] 周，点汙清朝，实繇於此。",
+            "如是，下 [比] 周賁潰以離上矣，傾覆滅亡，可立而待也，夫是之謂狂妄之威。",
+            "上不忠乎君，下善取譽乎民，不恤公道通義，朋黨 [比] 周，以環主圖私為崐務，是篡臣者也。"
+          ],
+          "frequency": "8",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "亲近",
+          "example_column": "使小国事大国，大国比小国。——《周礼·夏官》",
+          "examples": [
+            "使小国事大国，大国 [比] 小国。",
+            "耆年有德疏远之,童稚顽嚣亲[比]之。",
+            "君子之于天下也,无适也,无莫也,义之与[比]。"
+          ],
+          "frequency": "7",
+          "pos": "形",
+          "reading": "bì",
+          "sense_id": "s12",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "细密，细致",
+          "example_column": "比，密也。——《说文》 其比如栉。——《诗·周颂·良耜》 是与比周。——《左传·文公十八年》。注:“比，近也。周密也。”",
+          "examples": [
+            "苏松巡按秦世桢条奏八事：曰，田地令业主自丈，明註印册；曰，额定钱粮，俱填易知由单，设有增减，另给小单，以免奸胥藉口；曰，由单详开总散数目，花户姓名，以便磨对；曰，设立滚单，以次追 [比] ；曰，收粮听里户自纳簿櫃，加钤司府印信；曰，解放先急后缓，勒限掣销；曰，民差查田均派，与排门册对验；曰，备用银两，不得额外透支，徵解银册，布政司按季提取，年终报部。",
+            "乙丑，四川提督岳升龙疏报大凉山倮目马 [比] 必率众内附，请授土千户，给印信。",
+            "肌肤欲其[比]也，血脉欲其通也。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "bì",
+          "sense_id": "s13",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "调顺，和谐",
+          "example_column": "声比则应。——班固《汉书》",
+          "examples": [
+            "[比] 者上疏虽多，而遂无可采者。”",
+            "成而上 [比] 者，与古为徒。",
+            "为人兄者宽裕以诲,为人弟者[比]顺以敬。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "bì",
+          "sense_id": "s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "比喻，比方",
+          "example_column": "古之学者，比物丑类。——《礼记·学记》",
+          "examples": [
+            "古之学者， [比] 物丑类。",
+            "言古之学者,[比]方其事以丑类,谓以同类之事相[比]方,则事学乃易成。",
+            "故兴离别则引双凫一雁为喻,讽君子小人则引香草恶鸟为[比]。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "bǐ",
+          "sense_id": "s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "姓",
+          "example_column": "商裔，比干之后。——《世本》",
+          "examples": [
+            "及匈奴薁鞬日逐王 [比]",
+            "商裔， [比] 干之后。",
+            "时杂虏数为暴，害吏民，轨辄出军击鲜卑轲 [比] 能，失利。"
+          ],
+          "frequency": "9",
+          "pos": "名",
+          "reading": "bǐ",
+          "sense_id": "s0-1",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "皆，都",
+          "example_column": "再战比胜。——《战国策·齐策》",
+          "examples": [
+            "白头豕，用给盘餐，居民 [比] 屋充常膳。",
+            "都城之中，列肆为之昼闭；兴役之所，百工 [比] 于幽囚。",
+            "闻战顿足徒裼,犯白刃,蹈煨炭,断死于前者[比]是也。"
+          ],
+          "frequency": "7",
+          "pos": "副",
+          "reading": "bì",
+          "sense_id": "s17",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "连续，频频",
+          "example_column": "比投不释。——《礼记·投壶》 间者数年比不登。——《汉书·文帝纪》 比年日蚀。——《汉书·张延寿传》 三人比坐事死。——《汉书·公孙贺传》 地比震动。——《汉书·翼奉传》 比三年日蚀。——《汉书·外戚传》 始至之时，岁比不登。(登:丰收)——苏轼《超然台记》",
+          "examples": [
+            "[比] 年动曰御前，奸赃之老吏，迹捕之凶渠，一窜名其间，则有司不得举手。",
+            "[比] 日起居何如，未由披奉，万万以时自重。",
+            "[比] 三年日蚀。"
+          ],
+          "frequency": "9",
+          "pos": "副",
+          "reading": "bì",
+          "sense_id": "s18",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "顺从，和顺",
+          "example_column": "王此大邦，克顺克比。——《诗经·大雅·黄矣》",
+          "examples": [
+            "王此大邦，克顺克 [比] 。",
+            "择善而从曰[比]。"
+          ],
+          "frequency": "2",
+          "pos": "动",
+          "reading": "bǐ",
+          "sense_id": "s19",
+          "wangli_semantic_family": "7.0（远引申义）"
+        },
+        {
+          "definition": "近来",
+          "example_column": "臣比在晋也，不敢直言。——《吕氏春秋·先织》",
+          "examples": [
+            "[比] 忘上乐战，不顾成败如安、史者，今复何有？",
+            "[比] 为势力不加，所以蹉跎年岁。",
+            "[比] 闻川省风潮日烈，皆以盛宣怀丧权误国，欲得而甘心。"
+          ],
+          "frequency": "7",
+          "pos": "副",
+          "reading": "bì",
+          "sense_id": "s20",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w174"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "比",
+      "word_id": "w174"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w190-1",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "扶，扶进",
+          "example_column": "无将大车，祇自尘兮。无思百忧，祇自疧兮。——《小雅·无将大车》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "扶持，扶助",
+          "example_column": "将，扶也——《广雅》 无将大车——《诗·小雅·无将大车》 天不我将——《诗·大雅·桑柔》 爷娘闻女来，出郭相扶将——《乐府诗集·木兰诗》 为人将车——《史记·田叔传》索隐:“犹御车也” 吏谨将之——《荀子·成相》注:“持也”",
+          "examples": [],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "送，送行",
+          "example_column": "耒者弗迎，去者弗将——《淮南子·诠言》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s3",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "奉行，秉承",
+          "example_column": "使臣将王命，岂不如贼焉?——元结《贼退示官吏》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s4",
+          "wangli_semantic_family": "1.3（近引申义）"
+        },
+        {
+          "definition": "行，进",
+          "example_column": "日就月将——《诗·敬之》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s5",
+          "wangli_semantic_family": "1.4（近引申义）"
+        },
+        {
+          "definition": "供养，奉养",
+          "example_column": "不遑将父——《诗·小雅·四牡》 不遑将母",
+          "examples": [],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s6",
+          "wangli_semantic_family": "1.5（近引申义）"
+        },
+        {
+          "definition": "携带",
+          "example_column": "将家就鱼麦，归老江湖边——元结《贼退示官吏》 初，董卓之诛也，父瑞，知王允必败，京师不可居，乃命萌[将]家属至荆州依刘表。",
+          "examples": [],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s7",
+          "wangli_semantic_family": "1.6（近引申义）"
+        },
+        {
+          "definition": "顺从，随从",
+          "example_column": "备物以将形——《庄子·庚桑楚》 将自何所至——《左传·僖公三十三年》 九夷宾将。颜师古注：将，从也。——《汉书礼乐志》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s8",
+          "wangli_semantic_family": "1.7（近引申义）"
+        },
+        {
+          "definition": "就要，将要，会",
+          "example_column": "君将若之何?——《左传·隐公六年》 夫吴民离矣，体有所倾，譬如群兽然，一个负矢，[将]百群皆奔，王其无方收也。 天将降大任——《孟子·告子下》 将以实笾豆——明· 刘基《卖柑者言》 将衒外 将恐深——《韩非子·喻老》 将益深 将以有为也(这是唐朝名将南霁云的话，见于韩愈《张中丞传后序》文天祥引用此语，说明自己想忍辱留生，以图大举)——宋· 文天祥《后序》 柳条将舒——明· 袁宏道《满井游记》 将自此始夫吴民离矣，体有所倾，譬如群兽然，一个负矢，[将]百群皆奔，王其无方收也。",
+          "examples": [],
+          "frequency": "45",
+          "pos": "副",
+          "reading": "jiāng",
+          "sense_id": "1s9",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "相当于“以”，“用”",
+          "example_column": "将身后托汝——清· 袁枚《祭妹文》 安之者必将道也。 苏秦始连横说秦惠王。",
+          "examples": [],
+          "frequency": "5",
+          "pos": "介",
+          "reading": "jiāng",
+          "sense_id": "1s10",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "抑，或",
+          "example_column": "将有人主张之乎？将无人主张之乎？——唐·孟郊《上常州卢使君书》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "连",
+          "reading": "jiāng",
+          "sense_id": "1s11",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "共，与",
+          "example_column": "支道林在白马寺中,将冯太常共语,因及《逍遥》,支卓然标新理于二家之表,立异义于众贤之外。——南朝·宋·刘义庆《世说新语·文学》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "介",
+          "reading": "jiāng",
+          "sense_id": "1s12",
+          "wangli_semantic_family": "5.0（后起义）"
+        },
+        {
+          "definition": "词尾，表示处置式，用在动词后面，以助语气",
+          "example_column": "宫使驱将惜不得——唐· 白居易《卖炭翁》 大虫去了一盏茶时，方才扒将起来——《水浒传》",
+          "examples": [],
+          "frequency": "6",
+          "pos": "助",
+          "reading": "jiāng",
+          "sense_id": "1s13",
+          "wangli_semantic_family": "6.0（后起义）"
+        },
+        {
+          "definition": "大，壮",
+          "example_column": "嘉我未老，鲜我方将。旅力方刚，经营四方。——《诗经·北山》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "jiāng",
+          "sense_id": "1s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "侧，旁",
+          "example_column": "度其鲜原,居岐之阳,在渭之将,万邦之方,下民之王。——《诗经·黄矣》",
+          "examples": [],
+          "frequency": "2",
+          "pos": "形",
+          "reading": "jiāng",
+          "sense_id": "1s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "长，长久",
+          "example_column": "以假以享，我受命溥将。自天降康，丰年穰穰。——《商颂·烈祖》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "jiāng",
+          "sense_id": "1s16",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "传达，表达",
+          "example_column": "",
+          "examples": [],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s17",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "方言，兽类生仔",
+          "example_column": "如:钱放着也没有用，又不能将羔",
+          "examples": [],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiāng",
+          "sense_id": "1s18",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "表示性态，相当于“这才”，“乃”",
+          "example_column": "如:将在(刚刚)",
+          "examples": [],
+          "frequency": "5",
+          "pos": "副",
+          "reading": "jiāng",
+          "sense_id": "1s19",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "表示数量差不多，相当于“接近”",
+          "example_column": "将五十里也——《孟子·滕文公》",
+          "examples": [],
+          "frequency": "5",
+          "pos": "副",
+          "reading": "jiāng",
+          "sense_id": "1s20",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w190-1"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "",
+      "word_id": "w190-1"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w245",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "xia4",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "下面",
+          "example_column": "下，底也。——《说文》 在南山之下。——《诗·召南·殷其靁》 十月蟋蟀入我床下。——《诗·豳风·七月》 下声肆。——《周礼·典同》。注:“谓钟形下大。” 君臣上下。——《礼记·曲礼》 阴山下。——《乐府诗集·杂歌谣辞·敕勒歌》 放之山下。——唐· 柳宗元《三戒》 愬至城下。——《资治通鉴·唐纪》 奔倚其下。——《聊斋志异·狼三则》 帝曰:“畴若予上下草木鸟兽”。——《书·舜典》",
+          "examples": [
+            "又用制作未定，上自公侯， [下] 至小吏，皆不得奉禄，而私赋敛，货赂上流，狱讼不决。",
+            "削基憎峻，而不觉 [下] 堕则上崩，故倾颓莫之扶也。",
+            "太祖常得名珰数具，命后自选一具，后取其中者，太祖问其故，对曰：“取其上者为贪，取其 [下] 者为伪，故取其中者。”"
+          ],
+          "frequency": "18",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "地，地表之下",
+          "example_column": "西南四百里，曰昆仑之丘，是实为帝之下都。——《山海经·西山经》 夫子疾，莫养于下，请以殉葬。——《礼记》",
+          "examples": [
+            "西南四百里，曰昆仑之丘，是实为帝之[下]都。",
+            "夫子疾，莫养于[下]，请以殉葬。",
+            "畮欲廣以平，甽欲小以深，上得陽而[下]得隂，畮無不甽，田無不易。"
+          ],
+          "frequency": "6",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s2",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "下巴，下颌",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s3",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "内，里面",
+          "example_column": "众军心下大乱，不敢交战，各自奔走。——《三国演义》 我养活你，你意下如何？——《货郎旦》",
+          "examples": [
+            "众军心[下]大乱，不敢交战，各自奔走。",
+            "我养活你，你意[下]如何？",
+            "口不能言，心[下]快活自省。"
+          ],
+          "frequency": "9",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s4",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "旧时时间单位，相当于“点”",
+          "example_column": "三下一刻了。——《二十年目睹之怪现状》",
+          "examples": [
+            "三[下]一刻了。",
+            "少选，又为舟触岸惊醒，约已四[下]钟，遂不复睡，挑灯伏枕，作是日日记。",
+            "人瑞腰里摸出表来一看，说：“四[下]钟了！”"
+          ],
+          "frequency": "6",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s5",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "表示属于一定的范围、处所、条件等",
+          "example_column": "九年，都下大水。 忽然见林南下有一股子黑气，骨都都的冒将上来。——《西游记》",
+          "examples": [
+            "命行人修春秋之礼于天 [下] 诸候通天下遇者兼如，",
+            "67.天 [下] 皆谓我道大似不肖。",
+            "故拘之以利，结之以信，示之以武，故天 [下] 小国诸侯既许桓公，莫之敢背，就其利而信其仁、畏其武。"
+          ],
+          "frequency": "40",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s6",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "下属，卑辈",
+          "example_column": "不耻下问。——《论语》 不忍为之下。——《史记·廉颇蔺相如列传》 上下齐同。——《资治通鉴》 与其群下",
+          "examples": [
+            "庆郑曰：“ [下] 有直言，臣之行也；上有直刑，君之明也。",
+            "函掩其迹，匿有端， [下] 不能原；去其智，绝其能，下不能意。",
+            "二世愈甚，惠不 [下] 施，情不上达；君臣相疑，骨肉相疏；化道浅薄，纲纪坏败；民不见义，而悬于不宁。"
+          ],
+          "frequency": "7",
+          "pos": "名",
+          "reading": "xià",
+          "sense_id": "s7",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "从高处到低处，降落",
+          "example_column": "下，落也。——《尔雅》 飞流直下三千尺，疑是银河落九天。——李白《望庐山瀑布》",
+          "examples": [
+            "故舜命九贤，则无所用心，弹五弦之琴，咏南风之诗，不 [下] 堂庙而天下治也。",
+            "突厥入寇，左鹰扬卫大将军黑齿常之拒之；至两井，遇突厥三千馀人，见唐兵，皆 [下] 马擐甲，常之以二百馀骑冲之，皆弃甲走。",
+            "卓拄杖，喝一喝， [下] 座。"
+          ],
+          "frequency": "8",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s8",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "退出，离开",
+          "example_column": "归轩下宾馆，送盖出河堤。 下，视其辙，登，轼而望之。——《左传》 下车引之。——《世说新语·方正》 下见小潭。——唐· 柳宗元《至小丘西小石潭记》 客驰下。——明· 魏禧《大铁椎传》",
+          "examples": [
+            "令策 [下] 马：“此草深，卒有惊急，马不及萦策，但牵之，执弓矢以步。",
+            "正斗到酣闹处，豹子头林冲大喝一声，只一矛将伍肃戳 [下] 马来。",
+            "天明 [下] 榻，生嘱曰：“仆为卿来。"
+          ],
+          "frequency": "8",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s9",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "拆除，卸掉",
+          "example_column": "宾主下尘榻。——沈约《和谢宣城》 下担捋髭须。——《乐府诗集·陌上桑》",
+          "examples": [
+            "宾主[下]尘榻。",
+            "[下]担捋髭须。",
+            "过三日再不出，叫人来摘门[下]瓦。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s10",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "投入，置入其中",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "投送",
+          "example_column": "",
+          "examples": [
+            "冬十一月癸酉，锦衣指挥钟法保请采珠东莞，帝曰：“是欲扰民以求利也”， [下] 之狱。",
+            "有人少我课钱，千万与娘[下]状论。",
+            "家人同书铺[下]状。"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s12",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "下达，发布",
+          "example_column": "令初下。——《战国策·齐策》 诏既下。——清· 梁启超《谭嗣同传》 谕旨将下 而卒不下",
+          "examples": [
+            "建初中，章帝 [下] 诏曪宠义，赐谷千斛，",
+            "平以手斫师颈一 [下] ，从此领旨。",
+            "诏以韩客之所上书言韩之未可举，[下]臣斯。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s13",
+          "wangli_semantic_family": "2.1（远引申义）"
+        },
+        {
+          "definition": "去、往",
+          "example_column": "便下襄阳。—— 唐· 杜甫《闻官军收河南河北》 顺江东下。——《资治通鉴》 水陆俱下 买舟而下。——清· 彭端淑《为学一首示子侄》",
+          "examples": [
+            "孤鸟西北飞，离兽东南 [下] 。",
+            "即从巴峡穿巫峡，便[下]襄阳向洛阳",
+            "曹操自江陵将顺江东[下]，诸葛亮谓刘备曰：“事急矣，请奉命求救于孙将军。”"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s14",
+          "wangli_semantic_family": "2.2（远引申义）"
+        },
+        {
+          "definition": "指动物生产",
+          "example_column": "",
+          "examples": [],
+          "frequency": "None",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "用，从事",
+          "example_column": "",
+          "examples": [
+            "孙息以棋子置 [下] ，加九鸡子其上。",
+            "君房[下]笔，言语妙天下。",
+            "大姐后边听宣卷去了，我分付下元宵儿，有事来这里叫，我只说在这里[下]棋。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s16",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "攻下",
+          "example_column": "皆下之。——《史记·陈涉世家》 乐毅抉持微弱之 燕，下 齐七十余城。——《三国演义》",
+          "examples": [
+            "癸亥，陟州刺史李育德攻 [下] 王世充河内堡聚三十一所。",
+            "壬午，完颜匡攻 [下] 棘阳。",
+            "皇子术赤、察合台、窝阔台分徇云内、东胜、武、朔等州， [下] 之。"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s17",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "留宿，安扎",
+          "example_column": "徐孺下陈蕃之榻。—— 王勃《滕王阁序》 官人要下呵，俺这里有干净店房。——《西厢记》 各依本方下营。——诸葛亮《兵要》",
+          "examples": [
+            "徐孺[下]陈蕃之榻。",
+            "官人要[下]呵，俺这里有干净店房。",
+            "各依本方[下]营。"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s18",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "以菜肴佐食",
+          "example_column": "我却不吃荤腥，有甚么素汤下饭？——《水浒传》",
+          "examples": [
+            "我却不吃荤腥，有甚么素汤[下]饭？",
+            "六月富家做酱油贫家亦晒绿麦酱、酱瓜[下]饭。",
+            "王子野罗列珍品。谓水生曰、何物可[下]饭乎。生曰、惟饥可[下]饭耳。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s19",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "投降",
+          "example_column": "吾恐不能守矣，欲以城下，何国之可下?——《韩非子》",
+          "examples": [
+            "吾恐不能守矣，欲以城[下]，何国之可[下]?",
+            "国危矣,请[下]齐以救国。",
+            "臣知其令，今请使，令[下]足[下]。"
+          ],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "xià",
+          "sense_id": "s20",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w245"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "下",
+      "word_id": "w245"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w281",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "zheng4",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "农历每年的第一个月",
+          "example_column": "正，岁之首月，夏以建寅月为正， 殷以建丑月为正，周以建子月为正。——《集韵·清韵》",
+          "examples": [
+            "【传】二十九年春，王 [正] 月，公在楚，释不朝 [正] 于庙也。",
+            "惟尹躬暨汤，咸有一德，克享天心，受天明命，以有九有之师，爰革夏 [正] 。",
+            "夏五月，诏曰：“朕以眇身奉承祖宗，夙夜惟念孝武皇帝躬履仁义，选明将，讨不服，匈奴远遁，平氐、羌、昆明、南越，百蛮乡风，款塞来享；建太学，修郊祀，定 [正] 朔，协音律；封泰山，塞宣房，符瑞应，宝鼎出，白麟获。"
+          ],
+          "frequency": "10",
+          "pos": "名",
+          "reading": "zhēng",
+          "sense_id": "2s1",
+          "wangli_semantic_family": "8.0（远引申义）"
+        },
+        {
+          "definition": "箭靶的中心,目标",
+          "example_column": "终日射候，不出正兮。——《诗·齐风·猗嗟》 刑(形)名已立，声号已建，则无所逃迹若正匿。——《马王堆汉墓帛书》",
+          "examples": [
+            "终日射候，不出[正]兮。",
+            "刑(形)名已立，声号已建，则无所逃迹若[正]匿。",
+            "[正]，本训当为侯中也。象方形，即曰从止，亦矢所止也。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhēng",
+          "sense_id": "2s2",
+          "wangli_semantic_family": "10.0（远引申义）"
+        },
+        {
+          "definition": "通“征”，赋税，征伐",
+          "example_column": "正其货贿。——《周礼·地官·司门》。郑注:“正，读为征。” 唯加田无国正。——《周礼·夏官·司勋》 谨正盐筴。——《管子·海王》。李哲明云:“正，税也，正、征古字通用。”",
+          "examples": [
+            "其时太宗 [正] 用兵征伐河东，遣人问先生胜负消息。",
+            "九解什一税，维 [正] 供，求民之莫饬司农。",
+            "今者风雨咸若，京坻可望，若贷粮地税，庸调 [正] 租一时并徵，必无办法。"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "zhēng",
+          "sense_id": "2s3",
+          "wangli_semantic_family": "9.0（通假义）"
+        },
+        {
+          "definition": "不偏，不斜",
+          "example_column": "席不正不坐。——《论语·乡党》 有绳不以正。——《吕氏春秋·君守》。注:“正，直也。” 稍稍正坐。——《虞初新志·秋声诗自序》 四十五里，道皆砌石为磴，其级七千有余。泰山正南面有三谷。——清· 姚鼐《登泰山记》 正则无景。——清· 龚自珍《病梅馆记》 斫其正。 宾客意少舒，稍稍正坐。——《虞初新志·秋声诗自序》",
+          "examples": [
+            "则不得其 [正] ；有所忧患，则不得其 [正] 。",
+            "无视无听，抱神以静，形将自 [正] 。",
+            "!以刚处柔，不中不 [正] ，陷于二阴之间，不能自震也。"
+          ],
+          "frequency": "14",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "图形各边、角都相等。",
+          "example_column": "",
+          "examples": [
+            "则命之一纵一横一斜为[正]三角。",
+            "方积起于[正]方形，故累次增乘，皆增以正方。",
+            "赤质，[正]方，油画，金涂银龙凤装，朱漆天轮一，金涂银顶龙一。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s2",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "作风正派，正直",
+          "example_column": "平心持正。——《汉书·李广苏建传》",
+          "examples": [
+            "之私，或原于性命之 [正] ，而所以为知觉者不同，是以或危殆而不安，或微妙而难见耳。",
+            "视其所为，因与之化；观其邪 [正] ，以制其命。",
+            "又诏謇 [正] 之士，并听进见陈事；军人战亡死王事者，以时申闻，当加荣赠。"
+          ],
+          "frequency": "8",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s3",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "纯正不杂(多指色、味)",
+          "example_column": "古书之正。——唐· 韩愈《朱文公校昌黎先生集》 正而不至焉。 正赤如丹。(纯红得像朱砂。正:纯;丹:朱砂。)——清· 姚鼐《登泰山记》",
+          "examples": [
+            "瑞者，清也，端也， [正] 也，专也，一也。",
+            "镜纯粹之至精，聆清和之 [正] 声，易曰：刚健中 [正] ，纯粹精也。",
+            "然后识古书之[正]伪"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s4",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "作为主体者，与“副”“支”等相对",
+          "example_column": "而十四司正副郎好事者。——方苞《狱中杂记》",
+          "examples": [
+            "商张右傍，其馀大小相次，不失其次序，则君臣之位 [正] 矣。",
+            "张子房道亚黄中，照邻殆庶，周易曰：君子黄中通理， [正] 位居体。",
+            "家语，季康子曰：吾闻玄冥为水 [正] ，此即五行之主也。"
+          ],
+          "frequency": "11",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s5",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "正当，合适",
+          "example_column": "虽成败事异，而同居正号者，竝列于篇。——《后汉书·皇后纪序》 名不正则言不顺。——《论语·子路》",
+          "examples": [
+            "《彖》曰：颐，贞吉，养 [正] 则吉也。",
+            "故铭者，名也，观器必也 [正] 名，审用贵乎慎德。",
+            "过去诸佛亦有比丘众，所行 [正] 事，如今此众；未来诸佛所有诸众，亦当如是，所行 [正] 事，如今此众。"
+          ],
+          "frequency": "8",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s6",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "正面，与反面相对",
+          "example_column": "从搭连中取出个正反两面皆可照人的镜子来。——《红楼梦》",
+          "examples": [
+            "从搭连中取出个[正]反两面皆可照人的镜子来。",
+            "这人当然答应，博士立时就[正]面、侧面、后面摄了几张照片。",
+            "更兼这个朋友最高兴画山水，竟将梁山泊前后、左右、里外、[正]面、背面、侧面，一一画出，共计图六百三十余幅。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "zhèng",
+          "sense_id": "1s7",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "通“整”( zhěng)。表后无余数",
+          "example_column": "",
+          "examples": [
+            "凭票付京平银二十五两[正]。",
+            "只写上尉迟恭支取库银五百两[正]，大业十二年十一月二日票给。",
+            "信到即付来人银五百两[正]。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s8",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "使正",
+          "example_column": "居者思正其家，行者乐出其途。——柳宗元《全义县复北门记》 立必正方，不倾听。——《礼记·曲礼上》 正尔容。 正冠而缨绝。——《庄子·让王》 以正晋国。——《国语·晋语》 正法则，选贤良。——《荀子·王制》 政以治民，刑以正邪。——《左传·隐公十一年》 就有道而正焉。——《论语·学而》 正身以黜恶。——唐· 魏征《谏太宗十思疏》",
+          "examples": [
+            "夫民有好惡之情，而無喜怒之應則亂；先王惡其亂也，故修其行， [正] 其樂，而天下順焉。",
+            "祖己曰：“惟先假王， [正] 厥事。”",
+            "当于世事，行于人理，顺于天地，祥于鬼神，则可以 [正] 治矣。"
+          ],
+          "frequency": "17",
+          "pos": "动",
+          "reading": "zhèng",
+          "sense_id": "1s9",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "正法，治罪",
+          "example_column": "贼杀其亲，则正之。——《周礼·夏官·大司马》",
+          "examples": [
+            "地讼，以图 [正] 之。",
+            "诏又以秀干翼朝政，有勋绩于王室，不可以小疵掩大德，使推 [正] 尚罪而解秀禁止焉。",
+            "及元明善为礼部尚书， [正] 孔氏宗法，以宣圣五十四代孙思晦当袭封衍圣公，奏上，帝亲取孔氏谱牒按之，曰：’以嫡应袭封者，思晦也。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "zhèng",
+          "sense_id": "1s10",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "定，更正，考订，测量",
+          "example_column": "以土圭正日景。——张昭远《旧唐书》",
+          "examples": [
+            "贵女子，女子所言，丈夫乃决 [正] 。",
+            "除君侧之众恶，流凶族于四裔，拥兵持疆，直道守法，严操柯斧， [正] 色拱绳，明赏必罚，有犯无赦，官贤任能，唯忠是与，事无专擅，请而后行；君有违谬，据理 [正] 谏。",
+            "故德祥以松等塞，诏各受 [正] 。"
+          ],
+          "frequency": "8",
+          "pos": "动",
+          "reading": "zhèng",
+          "sense_id": "1s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "君长，长官",
+          "example_column": "昔先正保衡，作我先王。——《书·说命下》",
+          "examples": [
+            "大官、珍饈、良醖、掌醢四署，满、汉署 [正] 各一人；满洲署丞各一人，康熙三十八年各增一人。",
+            "昔先[正]保衡，作我先王。",
+            "[正]、伯皆官长。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s12",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "常例,准则,规律",
+          "example_column": "百岁之命，是其正也。——王充《论衡》 尽璇机之正。——《后汉书·张衡传》",
+          "examples": [
+            "百岁之命，是其[正]也。",
+            "尽璇机之[正]。",
+            "江海虽广，池泽虽博，网罟必有[正]。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s13",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "嫡，与“庶”相对",
+          "example_column": "诸侯与正而不贤也。——《谷梁传》",
+          "examples": [
+            "诸侯与[正]而不贤也。",
+            "其[正]室皆谓之门子，掌其政令。",
+            "[正]谓嫡长也。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "政治，政教。后作“政”",
+          "example_column": "有不贡士谓之不率正者。——《尚书大传·皋繇谟》 古者文武为正均分。——《墨子·兼爱下》 虽天子三公问正。——《荀子·大略》",
+          "examples": [
+            "庞子曰：“何若滑 [正] 之智？”",
+            "有不贡士谓之不率[正]者。",
+            "古者文武为[正]均分。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "1s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "姓",
+          "example_column": "",
+          "examples": [
+            "戚，欲杀 [正] 和以免其负，乃访之于勋。",
+            "【铜雀台】陈·张 [正] 见",
+            "于是，诏尚书省移文宋国，理索张中孚、张中彦、郑亿年、杜充、张孝纯、宇文虚中、王进家属，发遣李 [正] 民、毕良史还宋，惟孟庾去留听其所欲。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhèng",
+          "sense_id": "s0-1",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "正好，恰好",
+          "example_column": "六合正相应。——《玉台新咏·古诗为焦仲卿妻作》",
+          "examples": [
+            "[正] 驼褐寒侵，燕钗春袅。",
+            "魏主曰：“汝言 [正] 合朕意。”",
+            "六合[正]相应。"
+          ],
+          "frequency": "5",
+          "pos": "副",
+          "reading": "zhèng",
+          "sense_id": "1s17",
+          "wangli_semantic_family": "6.0（远引申义）"
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w281"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "正",
+      "word_id": "w281"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w287",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "zhong1/zhong4",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "表面，中间，中央",
+          "example_column": "中，和也。——《说文》 中离维纲。——《仪礼·大射仪》 与太史数射中。——《周礼·射人》 持弓矢审固，然后可以言中。故盛算之器即曰中。——《礼记·射义》 古者天子地方千里，中之而为都。——《新书·属远》 中有都柱。——《后汉书·张衡传》 天门中断。——唐· 李白《望天门山》 中通外直。——宋· 周敦颐《爱莲说》 中轩敝者。——明· 魏学洢《核舟记》 中山峨冠而多髯者。",
+          "examples": [
+            "三仪者，曰上、曰 [中] 、曰下，参以立焉，以生奇；奇不知其所壅；始於古之所从。",
+            "于是乎道之以 [中] 德，咏之以 [中] 音，德音不愆，以合神人，神是以宁，民是以听。",
+            "仲春之月，招摇指卯，昏弧 [中] ，旦建星 [中] 。"
+          ],
+          "frequency": "16",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "内，里面",
+          "example_column": "五帝之中无传政。——《荀子·非相》 儒有衣冠中。——《礼记·儒行》 皮树中、闾中、虎中、兕中、鹿中，是也。——《礼记·乡射礼记》 以益中外之累。——《后汉书·列女传》 中有鲁人 冯三保者、精技击。—— 清· 徐珂《清稗类钞·战事类》 一旦事变中起，衅孽外乘，辄屈膝叩首迎款，惟恐或后。——清· 周容《芋老人传》",
+          "examples": [
+            "入人身 [中] 为根本，持其半，乃先言之。",
+            "子谓公冶长：“可妻也，虽在缧绁之 [中] ，非其罪也！”",
+            "变化者，《易》 [中] 蓍策卦爻，阴变为阳，阳化为阴"
+          ],
+          "frequency": "28",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s2",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "半",
+          "example_column": "夜中，星殒如雨。——《春秋》",
+          "examples": [
+            "夜[中]，星殒如雨。",
+            "得亦中，亡亦[中]。",
+            "自军度剑阁以来,鬓发[中]白,日夜战惧,何可为心!"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s3",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "方位名，泛指一个地区内或一个时期内",
+          "example_column": "晋太元中， 武陵人捕鱼为业。—— 陶渊明《桃花源记》",
+          "examples": [
+            "庄子行於山 [中] ，见木甚美长大，枝叶盛茂，伐木者止其旁而弗取。",
+            "今休：王不敢后，用顾畏于民碞；王来绍上帝，自服于土 [中] 。",
+            "下佐食又取一豕铏于房 [中] 以従。"
+          ],
+          "frequency": "31",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s4",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "指宫禁之内亦借指朝廷",
+          "example_column": "赵高用事于中。——《史记》 公来自中，天子所倚。——唐· 韩愈《祭董相公文》",
+          "examples": [
+            "赵高用事于[中]。",
+            "公来自[中]，天子所倚。",
+            "梁王念太后、帝在[中]。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s5",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "内心",
+          "example_column": "忧从中来。——曹操《短歌行》",
+          "examples": [
+            "忧从[中]来，不可断绝。 越陌度阡，枉用相存。",
+            "夫知伯为人也,麁[中]而少亲。",
+            "四畅交于[中]而发作于外。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "1s6",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "古作姓或名",
+          "example_column": "",
+          "examples": [
+            "[中]氏，何承天《纂要》云:汉少府中京。",
+            "公夫人陇西[中]氏，其先潞府人也。",
+            "黄[中]，字通老，邵武人。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "s0-1",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "中等",
+          "example_column": "受中赏。——《战国策·齐策》 中家以上。——清· 方苞《狱中杂记》",
+          "examples": [
+            "弓长六尺有六寸，谓之上制，上士服之；弓长六尺有三寸，谓之 [中] 制， [中] 士服之；弓长六尺，谓之下制，下士服之。",
+            "岁耕种者为不易上田；休一岁者为一易 [中] 田；休二岁者为再易下田，三岁更耕之，自爰其处。",
+            "然此五事，大度、 [中] 度、小度，一由力之归命于天，归德于地，归仁于人。"
+          ],
+          "frequency": "6",
+          "pos": "形",
+          "reading": "zhōng",
+          "sense_id": "1s9",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "方言：成，行，好",
+          "example_column": "正要与姐姐、姐夫商量了，往府里讨去，可是中么?——《二刻拍案惊奇》",
+          "examples": [
+            "正要与姐姐、姐夫商量了，往府里讨去，可是[中]么?",
+            "只有炎风最不[中]。",
+            "婆婆，这个怕不[中]么！"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "zhōng",
+          "sense_id": "1s10",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "得当，恰当",
+          "example_column": "是秦之计中， 齐燕之计过矣。——《战国策·齐策二》 余观君疏于世故，而谋国无不中。——宋· 叶适《袁声史墓志铭》",
+          "examples": [
+            "是秦之计[中]， 齐燕之计过矣。",
+            "余观君疏于世故，而谋国无不[中]。",
+            "衣冠无不[中]，故朝无奇僻之服。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "zhōng",
+          "sense_id": "1s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "不偏不倚，正",
+          "example_column": "头颈必中。——《礼记·玉藻》 衣冠不中，不敢以入朝。——《晏子春秋》",
+          "examples": [
+            "立容辨卑，毋讇，头颈必[中]。",
+            "衣冠不[中]，不敢以入朝。",
+            "以五礼防万民之伪，而教之[中]。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "zhōng",
+          "sense_id": "1s12",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "射中",
+          "example_column": "中其茎。——《考工记·桃氏》。司农注:“谓穿之也。” 敌中则夺。——《荀子·彊国》。注:“击也。” 见其发矢十中八九，但微颔之。——欧阳修《卖油翁》 射者中。——宋· 欧阳修《醉翁亭记》 中而轻发。——清· 徐珂《清稗类钞·战事类》 幸啄不中。——《聊斋志异·促织》",
+          "examples": [
+            "乐射之，不 [中] ；又注，则乘槐本而覆。",
+            "初，荣将讨葛荣，军次襄垣，遂大猎，有双兔起于马前，荣弯弓誓之曰：“ [中] 则禽葛荣，不 [中] 则否。”",
+            "如是，百姓劫则致畏，嬴则敖上，执拘则聚，得间则散，敌[中]则夺。"
+          ],
+          "frequency": "6",
+          "pos": "形",
+          "reading": "zhòng",
+          "sense_id": "2s1",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "遭受",
+          "example_column": "欲中守法。——明· 高启《书博鸡者事》 前番我王兄误中你的诡计，在 青龙山上，被你伤了十万大兵。——《说岳全传》",
+          "examples": [
+            "从者遥见，以为 [中] 恶。",
+            "或以告臧。臧怒，欲[中]守法。",
+            "前番我王兄误[中]你的诡计，在 青龙山上，被你伤了十万大兵。"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s2",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "陷害，中伤",
+          "example_column": "好事者未尝不中。——《淮南子·原道》。注:“伤也。” 欲以吏事中商。——《汉书·何武传》。注:“伤之也。” 或言鹿，高因阴中诸言鹿者以法。——《史记》",
+          "examples": [
+            "好事者未尝不[中]。",
+            "欲以吏事[中]商。",
+            "或言鹿，高因阴[中]诸言鹿者以法。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s3",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "适应，适合，对应",
+          "example_column": "砉然向然，奏刀騞然，莫不中音。(中音，合乎音律。)——《庄子·养生主》 其曲中规。(它的曲度符合圆规所画出的标准。其，代车轮，相当于“它的”。中，动词，合乎。规，圆规。)——《荀子·劝学》 木直中绳。 不中于款。——《聊斋志异·促织》",
+          "examples": [
+            "大丧，大渳以鬯，则筑鬻，令外内命妇序哭，禁外内命男女之衰不 [中] 法者，且授之杖。",
+            "砉然向然，奏刀騞然，莫不[中]音。([中]音，合乎音律。)",
+            "其曲[中]规。(它的曲度符合圆规所画出的标准。其，代车轮，相当于“它的”。[中]，动词，合乎。规，圆规。)"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s4",
+          "wangli_semantic_family": "2.2（远引申义）"
+        },
+        {
+          "definition": "科举及第",
+          "example_column": "后来孟沂中了进士。——《二刻拍案惊奇》",
+          "examples": [
+            "汉旧仪云“太常博士弟子试射策， [中] 甲科补郎， [中] 乙科补掌故”也。",
+            "及至三场毕后，候至揭晓，已 [中] 五十二名举人。",
+            "后来孟沂[中]了进士。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s5",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "通“仲”",
+          "example_column": "中春，教振旅，司马以旗致民。——《周礼·夏官·司马》 中祀大交霍山。——《尚书大传·虞夏传》。注:“中，仲也。” 至中冬而盛。——《春秋繁露·循天之道》",
+          "examples": [
+            "[中]春，教振旅，司马以旗致民。",
+            "[中]祀大交霍山。",
+            "至[中]冬而盛。"
+          ],
+          "frequency": "6",
+          "pos": "形",
+          "reading": "zhòng",
+          "sense_id": "2s7",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "星宿在中天",
+          "example_column": "定之方中，作于楚宫。——《鄘风·定之方中》 孟春之月，日在营室，昏参中，旦尾中。——《礼记·月令》",
+          "examples": [
+            "定之方[中]，作于楚宫。",
+            "孟春之月，日在营室，昏参[中]，旦尾[中]。",
+            "正月，昏参[中]，朝尾中。"
+          ],
+          "frequency": "4",
+          "pos": "动",
+          "reading": "zhōng",
+          "sense_id": "1s13",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "料中，猜中",
+          "example_column": "子曰：“回也其庶乎，屡空。赐不受命而货殖焉，亿则屡中。”——《论语》",
+          "examples": [
+            "子曰：“回也其庶乎，屡空。赐不受命而货殖焉，亿则屡[中]。”"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "zhòng",
+          "sense_id": "2s9",
+          "wangli_semantic_family": "2.1（远引申义）"
+        },
+        {
+          "definition": "[中岳]，即嵩山，位于河南省登封市，古地名",
+          "example_column": "三月，乃东幸缑氏，礼登中岳太室。——《汉书》",
+          "examples": [
+            "三月，乃东幸缑氏，礼登 [中] 岳太室。",
+            "己未，大军至河 [中] ，存敬命缭其垣而攻之。",
+            "云 [中] 大同军节度使司。"
+          ],
+          "frequency": "8",
+          "pos": "名",
+          "reading": "zhōng",
+          "sense_id": "s0-2",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w287"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "中",
+      "word_id": "w287"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w34",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "fa1",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "发射，发出",
+          "example_column": "其射，见敌急，非在数十步之内，度不中不发，发即应弦而倒。",
+          "examples": [
+            "番众万弩齐[发]，箭如雨点。",
+            "忽闻梆[发]，灯火齐明，箭如雨点，军士多被射伤。",
+            "李孝业暗[发]一箭，射中屈浮鲁面门，翻身落马"
+          ],
+          "frequency": "10",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "箭的单位，计量箭的枚数，相当于“支”",
+          "example_column": "弓一张，矢四[发]。",
+          "examples": [
+            "弓一张，矢四[发]。",
+            "一个个弓弯满月、箭发流星、毎一[发]矢、叫声着。",
+            "胡独出，一跃上马，弯劲弓抽矢三[发]皆中的，遂擢异等。"
+          ],
+          "frequency": "5",
+          "pos": "量",
+          "reading": "fā",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "出发，上路",
+          "example_column": "卿与子敬、 程公便前发。",
+          "examples": [
+            "而汉俗屯戍从军当[发]者，其老亲岂有不自脱温厚肥美以¤送饮食行戍乎？",
+            "夫汉王[发]蜀汉，定三秦",
+            "今大行未[发]，丧礼未终，岂宜以此事干丞相哉！"
+          ],
+          "frequency": "10",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s3",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "开发，发动",
+          "example_column": "如有二心不奋[发]其力者，死文学类骈体文家之正宗洁，宗尚不出两汉、六朝、初唐。 而其意气议论，又足以张[发]其力量而不怠。 诗词文章，虽前贤名作如林，仍有无穷境界，待后人开[发]。 布置既定，如期[发]动。",
+          "examples": [
+            "骏[发]尔私，终三十里。",
+            "如有二心不奋[发]其力者，死文学类骈体文家之正宗洁，宗尚不出两汉、六朝、初唐。",
+            "而其意气议论，又足以张[发]其力量而不怠。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s4",
+          "wangli_semantic_family": "1.3（近引申义）"
+        },
+        {
+          "definition": "发生，生长",
+          "example_column": "而大声发于水上。",
+          "examples": [
+            "初作难，[发]於陈涉",
+            "而大声[发]于水上。",
+            "而鸡齐鸣，遂[发]传出。"
+          ],
+          "frequency": "17",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s5",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "发布，宣告",
+          "example_column": "今王发政施仁，使天下仕者皆立于王之朝。",
+          "examples": [
+            "[发]令往白龙调平无累、铁柱",
+            "[发]十策，弘不得一。",
+            "榜[发]，会元则朱锦也。"
+          ],
+          "frequency": "9",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s6",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "启发",
+          "example_column": "不愤不启，不悱不[发]。",
+          "examples": [
+            "不愤不启，不悱不[发]。",
+            "退而省其私，亦足以[发]。",
+            "六艺于治一也。礼以节人，乐以[发]和。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s7",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "打开，拆毁",
+          "example_column": "成有子九岁，窥父不在，窃发盆。",
+          "examples": [
+            "[发]仓廪以振贫穷，补不足",
+            "成有子九岁，窥父不在，窃[发]盆。",
+            "会人有盗[发]孝文园瘗钱，丞相青翟朝，与汤约俱谢"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s8",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "“发发”，形容疾风或鱼跃的声音",
+          "example_column": "南山烈烈,飘风[发发]。",
+          "examples": [
+            "南山烈烈,飘风[发][发]。",
+            "施罛濊濊，鳣鲔[发]发。",
+            "霁潭鳣[发]发，春草鹿呦呦。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "fā",
+          "sense_id": "s9",
+          "wangli_semantic_family": "6.0（远引申义）"
+        },
+        {
+          "definition": "征调，征集",
+          "example_column": "西门豹即发民凿十二渠。",
+          "examples": [
+            "不待[发]於远县，而临淄之卒固已二十一万矣。",
+            "令齐人水工徐伯表，悉[发]卒数万人穿漕渠",
+            "然後[发]天下丁男以守北河。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s10",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "抒发，发泄",
+          "example_column": "发其志士之悲哉。",
+          "examples": [
+            "[发]其志士之悲哉。",
+            "夫啾[发]投曲，感耳之声，合之律度",
+            "其俗剽轻，易[发]怒，地薄，寡於积聚。"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s11",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "派遣",
+          "example_column": "发闾左谪戍渔阳九百人",
+          "examples": [
+            "[发]吏攻，败亡走",
+            "[发]闾左谪戍渔阳九百人",
+            "[发]使遗诸侯书曰"
+          ],
+          "frequency": "64",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s12",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "送出，交付，与“收”相对，发出",
+          "example_column": "辽阳历都里约万余，兵部所[发]银两原有定数",
+          "examples": [
+            "澄弟十一月十九日所[发]的信",
+            "高祖且至楚，信欲[发]兵反，自度无罪，欲谒上，恐见禽。",
+            "接弟弟们十二月十二月十五日所[发]的信"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s13",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "头发",
+          "example_column": "倚柱，怒[发]上冲冠",
+          "examples": [
+            "奔母之丧，不括[发]",
+            "凤姐也摔了，一面止了哭挽头[发]",
+            "公见夫被[发]童子乎？"
+          ],
+          "frequency": "12",
+          "pos": "名",
+          "reading": "fà",
+          "sense_id": "s14",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "说",
+          "example_column": "别转头去，低头向壁不[发]一言。",
+          "examples": [
+            "别转头去，低头向壁不[发]一言。",
+            "及叱秦王左右，势不过诛，然士或怯懦而不敢[发]。",
+            "景公老，恶言嗣事，又爱荼母，欲立之，惮[发]之口"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s15",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "花开放",
+          "example_column": "素色不同篱下[发]，繁花疑自月中生。",
+          "examples": [
+            "素色不同篱下[发]，繁花疑自月中生。",
+            "扬翠叶，杌紫茎，[发]红华，秀朱荣",
+            "早霍地、小园花[发]。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s16",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "揭发，揭露",
+          "example_column": "戴私其邻妇，邻人闻之而不肯[发]，思掩执之。",
+          "examples": [
+            "博辩广大危其身者，[发]人之恶者也。",
+            "戴私其邻妇，邻人闻之而不肯[发]，思掩执之。",
+            "凡官之私受，以及隐案，而揭[发]之。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s17",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "发现，呈现",
+          "example_column": "秋八月，吏有罪未[发]觉者，赦之。",
+          "examples": [
+            "秋八月，吏有罪未[发]觉者，赦之。",
+            "郢人昆弟复上书具言定国阴事，以此[发]觉。",
+            "督抚如有隐徇之处、别经[发]觉、一并交部、严加议处。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s18",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "产生",
+          "example_column": "东南风助暖，则尽[发]炎火，大坏苗穗，此一灾也。",
+          "examples": [
+            "东南风助暖，则尽[发]炎火，大坏苗穗，此一灾也。",
+            "金龙力敌四猛，工夫一大，觉着虎口[发]酸。",
+            "明年田有粪肥，土脉[发]烧"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s19",
+          "wangli_semantic_family": ""
+        },
+        {
+          "definition": "败露",
+          "example_column": "事[发]觉，公卿有司请行罚诛。",
+          "examples": [
+            "及淮南事[发]，治党与颇及江都王建。",
+            "事[发]觉，公卿有司请行罚诛。",
+            "时朱家在余姚，有一妻二子三女一媳，闻事[发]被捕，皆投缳，六命俱尽。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fā",
+          "sense_id": "s20",
+          "wangli_semantic_family": ""
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w34"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "发",
+      "word_id": "w34"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w35",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "fang1",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "并船，也指竹木编成的筏",
+          "example_column": "就其深矣，方之舟之。",
+          "examples": [
+            "就其深矣，[方]之舟之。",
+            "天子造舟，诸侯维舟，大夫[方]舟，士特舟。",
+            "民之不移也，如废[方]于地……"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "并列，并行",
+          "example_column": "蜀汉之粟，方船而下。",
+          "examples": [
+            "纷湛湛其差错兮，杂遝胶輵以[方]驰。",
+            "蜀汉之粟，[方]船而下。",
+            "左足履物，不[方]足。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "方形",
+          "example_column": "形若土狗，梅花翅，方首，长胫。",
+          "examples": [
+            "碧眼[方]瞳，服食造长生之境。",
+            "故观其志意，为度数，乃以揣说图事，尽圆[方]，齐短长。",
+            "据坤灵之正位，放泰、紫之圆[方]。"
+          ],
+          "frequency": "11",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s3",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "方向，方位(方向位置)",
+          "example_column": "今年官与太岁、太阴三合癸巳，癸为北[方]",
+          "examples": [
+            "此则尊卑[方]色，阴阳众义暢矣。",
+            "东[方]西[方]各三检。",
+            "挂席奔浪中，辨[方]竟茫昧。"
+          ],
+          "frequency": "12",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s4",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "祭名，指四方之祭",
+          "example_column": "以社以方",
+          "examples": [
+            "祈[方]社兮不莫，荐圭璧兮孔虔。",
+            "祈年孔夙，[方]社不莫，昊天上帝，则不我虞",
+            "馌彼南亩，田畯至喜。来[方]禋祀，以其骍黑，与其黍稷。以享以祀，以介景福"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s5",
+          "wangli_semantic_family": "3.1（远引申义）"
+        },
+        {
+          "definition": "方面",
+          "example_column": "不足以亢一方之任",
+          "examples": [
+            "不足以亢一[方]之任",
+            "一[方]之任，苟非其人，则为患不细。",
+            "所谓伊人，在水一[方]。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s6",
+          "wangli_semantic_family": "3.2（远引申义）"
+        },
+        {
+          "definition": "品类，类别",
+          "example_column": "室家遂宗，食多方些。",
+          "examples": [
+            "后世宗诏显撰药[方]三十五卷，班布天下",
+            "室家遂宗，食多[方]些。",
+            "可谓仁之[方]也已。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s7",
+          "wangli_semantic_family": "3.3（远引申义）"
+        },
+        {
+          "definition": "古代用以书写的木板",
+          "example_column": "文武之道，布在方策",
+          "examples": [
+            "文武之道，布在[方]策",
+            "方、策，版也。大曰策，小日[方]",
+            "百名以上书于策，不及百名书于[方]。"
+          ],
+          "frequency": "6",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s8",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "药方，单方",
+          "example_column": "客闻之，请买其方百金。",
+          "examples": [
+            "客闻之，请买其[方]百金。",
+            "智藏为[方]奏之，用无不效。",
+            "此跌打损伤第一奇[方]。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s9",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "古代计算面积的术语",
+          "example_column": "方六七十，如五六十",
+          "examples": [
+            "[方]六七十，如五六十",
+            "[方]宅十余亩，草屋八九间。",
+            "茅田一顷中有井，四[方]纤纤不可整。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s10",
+          "wangli_semantic_family": "6.0（远引申义）"
+        },
+        {
+          "definition": "比拟",
+          "example_column": "则三古以还年代方之，犹瀼渴之水，比诸大江。",
+          "examples": [
+            "[方]之今臣，实难多得。",
+            "则三古以还年代[方]之，犹瀼渴之水，比诸大江。",
+            "票骑亦[方]此意，为将如此。"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s11",
+          "wangli_semantic_family": "7.0（远引申义）"
+        },
+        {
+          "definition": "占有",
+          "example_column": "维鹊有巢，维鸠方之。",
+          "examples": [
+            "维鹊有巢，维鸠[方]之。",
+            "西南夷传有越嶲、昆明国，有滇池，[方]三百里。",
+            "县大率[方]百里"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s12",
+          "wangli_semantic_family": "8.0（远引申义）"
+        },
+        {
+          "definition": "违抗",
+          "example_column": "方命圮族",
+          "examples": [
+            "[方]命虐民，饮食若流",
+            "咈哉，[方]命圮族。",
+            "皆[方]命奋臂而为之斗。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s13",
+          "wangli_semantic_family": "9.0（远引申义）"
+        },
+        {
+          "definition": "适宜，等同",
+          "example_column": "今者，齐、韩相方，而国围攻焉，岂有敢曰我其以三万救是者乎哉?",
+          "examples": [
+            "今者，齐、韩相[方]，而国围攻焉，岂有敢曰我其以三万救是者乎哉?",
+            "敬教劝学，授[方]任能。",
+            "梓人为侯,广与崇[方]。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "fāng",
+          "sense_id": "s14",
+          "wangli_semantic_family": "10.0（远引申义）"
+        },
+        {
+          "definition": "指谷生未结实",
+          "example_column": "既方既皂，既坚既好，不稂不莠",
+          "examples": [
+            "既[方]既皂，既坚既好，不稂不莠"
+          ],
+          "frequency": "1",
+          "pos": "形",
+          "reading": "fāng",
+          "sense_id": "s15",
+          "wangli_semantic_family": "11.0（远引申义）"
+        },
+        {
+          "definition": "一并",
+          "example_column": "小民方兴，相为仇敌",
+          "examples": [
+            "小民[方]兴，相为仇敌",
+            "甲兵[方]起于天下。",
+            "故象刑非生（于）治古，[方]起于乱今也。"
+          ],
+          "frequency": "5",
+          "pos": "副",
+          "reading": "fāng",
+          "sense_id": "s16",
+          "wangli_semantic_family": "12.0（远引申义）"
+        },
+        {
+          "definition": "周遍",
+          "example_column": "方行天下，至于海表",
+          "examples": [
+            "[方]行天下，至于海表",
+            "简兮简兮，[方]将万舞。",
+            "粲不庭[方]，以佐戎辟。"
+          ],
+          "frequency": "5",
+          "pos": "副",
+          "reading": "fāng",
+          "sense_id": "s17",
+          "wangli_semantic_family": "13.0（远引申义）"
+        },
+        {
+          "definition": "正好，正当",
+          "example_column": "守门卒方熟睡。",
+          "examples": [
+            "[方]春，农桑兴，百姓戮力自尽之时也，故是月劳农劝民，无使后时。",
+            "[方]春和时，草木群生之物皆有以自乐",
+            "[方]急时，不及召下兵，以故荆轲乃逐秦王。"
+          ],
+          "frequency": "29",
+          "pos": "副",
+          "reading": "fāng",
+          "sense_id": "s18",
+          "wangli_semantic_family": "14.0（远引申义）"
+        },
+        {
+          "definition": "地名",
+          "example_column": "侵镐及方，至于泾阳。",
+          "examples": [
+            "侵镐及[方]，至于泾阳。",
+            "[方]与，县名。在山阳郡。",
+            "(樊哙）从攻胡陵、[方]与，还守丰，击泗水，丰下，破之。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "fāng",
+          "sense_id": "s0-2",
+          "wangli_semantic_family": "15.0（远引申义）"
+        },
+        {
+          "definition": "方良，魍魉，叠韵连绵字，传说中的山精鬼怪名",
+          "example_column": "",
+          "examples": [
+            "玄武扫孤蜮，蛟龙除[方]良",
+            "[方]良，草泽之神也",
+            "论罪等饕餮，囚衣御[方]良。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "wǎng",
+          "sense_id": "s19",
+          "wangli_semantic_family": "18.0（待定）"
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w35"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "方",
+      "word_id": "w35"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w56",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "jie3",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "分解牛的肢体",
+          "example_column": "如庖丁解牛，会则其族，而通则其虚",
+          "examples": [
+            "如庖丁[解]牛，会则其族，而通则其虚",
+            "庖丁为文惠君[解]牛。",
+            "屠牛坦一朝[解]十二牛。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "分解各种动物的肢体",
+          "example_column": "庖丁为文惠君解牛。",
+          "examples": [
+            "别为或问，以附其后。然后此书之旨，支分节[解]、脉络贯通、详略相因、巨细毕举，而凡诸说之同异得失，",
+            "将何有于君。”公曰：“然则易牙可乎？”对曰：“易牙[解]其子以食君，其子之忍，将何有于君，若用之必为诸侯笑。”",
+            "庖丁为文惠君[解]牛。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "分裂或分割其他事物",
+          "example_column": "晋文公解曹地以分诸侯",
+          "examples": [
+            "晋文公[解]曹地以分诸侯",
+            "故君子苟能无[解]其五藏，无擢其聪明；…吾又何暇治天下哉？",
+            "晋始伯而欲固诸侯，故[解]有罪之地以分诸侯。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s3",
+          "wangli_semantic_family": "1.2（近引申义）"
+        },
+        {
+          "definition": "把纠结的东西解开",
+          "example_column": "解鞍少驻初程。",
+          "examples": [
+            "[解]鞍少驻初程。",
+            "[解]带独裴回，秋风如水来。轩墀湿繁露，琴几拂轻埃。 晨鸟犹在叶，",
+            "’齐侯乃解兵三百里。夫柳下惠特布衣韦带之士，至[解]齐，释鲁之难，奈何无贤士圣人乎？”"
+          ],
+          "frequency": "72",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s4",
+          "wangli_semantic_family": "1.3（近引申义）"
+        },
+        {
+          "definition": "自身分解，分离",
+          "example_column": "得选兵八万人，进兵击秦军，秦军解去，遂救邯郸，存赵。",
+          "examples": [
+            "次第记诵；其所先讲，则孝经、忠经、语孟、武经七书，毋牵意[解]，不专句读。每一章务要身体神会。其义庸有诸身乎？",
+            "得选兵八万人，进兵击秦军，秦军[解]去，遂救邯郸，存赵。",
+            "而踵起者亦有惧心。宋不能大逞志于女直，而女直之兵不[解]，则女直日习于战，而不自弛其备。即使女直能窥宋而犯江、淮，"
+          ],
+          "frequency": "9",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s5",
+          "wangli_semantic_family": "1.4（近引申义）"
+        },
+        {
+          "definition": "尸解，道家的一种信念，认为修道者死后魂魄可以脱离尸体成仙",
+          "example_column": "为方仙道，形解销化，依于鬼神之事",
+          "examples": [
+            "为方仙道，形[解]销化，依于鬼神之事",
+            "形[解]验默仙，吐论知凝神。",
+            "德本无累，道心有常，寔曰形[解]，孰云坐忘？"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s6",
+          "wangli_semantic_family": "1.5（近引申义）"
+        },
+        {
+          "definition": "分解，熔化",
+          "example_column": "冰皮始解。",
+          "examples": [
+            "冰皮始[解]。",
+            "粉翅嫩如水，绕砌乍依风。日高山露[解]，飞入菊（一作枣）花中。",
+            "说虽或暂明于一时，终将冻[解]于西而冰坚于东，雾释于前而云于后，呶呶焉危困以死，"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s7",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "特指武术中的解数，套路",
+          "example_column": "我见他格截架解不放空",
+          "examples": [
+            "我见他格截架[解]不放空",
+            "甚旖旎，[解]数儿稀，左盘右折煞曾习。",
+            "[解]数者，马之解，方驰忽跃而立焉，倒卓焉，跃而左右焉，擿鞭忽下拾而登焉，镫而腹藏焉，秋而尾赘焉。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s8",
+          "wangli_semantic_family": "2.1（后起义）"
+        },
+        {
+          "definition": "排泄",
+          "example_column": "到初四日早饭过后，暖雪下楼小[解]",
+          "examples": [
+            "到初四日早饭过后，暖雪下楼小[解]",
+            "到初四日早饭过后，暖雪下楼小[解]，忽听得口当口当口当的敲响，响的这件东西，唤做“报君知”，是瞎子卖卦的行头。暖雪等不及解完，慌忙检了裤腰",
+            "小厮，点灯照我往后面去登东厕。”王庆听了这句，连忙掣出那把[解]手尖刀，将身一堆儿蹲在那株梅树后。只听得呀的一声，"
+          ],
+          "frequency": "6",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s9",
+          "wangli_semantic_family": "2.2（远引申义）"
+        },
+        {
+          "definition": "分析，解释",
+          "example_column": "师者，所以传道受业解惑。",
+          "examples": [
+            "“格物”之义，前已详悉，牵合之疑，想已不俟复[解]矣。至于“多闻多见”，乃孔子因子张之务外好高，",
+            "《唐书》每删章奏。）多闻之旨不遵，慎言之训误[解]。若以形涉传疑，事通附会，含毫莫断，故牒难徵，谓当削去篇章，",
+            "安有据依，后世震于刘歆古文之名，压于君盛名之下，循用注[解]，立于学官，古文说盛行，而今文衰歇，于是尚书之义一变，"
+          ],
+          "frequency": "32",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s10",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "晓悟，明白",
+          "example_column": "其为惑也，终不解矣",
+          "examples": [
+            "不敢独伐其劳，如此者良臣也。三曰卑身贱体，夙兴夜寐，进贤不[解]，数称于往古之德行事以厉主意，庶几有益，以安国家社稷宗庙，",
+            "驰问先生。答曰：“吾昔居滁时，见诸生多务知[解]，口耳异同，无益于得，姑教之静坐；一时见光景，",
+            "崇至中书，方悸不自安，会力士宣事，因为言上意，崇且[解]且喜。"
+          ],
+          "frequency": "30",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s11",
+          "wangli_semantic_family": "3.1（远引申义）"
+        },
+        {
+          "definition": "辩解",
+          "example_column": "人有嘲雄以玄之尚白，雄解之，号曰解嘲。",
+          "examples": [
+            "人有嘲雄以玄之尚白，雄[解]之，号曰[解]嘲。",
+            "将军乃肯幸临况魏其侯，去安敢以服为[解]！",
+            "虽坚强之辩，不能为执事[解]也。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s12",
+          "wangli_semantic_family": "3.2（远引申义）"
+        },
+        {
+          "definition": "见解，见识",
+          "example_column": "融玄义无师法，而神解过人。",
+          "examples": [
+            "并易中卷为问答语，以付黄梅尹张君增刻之。庶几诳者不以知[解]承而惟以实体得，则无疑于是录矣。各靖丙辰夏四月，",
+            "垂三组，夸乡里，是三过也。失期内顾，以道恶为[解]，失尊尊之序，是四过也。欲请蜀刀，问君贾几何，",
+            "读者皆喜澄善问师善答，皆得闻所未闻。师曰：“原静所是知[解]上转，不得已与之逐节分疏：若信得良知，只在良知上用工，"
+          ],
+          "frequency": "9",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s13",
+          "wangli_semantic_family": "3.3（远引申义）"
+        },
+        {
+          "definition": "文体名。古代文体之一，旨在辩论解说。",
+          "example_column": "贤者著述曰传、曰记、曰章句、曰解、曰论、曰读。",
+          "examples": [
+            "贤者著述曰传、曰记、曰章句、曰[解]、曰论、曰读。",
+            "必皆临事摭实，有感而作，为论，为议，为书、疏、歌、诗、赞、颂、箴、[解]、铭、说之类，虽其目甚多，同归于道，皆谓之文也。",
+            "苴，读如租，昌黎《进学[解]》“补苴罅漏”。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s14",
+          "wangli_semantic_family": "3.4（远引申义）"
+        },
+        {
+          "definition": "开，开放",
+          "example_column": "雷之动也万物启，雨之润也万物解。",
+          "examples": [
+            "雷之动也万物启，雨之润也万物[解]。",
+            "佳、邳识几，严城[解]扉。",
+            "粉箨春苞[解]，红榴夏实初。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiě",
+          "sense_id": "s15",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "乐曲，诗歌的章节",
+          "example_column": "中国以一章为以解",
+          "examples": [
+            "中国以一章为以[解]",
+            "伧歌以一句为一[解]，中国以一章为一[解]。",
+            "余虽不知[解]数，然未尝不知起承转合也。以意逆之，其所谓解，当即古文家所为段落者是。"
+          ],
+          "frequency": "5",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s16",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "回次",
+          "example_column": "我恰才嘱咐了三回五解",
+          "examples": [
+            "我恰才嘱咐了三回五[解]",
+            "听夜雨无情，哨纱窗紧慢有三千[解]。"
+          ],
+          "frequency": "2",
+          "pos": "名",
+          "reading": "jiě",
+          "sense_id": "s17",
+          "wangli_semantic_family": "5.1（后起义）"
+        },
+        {
+          "definition": "发送，解送",
+          "example_column": "昔求府解释，侍郎为试官",
+          "examples": [
+            "昔求府[解]释，侍郎为试官",
+            "滈未尝举进士，而妄言已[解]，使天下谓无[解]及第，不已罔乎?",
+            "秦郎文字固超然，汉武凭虚意欲仙。底事秋来不得[解]？定中试与问诸天。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiè",
+          "sense_id": "s18",
+          "wangli_semantic_family": "6.0（后起义）"
+        },
+        {
+          "definition": "押送财物或犯人",
+          "example_column": "并鞑狗终不顺义的一千余人，俱俘[解]人夏都，献于夏王",
+          "examples": [
+            "并鞑狗终不顺义的一千余人，俱俘[解]人夏都，献于夏王",
+            "并生擒酗徒不知悔罪的三百人，并鞑狗终不顺义的一千余人，俱俘[解]人夏都，献于夏王。其余酗徒，酒醒了，便叫爷叫娘的，叫饶命的，",
+            "奉诏缚贼，何谓天子耶？”言讫，把暐缚之，与郭庆收兵，[解]暐回邺城，入见秦王坚。坚曰：“吾以兵到此，汝何不降，反逃走乎？"
+          ],
+          "frequency": "9",
+          "pos": "动",
+          "reading": "jiè",
+          "sense_id": "s19",
+          "wangli_semantic_family": "6.1（后起义）"
+        },
+        {
+          "definition": "典当，抵押",
+          "example_column": "江北人谓以物质钱为解库",
+          "examples": [
+            "江北人谓以物质钱为[解]库",
+            "咱待把三五百贯钱与他开个[解]库，撰些清闲饭吃，怎不快活?",
+            "亏他媳妇相看待，把衣服和钗梳都[解]。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "jiè",
+          "sense_id": "s20",
+          "wangli_semantic_family": "7.0（后起义）"
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w56"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "解",
+      "word_id": "w56"
+    },
+    {
+      "commit": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "id": "acsa:1113:w93",
+      "license": "README_NO_LICENSE_CITATION_REQUIRED",
+      "license_risk": true,
+      "pronunciation": "shi4",
+      "release_allowed": false,
+      "senses": [
+        {
+          "definition": "往，到……去",
+          "example_column": "逝将去女，适彼乐国。",
+          "examples": [
+            "[适]从何来，遽集于此！",
+            "[适]西阶东告于宾，遂搢扑，反位。",
+            "傲睨非吾土，踌躇[适]远嚣。"
+          ],
+          "frequency": "45",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s1",
+          "wangli_semantic_family": "1.0（本义）"
+        },
+        {
+          "definition": "归向，指向",
+          "example_column": "好恶不愆，民知所适，事无不济。",
+          "examples": [
+            "好恶不愆，民知所[适]，事无不济。",
+            "跖曰：“何[适]而无道邪？”",
+            "拚前而退,聚于户内。坐板排之,以叶[适]己,实帚于箕。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s2",
+          "wangli_semantic_family": "1.1（近引申义）"
+        },
+        {
+          "definition": "女子出嫁",
+          "example_column": "贫贱有此女，始适还家门。",
+          "examples": [
+            "朝[适]六合，夕守泥丸，坚执胎精，使心常勤。",
+            "臣笑邻之人有送 其妻[适]私家者，道见桑妇，悦而与言。",
+            "初，长广公主[适]赵慈景，生节"
+          ],
+          "frequency": "16",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s3",
+          "wangli_semantic_family": "2.0（远引申义）"
+        },
+        {
+          "definition": "符合，适合",
+          "example_column": "处分适兄意，那得自任专!",
+          "examples": [
+            "[适]我一箪孤客性，问人三十六峰名。",
+            "处分[适]兄意，那得自任专!",
+            "次殿所以为解息之处，凡[适]尊以不显为恭，以由隐为顺"
+          ],
+          "frequency": "34",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s4",
+          "wangli_semantic_family": "3.0（远引申义）"
+        },
+        {
+          "definition": "满足，使适合",
+          "example_column": "夫亏楚而益魏，攻楚而适秦，内嫁祸安国，此善事也。",
+          "examples": [
+            "夫亏楚而益魏，攻楚而[适]秦，内嫁祸安国，此善事也。",
+            "秦王贪狼暴虐,残贼天下,穷困万民,以[适]其欲也。",
+            "人君当功成之时，志骄意满，多用小人以[适]其欲。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s5",
+          "wangli_semantic_family": "3.1（远引申义）"
+        },
+        {
+          "definition": "舒适，闲适",
+          "example_column": "是芙蕖也者，无一时一刻不适耳目之观。",
+          "examples": [
+            "当时客自[适]，运去谁能矫。",
+            "何乃有馀[适]，只缘无过求。",
+            "或行或坐卧，体[适]心悠哉。"
+          ],
+          "frequency": "18",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s6",
+          "wangli_semantic_family": "4.0（远引申义）"
+        },
+        {
+          "definition": "正好，恰好",
+          "example_column": "适先生奓户入，闻两童子音琅琅然，不觉莞尔，连呼则则。",
+          "examples": [
+            "[适]大理国守臣安抚聂只陌丁驰驿表闻，尔邦有向风慕义之诚。",
+            "[适]君身体所服，何不恣君口腹所尝，冬被貂鼲温暖，夏当服绮罗轻凉。",
+            "[适]先生奓户入，闻两童子音琅琅然，不觉莞尔，连呼则则。"
+          ],
+          "frequency": "32",
+          "pos": "副",
+          "reading": "shì",
+          "sense_id": "s7",
+          "wangli_semantic_family": "5.0（远引申义）"
+        },
+        {
+          "definition": "刚刚，方才",
+          "example_column": "适得府君书，明日来迎汝。",
+          "examples": [
+            "[适]报魏王平蜀，得蜀金银五十万，当悉给尔等。",
+            "[适]得府君书，明日来迎汝。",
+            "[适]间咏秋千词，虽是流丽，或者是那日看过秋千，便已有此题咏，今日偶合着题目的。"
+          ],
+          "frequency": "28",
+          "pos": "副",
+          "reading": "shì",
+          "sense_id": "s8",
+          "wangli_semantic_family": "5.1（远引申义）"
+        },
+        {
+          "definition": "通“啻”，只，仅仅",
+          "example_column": "饮食之人无有失也，则口腹岂适为尺寸之肤哉？",
+          "examples": [
+            "饮食之人无有失也，则口腹岂[适]为尺寸之肤哉？",
+            "今臣之贤,不及曾子;而王之信臣,又未若曾子之母也。疑臣者不[适]三人,臣恐王为臣之投杼也。",
+            "子[适]知邪径之速,不虑失道之迷。昔伯成耦耕,不慕诸侯之荣;原宪桑枢,不易有官之宅。"
+          ],
+          "frequency": "4",
+          "pos": "副",
+          "reading": "chì",
+          "sense_id": "s9",
+          "wangli_semantic_family": "6.0（通假义）"
+        },
+        {
+          "definition": "专主，作主",
+          "example_column": "岂无膏沐，谁适为容？",
+          "examples": [
+            "岂无膏沐，谁[适]为容？",
+            "毛传：适，主也。",
+            "故贤君之治国也,[适]于不乱之术。贵爵,则上重,故赏功爵任而邪无所关。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "dí",
+          "sense_id": "s10",
+          "wangli_semantic_family": "7.0（远引申义）"
+        },
+        {
+          "definition": "通“嫡，宗法制度下指家庭的正支，与“庶”相对",
+          "example_column": "有嫡子者无嫡孙。",
+          "examples": [
+            "有适子者无适孙，此士礼耳。",
+            "天位殷[适],使不挟四方。",
+            "敬重功勋,殊别[适]庶。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "dí",
+          "sense_id": "s11",
+          "wangli_semantic_family": "8.0（通假义）"
+        },
+        {
+          "definition": "厚，重，亲近",
+          "example_column": "君子之于天下也，无适也，无莫也，义之与比。",
+          "examples": [
+            "君子之于天下也，无[适]也，无莫也，义之与比。",
+            "范宁曰:‘[适]莫，犹厚薄也。……君子与人，无有偏颇厚薄，唯仁义是亲也。’",
+            "时，潁川荀爽、贾彪,虽俱知名而不相能,燮 并交二子,情无[适]莫,世称其平正。"
+          ],
+          "frequency": "7",
+          "pos": "形",
+          "reading": "dí",
+          "sense_id": "s12",
+          "wangli_semantic_family": "9.0（远引申义）"
+        },
+        {
+          "definition": "目标，对象",
+          "example_column": "奉宪之吏，莫适讨捕，踪迹不顾，主名不立。",
+          "examples": [
+            "奉宪之吏，莫[适]讨捕，踪迹不顾，主名不立。"
+          ],
+          "frequency": "1",
+          "pos": "名",
+          "reading": "dí",
+          "sense_id": "s13",
+          "wangli_semantic_family": "10.0（后起义）"
+        },
+        {
+          "definition": "通“敌”，匹敌，相当",
+          "example_column": "大夫讣于同国，适者曰某不禄。",
+          "examples": [
+            "大夫讣于同国，[适]者曰某不禄。",
+            "公子欲辞,子犯曰:“天命也,君其飨之。亡人而国荐之,非[适]而君设之,非天,谁启之心!”",
+            "有天子在,诸侯不得专地,不得专封,不得专执天子之大夫,不得舞天子之乐,不得致天子之赋,不得[适]天子之贵。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "dí",
+          "sense_id": "s14",
+          "wangli_semantic_family": "11.0（通假义）"
+        },
+        {
+          "definition": "通“敌”，敌人",
+          "example_column": "适不得与我战者，膠其所之也。",
+          "examples": [
+            "[适]不得与我战者，膠其所之也。",
+            "不然,则有深怨于[适]而有大功于上;不然则赏明可信而罚严足畏也。",
+            "能使[适]至者，利之也。"
+          ],
+          "frequency": "4",
+          "pos": "名",
+          "reading": "dí",
+          "sense_id": "s15",
+          "wangli_semantic_family": "11.1（通假义）"
+        },
+        {
+          "definition": "通“敌”，抵挡",
+          "example_column": "群臣百官皆畔，不适。",
+          "examples": [
+            "群臣百官皆畔，不[适]。"
+          ],
+          "frequency": "1",
+          "pos": "动",
+          "reading": "dí",
+          "sense_id": "s16",
+          "wangli_semantic_family": "11.2（通假义）"
+        },
+        {
+          "definition": "通“谪”，谴责，惩罚",
+          "example_column": "发闾左适戍渔阳九百人。",
+          "examples": [
+            "而余公[适]亦有成功于南方，执事与蔡公复相继登于朝",
+            "发闾左[适]戍渔阳九百人。",
+            "又以[适]去，竟不自得。"
+          ],
+          "frequency": "7",
+          "pos": "动",
+          "reading": "zhé",
+          "sense_id": "s17",
+          "wangli_semantic_family": "12.0（通假义）"
+        },
+        {
+          "definition": "通“惕”，【适适】惊恐的样子",
+          "example_column": "适适然惊，规规然自失也。",
+          "examples": [
+            "[适][适]然惊，规规然自失也。",
+            "[适适]，惊怖之容。",
+            "[适适]、规规，皆惊视自失貌。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "tì",
+          "sense_id": "s18",
+          "wangli_semantic_family": "13.0（通假义）"
+        },
+        {
+          "definition": "调节，节制",
+          "example_column": "能节宫室，适车舆以实藏，则国必富。",
+          "examples": [
+            "能节宫室，[适]车舆以实藏，则国必富。",
+            "四时不和不能调,岁谷不孰不能[适]。",
+            "凡治病必察其下，[适]其脉，观其意志，与其病也。"
+          ],
+          "frequency": "5",
+          "pos": "动",
+          "reading": "shì",
+          "sense_id": "s19",
+          "wangli_semantic_family": "14.0（偏僻义）"
+        },
+        {
+          "definition": "善，美好",
+          "example_column": "瑕适并见，情也。",
+          "examples": [
+            "瑕[适]并见，情也。",
+            "[适]者，善也。凡物调[适]谓之[适]，得意便安亦谓之[适]，皆善之意。",
+            "[适],玉之美泽调[适]之处也。"
+          ],
+          "frequency": "5",
+          "pos": "形",
+          "reading": "shì",
+          "sense_id": "s20",
+          "wangli_semantic_family": "15.0（偏僻义）"
+        }
+      ],
+      "source_id": "iris2hu_ancient_chinese_sense_annotation",
+      "source_locator": {
+        "file": "1113_icip_ancient_chinese_annotation_corpus.xlsx",
+        "sheets": [
+          "词语表",
+          "义项表",
+          "语料库"
+        ],
+        "word_id": "w93"
+      },
+      "version": "789512e9dbd7245732393e70e807b0e2c6360944",
+      "word": "适",
+      "word_id": "w93"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

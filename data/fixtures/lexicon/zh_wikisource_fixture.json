@@ -1,0 +1,43 @@
+{
+  "fixture_only": true,
+  "fixture_notice": "DS-004 本地格式夹具：节选/自拟测试文本，不是中文维基文库真实转储，禁止发布。",
+  "snapshot": {
+    "source_id": "zh_wikisource",
+    "version": "fixture-2026-12-30",
+    "license_id": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved_at": "2026-12-30T10:00:00Z"
+  },
+  "pages": [
+    {
+      "page_id": "fixture-shuowen-yi",
+      "work": "说文解字",
+      "section": "一部",
+      "author": "许慎",
+      "revision": "oldid-fixture-shuowen-yi-001",
+      "headword": "一",
+      "url": "https://zh.wikisource.org/wiki/Fixture/Shuowen_Jiezi_Yi",
+      "text": "惟初太始，道立于一，造分天地，化成万物。"
+    },
+    {
+      "page_id": "fixture-shuowen-ri",
+      "work": "说文解字",
+      "section": "日部",
+      "author": "许慎",
+      "revision": "oldid-fixture-shuowen-ri-001",
+      "headword": "日",
+      "url": "https://zh.wikisource.org/wiki/Fixture/Shuowen_Jiezi_Ri",
+      "text": "日，实也。太阳之精不亏。"
+    },
+    {
+      "page_id": "fixture-shuowen-shan",
+      "work": "说文解字",
+      "section": "山部",
+      "author": "许慎",
+      "revision": "oldid-fixture-shuowen-shan-001",
+      "headword": "山",
+      "url": "https://zh.wikisource.org/wiki/Fixture/Shuowen_Jiezi_Shan",
+      "text": "山，宣也。宣气散，生万物，有石而高。"
+    }
+  ]
+}

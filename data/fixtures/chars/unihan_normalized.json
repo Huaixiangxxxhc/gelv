@@ -1,0 +1,336 @@
+[
+  {
+    "char": "一",
+    "dataset_version": {
+      "id": "chars-unihan-fixture",
+      "schema_version": "1.0.0",
+      "version": "15.1.0-fixture"
+    },
+    "readings": [
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "yī",
+        "pinyin_numeric": "yi1",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "平",
+        "tone_class": "阴平"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "sources": [
+      {
+        "license": "Unicode-3.0",
+        "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+        "source_id": "unicode_unihan",
+        "title": "Unicode Han Database (Unihan)",
+        "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+        "version": "15.1.0"
+      }
+    ],
+    "unicode": "U+4E00",
+    "variants": []
+  },
+  {
+    "char": "女",
+    "dataset_version": {
+      "id": "chars-unihan-fixture",
+      "schema_version": "1.0.0",
+      "version": "15.1.0-fixture"
+    },
+    "readings": [
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "nǚ",
+        "pinyin_numeric": "nü3",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "仄",
+        "tone_class": "上声"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "sources": [
+      {
+        "license": "Unicode-3.0",
+        "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+        "source_id": "unicode_unihan",
+        "title": "Unicode Han Database (Unihan)",
+        "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+        "version": "15.1.0"
+      }
+    ],
+    "unicode": "U+5973",
+    "variants": []
+  },
+  {
+    "char": "山",
+    "dataset_version": {
+      "id": "chars-unihan-fixture",
+      "schema_version": "1.0.0",
+      "version": "15.1.0-fixture"
+    },
+    "readings": [
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "shān",
+        "pinyin_numeric": "shan1",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "平",
+        "tone_class": "阴平"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "sources": [
+      {
+        "license": "Unicode-3.0",
+        "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+        "source_id": "unicode_unihan",
+        "title": "Unicode Han Database (Unihan)",
+        "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+        "version": "15.1.0"
+      }
+    ],
+    "unicode": "U+5C71",
+    "variants": []
+  },
+  {
+    "char": "日",
+    "dataset_version": {
+      "id": "chars-unihan-fixture",
+      "schema_version": "1.0.0",
+      "version": "15.1.0-fixture"
+    },
+    "readings": [
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "rì",
+        "pinyin_numeric": "ri4",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "仄",
+        "tone_class": "去声"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "sources": [
+      {
+        "license": "Unicode-3.0",
+        "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+        "source_id": "unicode_unihan",
+        "title": "Unicode Han Database (Unihan)",
+        "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+        "version": "15.1.0"
+      }
+    ],
+    "unicode": "U+65E5",
+    "variants": []
+  },
+  {
+    "char": "白",
+    "dataset_version": {
+      "id": "chars-unihan-fixture",
+      "schema_version": "1.0.0",
+      "version": "15.1.0-fixture"
+    },
+    "readings": [
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "bái",
+        "pinyin_numeric": "bai2",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "平",
+        "tone_class": "阳平"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "sources": [
+      {
+        "license": "Unicode-3.0",
+        "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+        "source_id": "unicode_unihan",
+        "title": "Unicode Han Database (Unihan)",
+        "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+        "version": "15.1.0"
+      }
+    ],
+    "unicode": "U+767D",
+    "variants": []
+  },
+  {
+    "char": "看",
+    "dataset_version": {
+      "id": "chars-unihan-fixture",
+      "schema_version": "1.0.0",
+      "version": "15.1.0-fixture"
+    },
+    "readings": [
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "kàn",
+        "pinyin_numeric": "kan4",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "仄",
+        "tone_class": "去声"
+      },
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "kān",
+        "pinyin_numeric": "kan1",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "平",
+        "tone_class": "阴平"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "sources": [
+      {
+        "license": "Unicode-3.0",
+        "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+        "source_id": "unicode_unihan",
+        "title": "Unicode Han Database (Unihan)",
+        "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+        "version": "15.1.0"
+      }
+    ],
+    "unicode": "U+770B",
+    "variants": [
+      "㸔"
+    ]
+  },
+  {
+    "char": "露",
+    "dataset_version": {
+      "id": "chars-unihan-fixture",
+      "schema_version": "1.0.0",
+      "version": "15.1.0-fixture"
+    },
+    "readings": [
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "lù",
+        "pinyin_numeric": "lu4",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "仄",
+        "tone_class": "去声"
+      },
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "lòu",
+        "pinyin_numeric": "lou4",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "仄",
+        "tone_class": "去声"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "sources": [
+      {
+        "license": "Unicode-3.0",
+        "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+        "source_id": "unicode_unihan",
+        "title": "Unicode Han Database (Unihan)",
+        "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+        "version": "15.1.0"
+      }
+    ],
+    "unicode": "U+9732",
+    "variants": []
+  },
+  {
+    "char": "馬",
+    "dataset_version": {
+      "id": "chars-unihan-fixture",
+      "schema_version": "1.0.0",
+      "version": "15.1.0-fixture"
+    },
+    "readings": [
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "mǎ",
+        "pinyin_numeric": "ma3",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "仄",
+        "tone_class": "上声"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "sources": [
+      {
+        "license": "Unicode-3.0",
+        "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+        "source_id": "unicode_unihan",
+        "title": "Unicode Han Database (Unihan)",
+        "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+        "version": "15.1.0"
+      }
+    ],
+    "unicode": "U+99AC",
+    "variants": [
+      "马"
+    ]
+  },
+  {
+    "char": "马",
+    "dataset_version": {
+      "id": "chars-unihan-fixture",
+      "schema_version": "1.0.0",
+      "version": "15.1.0-fixture"
+    },
+    "readings": [
+      {
+        "meaning_tags": [
+          "平仄为今音推导，入声与平水韵韵部待韵表数据接入后复核"
+        ],
+        "pinyin": "mǎ",
+        "pinyin_numeric": "ma3",
+        "review_status": "pending",
+        "source_id": "unicode_unihan",
+        "tone": "仄",
+        "tone_class": "上声"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "sources": [
+      {
+        "license": "Unicode-3.0",
+        "snapshot": "sha256:69c5d14e2db59704c3fd3fd4ed886ab645db5e3448d1e8ec26c9af5b6ce7a9f7",
+        "source_id": "unicode_unihan",
+        "title": "Unicode Han Database (Unihan)",
+        "url": "https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip",
+        "version": "15.1.0"
+      }
+    ],
+    "unicode": "U+9A6C",
+    "variants": [
+      "馬"
+    ]
+  }
+]

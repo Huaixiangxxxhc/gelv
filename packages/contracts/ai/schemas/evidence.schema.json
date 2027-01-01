@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.gelv.local/ai/evidence.schema.json",
+  "title": "证据引用记录",
+  "description": "单条可追溯证据；外部内容必须标记为 untrusted_external 并启用指令隔离。",
+  "$ref": "https://schemas.gelv.local/ai/common.schema.json#/$defs/evidence"
+}

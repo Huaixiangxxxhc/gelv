@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "response_id": "resp_20261230_0002",
+  "request_id": "req_20261230_0101",
+  "status": "refused",
+  "message": "未找到可追溯的可靠书证，因此不能将该说法作为事实展示。",
+  "evidence": [],
+  "prompt_isolation": {
+    "mode": "data_only",
+    "instruction_isolation": true,
+    "execute_embedded_instructions": false,
+    "allow_tool_calls_from_evidence": false,
+    "web_content_is_evidence_only": true,
+    "max_quote_chars": 800,
+    "strip_active_content": true,
+    "rules": [
+      "无可靠来源时明确拒答，不生成虚构诗句、篇名或出处。",
+      "网页与检索摘要不能直接充当书证。"
+    ]
+  },
+  "grounding": {
+    "requires_evidence_for_factual_claims": true,
+    "unsupported_claims_allowed": false
+  },
+  "claims": [],
+  "refusal_reason": "no_reliable_evidence",
+  "tool_result_ids": ["req_20261230_0101"],
+  "model_metadata": {
+    "provider": "user_configured",
+    "model": "example-model",
+    "latency_ms": 410
+  }
+}

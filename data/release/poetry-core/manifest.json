@@ -1,0 +1,184 @@
+{
+  "checksum": "sha256:a7f7c5d9c3c3d7719db1f64a861897fd727d9d85f01882167e10d59a93295fe1",
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "min_core_version": "0.1.0"
+  },
+  "components": [
+    {
+      "checksum": "sha256:d81ec214f31b9ffe7ddd4904c5ff40327c7b7390aa2c9a0cbbfe88ff57da4877",
+      "kind": "rhyme_table",
+      "license": "project-fixture",
+      "name": "rhyme_ping_shui_106",
+      "path": "components/rhyme_ping_shui_106.json",
+      "source_ids": [
+        "project_curated_rhyme_rules"
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:7d66b3445a2c63129c6221b5bbd5e3c45cc7b7e951babd0f994d4518d21d2630",
+      "kind": "spectrum",
+      "license": "public-domain-fixture",
+      "name": "ci_spectrum_fixture",
+      "path": "components/spectrum_ci_fixture.json",
+      "source_ids": [
+        "licensed_spectrum_books_candidate"
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:17e987538f1b10e49019ee843738f68b1a25e83e88d86fb712e8467d349439e2",
+      "kind": "char_reading",
+      "license": "Unicode-3.0",
+      "name": "chars_unihan_fixture",
+      "path": "components/chars_unihan.json",
+      "source_ids": [
+        "unicode_unihan"
+      ],
+      "version": "fixture-15.1.0"
+    },
+    {
+      "checksum": "sha256:79bff9f5c2ca82be67ac9587b3e88303cccdfbf2134606da69ba3c7df5ccda6e",
+      "kind": "poetry",
+      "license": "Apache-2.0 AND MIT",
+      "name": "poetry_fixture",
+      "path": "components/poetry_normalized.json",
+      "source_ids": [
+        "shici_puppylab",
+        "chinese_poetry"
+      ],
+      "version": "fixture-2026-12-29"
+    },
+    {
+      "checksum": "sha256:a1245956d164b76de1136b2cdbc19eb38dc5cea7a13e92b7949c37deed6700b7",
+      "kind": "lexicon",
+      "license": "CC-BY-SA-4.0",
+      "name": "lexicon_original_layer",
+      "path": "components/lexicon_original_layer.json",
+      "source_ids": [
+        "zh_wikisource"
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:bb22a528ec0d0047b2fbee795229cf82145cb90dfbfde477196571e6a5bad8a6",
+      "kind": "lexicon",
+      "license": "CC-BY-SA-4.0",
+      "name": "lexicon_curated_layer",
+      "path": "components/lexicon_curated_layer.json",
+      "source_ids": [
+        "zh_wiktionary",
+        "zh_wikisource"
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:012aa1f389a5b124360288a4684f71937306561e3c1318395fe7399777ad3afa",
+      "kind": "lexicon",
+      "license": "CC-BY-SA-4.0",
+      "name": "lexicon_evidence",
+      "path": "components/lexicon_evidence.json",
+      "source_ids": [
+        "zh_wikisource",
+        "zh_wiktionary"
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:2faeb1cda8f8062fb55b0fbd452b05cbe638996fabcf8467aa7a1db8553f3a31",
+      "kind": "allusion",
+      "license": "CC-BY-SA-4.0",
+      "name": "allusion_fixture",
+      "path": "components/allusion_normalized.json",
+      "source_ids": [
+        "zh_wikisource"
+      ],
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "checksum": "sha256:4cbf6acc8585627308e661f4172bdb28202d2c58a1af9fb079899a3931ea6266",
+      "kind": "other",
+      "license": "MIT AND CC-BY-SA-4.0",
+      "name": "tongjiazi_fixture",
+      "path": "components/tongjiazi_normalized.json",
+      "source_ids": [
+        "tongjiazi_resources",
+        "zh_wikisource"
+      ],
+      "version": "fixture-2026-12-30"
+    }
+  ],
+  "contract_version": "1.0.0",
+  "created_at": "2026-12-30",
+  "dataset_id": "poetry-core",
+  "name": "诗词格律核心数据集（release candidate 夹具包）",
+  "notes": "release_status=published；包含项目自拟/公有领域夹具，已按用户授权完成许可签字（人工校勘签另记于 review_records）。",
+  "release_channel": "beta",
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "license": "Apache-2.0 AND MIT",
+      "snapshot": "fixture-baseline:data/manifests/poetry/normalized-works.json; registry commit b8594f81a89752241442f2ce267d6f66f96704ee not fetched",
+      "source_id": "chinese_poetry",
+      "title": "chinese-poetry/chinese-poetry",
+      "url": "https://github.com/chinese-poetry/chinese-poetry",
+      "version": "fixture-2026-12-29"
+    },
+    {
+      "license": "public-domain-fixture",
+      "snapshot": "fixture-baseline:crates/metre-ext/tests/fixtures/ci_spectrum.json; upstream edition not fetched",
+      "source_id": "licensed_spectrum_books_candidate",
+      "title": "获授权词谱（待登记谱书）",
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "license": "project-fixture",
+      "snapshot": "fixture-baseline:project-local-2026-12-30",
+      "source_id": "project_curated_rhyme_rules",
+      "title": "本项目自建韵表/规则表（待定开放许可）",
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "license": "Apache-2.0 AND MIT",
+      "snapshot": "local-clone-commit:ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+      "source_id": "shici_puppylab",
+      "title": "michaelliao/shici.puppylab.org",
+      "url": "https://github.com/michaelliao/shici.puppylab.org",
+      "version": "fixture-2026-12-29"
+    },
+    {
+      "license": "MIT AND CC-BY-SA-4.0",
+      "snapshot": "fixture-baseline:data/fixtures/allusion/tongjiazi_fixture.json; registry commit ac5273e854724ef33b8912e050afb984695a1065 not fetched",
+      "source_id": "tongjiazi_resources",
+      "title": "通假字资源库",
+      "url": "https://github.com/frederick-wang/tongjiazi-resources",
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "license": "Unicode-3.0",
+      "snapshot": "fixture-baseline:data/fixtures/chars/unihan_normalized.json; fixture-15.1.0; official archive not fetched",
+      "source_id": "unicode_unihan",
+      "title": "Unicode Unihan",
+      "url": "https://www.unicode.org/charts/unihan.html",
+      "version": "fixture-15.1.0"
+    },
+    {
+      "license": "CC-BY-SA-4.0",
+      "snapshot": "fixture-baseline:data/fixtures/lexicon & data/fixtures/allusion; official dump not fetched",
+      "source_id": "zh_wikisource",
+      "title": "中文维基文库",
+      "url": "https://zh.wikisource.org/",
+      "version": "fixture-2026-12-30"
+    },
+    {
+      "license": "CC-BY-SA-4.0",
+      "snapshot": "fixture-baseline:data/fixtures/lexicon; official dump not fetched",
+      "source_id": "zh_wiktionary",
+      "title": "中文维基词典",
+      "url": "https://zh.wiktionary.org/",
+      "version": "fixture-2026-12-30"
+    }
+  ],
+  "version": "release-candidate-2026-12-30"
+}

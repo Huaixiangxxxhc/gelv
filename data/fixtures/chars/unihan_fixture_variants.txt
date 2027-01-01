@@ -1,0 +1,5 @@
+# Fixture-only synthetic excerpt for DS-003. Not fetched from Unicode.
+# Intended Unicode version: 15.1.0
+U+770B	kSemanticVariant	U+3E14
+U+9A6C	kTraditionalVariant	U+99AC
+U+99AC	kSimplifiedVariant	U+9A6C

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "request_id": "req_invalid_error_001",
+  "status": "error",
+  "tool": "spectra",
+  "error": {
+    "code": "TOOL_UNAVAILABLE",
+    "message": "缺少 retryable 和 details 的错误负例。"
+  },
+  "evidence": [],
+  "prompt_isolation": {
+    "mode": "data_only",
+    "instruction_isolation": true,
+    "execute_embedded_instructions": false,
+    "allow_tool_calls_from_evidence": false,
+    "web_content_is_evidence_only": true,
+    "max_quote_chars": 800,
+    "strip_active_content": true,
+    "rules": ["错误结构必须完整。"]
+  },
+  "meta": {
+    "duration_ms": 10
+  }
+}

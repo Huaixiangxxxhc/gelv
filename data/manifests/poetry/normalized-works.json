@@ -1,0 +1,125 @@
+{
+  "dataset": {
+    "dataset_id": "poetry-local-fixtures",
+    "dataset_version": "fixture-2026-12-29",
+    "description": "DS-002 本地格式夹具规范化结果，用于验证字段、稳定 ID 和可重复构建。",
+    "fixture_only": true,
+    "release_allowed": false,
+    "release_note": "仅含模拟输入与公有领域示例，不包含真实上游抓取结果，禁止发布。"
+  },
+  "records": [
+    {
+      "author": "李白",
+      "dynasty": "唐",
+      "genre": "诗",
+      "id": "poem_35c8b332ac07581330a9",
+      "lines": [
+        "床前明月光，",
+        "疑是地上霜。",
+        "举头望明月，",
+        "低头思故乡。"
+      ],
+      "source": {
+        "fixture_only": true,
+        "license": {
+          "id": "MIT",
+          "name": "MIT License",
+          "status": "clear",
+          "url": "https://spdx.org/licenses/MIT.html"
+        },
+        "snapshot_commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+        "source_file": "data/fixtures/poetry/chinese_poetry/fixture_snapshot.json",
+        "source_id": "chinese_poetry",
+        "source_item_id": "fixture-chinese-poetry-jingyesi",
+        "version": "fixture-2026-12-29"
+      },
+      "text": "床前明月光，\n疑是地上霜。\n举头望明月，\n低头思故乡。",
+      "title": "静夜思",
+      "work_id": "work_d824853a900403d7160c"
+    },
+    {
+      "author": "王维",
+      "dynasty": "唐",
+      "genre": "诗",
+      "id": "poem_1d23ecf6a1d99923a9a9",
+      "lines": [
+        "空山不见人，",
+        "但闻人语响。",
+        "返景入深林，",
+        "复照青苔上。"
+      ],
+      "source": {
+        "fixture_only": true,
+        "license": {
+          "id": "MIT",
+          "name": "MIT License",
+          "status": "clear",
+          "url": "https://spdx.org/licenses/MIT.html"
+        },
+        "snapshot_commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+        "source_file": "data/fixtures/poetry/chinese_poetry/fixture_snapshot.json",
+        "source_id": "chinese_poetry",
+        "source_item_id": "fixture-chinese-poetry-luzhai",
+        "version": "fixture-2026-12-29"
+      },
+      "text": "空山不见人，\n但闻人语响。\n返景入深林，\n复照青苔上。",
+      "title": "鹿柴",
+      "work_id": "work_33a9418d28fca58bade9"
+    },
+    {
+      "author": "李白",
+      "dynasty": "唐",
+      "genre": "诗",
+      "id": "poem_1fe5032f9791f4934819",
+      "lines": [
+        "床前明月光，疑是地上霜。",
+        "举头望明月，低头思故乡。"
+      ],
+      "source": {
+        "fixture_only": true,
+        "license": {
+          "id": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "status": "clear",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "snapshot_commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "source_file": "data/fixtures/poetry/shici_puppylab/fixture_snapshot.json",
+        "source_id": "shici_puppylab",
+        "source_item_id": "fixture-puppylab-jingyesi",
+        "version": "fixture-2026-12-29"
+      },
+      "text": "床前明月光，疑是地上霜。\n举头望明月，低头思故乡。",
+      "title": "静夜思",
+      "work_id": "work_d824853a900403d7160c"
+    },
+    {
+      "author": "王维",
+      "dynasty": "唐",
+      "genre": "诗",
+      "id": "poem_293dae7c523b2c390f17",
+      "lines": [
+        "空山不见人，但闻人语响。",
+        "返景入深林，复照青苔上。"
+      ],
+      "source": {
+        "fixture_only": true,
+        "license": {
+          "id": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "status": "clear",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "snapshot_commit": "ab5114f79a1d3d9bab0e3f77fb66b975ff07e6ba",
+        "source_file": "data/fixtures/poetry/shici_puppylab/fixture_snapshot.json",
+        "source_id": "shici_puppylab",
+        "source_item_id": "fixture-puppylab-luzhai",
+        "version": "fixture-2026-12-29"
+      },
+      "text": "空山不见人，但闻人语响。\n返景入深林，复照青苔上。",
+      "title": "鹿柴",
+      "work_id": "work_33a9418d28fca58bade9"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

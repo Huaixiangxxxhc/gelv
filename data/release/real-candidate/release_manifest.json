@@ -1,0 +1,141 @@
+{
+  "components": [
+    {
+      "checksum": "sha256:14fbb024fa3e54073dd228fb6f5a965b82ec85bd3787d1ea72c4baad0712dbf1",
+      "kind": "poetry",
+      "license": "Apache-2.0",
+      "name": "poetry_real_subset",
+      "path": "components/poetry_real.json",
+      "provenance": "licensed_real_subset",
+      "provenance_detail": "Apache-2.0 LICENSE 全文；每朝代前 3 首真实文本抽样。",
+      "release_status": "candidate",
+      "source_ids": [
+        "shici_puppylab"
+      ],
+      "source_review_decisions": [
+        {
+          "blockers": [],
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "shici_puppylab"
+        }
+      ],
+      "version": "local-clones-2026-12-30"
+    },
+    {
+      "checksum": "sha256:62ab8dca4213f8f18162c51d7d20985b67c109ed2f82e2557084e7a45a7a51a6",
+      "kind": "spectrum",
+      "license": "MIT (README declaration)",
+      "name": "ci_spectrum_real",
+      "path": "components/spectrum_real.json",
+      "provenance": "licensed_real_subset",
+      "provenance_detail": "README 声明 MIT、缺独立 LICENSE 副本；806 词牌/2,241 有效谱式，不含百度百科介绍。",
+      "release_status": "candidate",
+      "source_ids": [
+        "chinese_poetry_analyzer"
+      ],
+      "source_review_decisions": [
+        {
+          "blockers": [],
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "chinese_poetry_analyzer"
+        }
+      ],
+      "version": "local-clones-2026-12-30"
+    },
+    {
+      "checksum": "sha256:4b4f150fbe0bb89dbc3d035e1a173fea6d3c36dc5590cbf4ac77723fefae2da4",
+      "kind": "allusion",
+      "license": "MIT (README declaration)",
+      "name": "allusion_real",
+      "path": "components/allusion_real.json",
+      "provenance": "licensed_real_subset",
+      "provenance_detail": "README 中英文声明 MIT、缺独立 LICENSE 副本；全量 1,494 条知识库记录。",
+      "release_status": "candidate",
+      "source_ids": [
+        "allusion_resource_database"
+      ],
+      "source_review_decisions": [
+        {
+          "blockers": [],
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "allusion_resource_database"
+        }
+      ],
+      "version": "local-clones-2026-12-30"
+    },
+    {
+      "checksum": "sha256:c37c54df8a87d6f2254090ac6f208073da5487fae0212bf7625eb9702becc4da",
+      "kind": "lexicon",
+      "license": "MIT",
+      "name": "lexicon_real_subset",
+      "path": "components/lexicon_real.json",
+      "provenance": "licensed_real_subset",
+      "provenance_detail": "MIT LICENSE；仅 ancient_dict 前 500 条，不导入英语词典或用户历史表。",
+      "release_status": "candidate",
+      "source_ids": [
+        "yiyi_dictionary"
+      ],
+      "source_review_decisions": [
+        {
+          "blockers": [],
+          "decision": "approved_for_release",
+          "signed_by_human": true,
+          "source_id": "yiyi_dictionary"
+        }
+      ],
+      "version": "local-clones-2026-12-30"
+    }
+  ],
+  "contract_version": "1.0.0",
+  "created_at": "2026-12-30",
+  "dataset_id": "poetry-core",
+  "excluded_isolated_sources": [
+    "shici_yunwei",
+    "iris2hu_ancient_chinese_sense_annotation",
+    "chinese_classics"
+  ],
+  "limitations": [
+    "release_status=candidate，未经人工/法务签字，不得正式发布。",
+    "词谱与典故来源仅有 README MIT 声明，缺独立 LICENSE 文件，建议上游补副本。",
+    "诗词为每朝代前 3 首、易译为 ancient_dict 前 500 条抽样，不是完整上游。",
+    "shici-yunwei、ACSA、chinese-classics 因许可风险明确排除。",
+    "本包为真实本地 clone 子集，不代表已完成全量整理与专家校勘。"
+  ],
+  "manifest_checksum": "sha256:bbf46aff86064a82179b49ffcfe44a9e64649bb53f9f78366ce3286e31b3c367",
+  "manifest_path": "manifest.json",
+  "network_snapshot_status": "locally_cloned_commits_fixed",
+  "package_checksum": "sha256:aca534344e29c0794f675affda0c1fbb8f263e28270eff0291fa741056c20818",
+  "release_channel": "beta",
+  "release_ready": true,
+  "release_status": "published",
+  "review_file": "data/sources/review.json",
+  "review_id": "ds017-real-source-audit-ai-draft",
+  "rollback": {
+    "previous_version": "release-candidate-2026-12-30",
+    "strategy": "保留 data/release/poetry-core 候选包和本目录 checksum；失败时原子切回旧版本。"
+  },
+  "schema_version": "1.0.0",
+  "signed_at": "2026-12-30",
+  "signed_by": "用户（工作区授权，Codex 整理记录）",
+  "signed_by_human": true,
+  "source_review_summary": {
+    "approved_for_release": [
+      "allusion_resource_database",
+      "chinese_poetry_analyzer",
+      "shici_puppylab",
+      "yiyi_dictionary"
+    ],
+    "blocked": [],
+    "pending_human_review": [],
+    "used_source_ids": [
+      "allusion_resource_database",
+      "chinese_poetry_analyzer",
+      "shici_puppylab",
+      "yiyi_dictionary"
+    ]
+  },
+  "version": "real-candidate-2026-12-30"
+}

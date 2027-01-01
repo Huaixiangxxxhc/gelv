@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "book": {
+    "id": "qinding_cipu",
+    "name": "钦定词谱",
+    "dynasty": "清",
+    "year": 1715,
+    "edition": "四库全书本（测试夹具）",
+    "source_id": "qinding_cipu",
+    "license": "public-domain"
+  },
+  "genre": "ci",
+  "tunes": [
+    {
+      "id": "ci.tune.yijiangnan",
+      "name": "忆江南",
+      "aliases": ["望江南", "江南好"],
+      "category": "小令",
+      "variants": [
+        {
+          "id": "ci.yijiangnan.zhengti",
+          "name": "正体",
+          "is_standard": true,
+          "sections": 1,
+          "line_count": 5,
+          "char_count": 27,
+          "rhyme_type": "平韵",
+          "lines": [
+            {
+              "index": 1,
+              "section": 1,
+              "pattern": "平平仄",
+              "slots": ["平", "平", "仄"],
+              "rhyme": { "type": "平", "system": "cilin", "group": "第七部" }
+            },
+            {
+              "index": 2,
+              "section": 1,
+              "pattern": "平仄仄平平",
+              "slots": ["平", "仄", "仄", "平", "平"],
+              "rhyme": { "type": "平", "system": "cilin", "group": "第七部", "positions": [4] }
+            },
+            {
+              "index": 3,
+              "section": 1,
+              "pattern": "仄仄平平平仄仄",
+              "slots": ["仄", "仄", "平", "平", "平", "仄", "仄"]
+            },
+            {
+              "index": 4,
+              "section": 1,
+              "pattern": "平平平仄仄平平",
+              "slots": ["平", "平", "平", "仄", "仄", "平", "平"],
+              "rhyme": { "type": "平", "system": "cilin", "group": "第七部", "positions": [6] }
+            },
+            {
+              "index": 5,
+              "section": 1,
+              "pattern": "平仄仄平平",
+              "slots": ["平", "仄", "仄", "平", "平"],
+              "rhyme": { "type": "平", "system": "cilin", "group": "第七部", "positions": [4] }
+            }
+          ],
+          "source_ids": ["qinding_cipu", "cilin_zhengzheng"],
+          "example_works": ["白居易《忆江南·江南好》"],
+          "notes": "契约测试样例；入库前需按原谱校勘并补齐可平可仄标注。"
+        }
+      ]
+    }
+  ]
+}
