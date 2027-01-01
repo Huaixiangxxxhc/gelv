@@ -8,18 +8,19 @@
   },
   "gate_report": {
     "allowed_fixture_source_ids": [
+      "allusion_resource_database",
       "tongjiazi_resources",
       "zh_wikisource"
     ],
     "path": "data/fixtures/allusion/allusion_gate_report.json",
-    "sha256": "10f9559d038d8cc275a6b7110356dc46c53ba2442b5f3961859081ec32bbc9d4",
+    "sha256": "b8abf4cdd930989b448c707f6762a84894977cf3c4165813eaff9a1796de9706",
     "summary": {
-      "allowed_candidate_count": 2,
+      "allowed_candidate_count": 3,
       "candidate_count": 3,
-      "denied_candidate_count": 1,
-      "denied_data_entry_count": 19,
-      "eligible_data_entry_count": 9,
-      "registry_data_entry_count": 28
+      "denied_candidate_count": 0,
+      "denied_data_entry_count": 21,
+      "eligible_data_entry_count": 12,
+      "registry_data_entry_count": 33
     }
   },
   "inputs": [
@@ -45,17 +46,17 @@
   },
   "limitations": [
     "本地夹具只使用公有领域短句和自拟通假关系，不代表真实 Upstream 快照。",
-    "allusion_resource_database 已被门禁拒绝，未进入任何夹具、证据或输出。",
+    "allusion_resource_database 已通过来源审计但当前夹具未采用其数据；夹具仅包含 allowed_fixture_source_ids 中的来源。",
     "所有记录为 pending 且 confidence 为 null 或保留字段，未经专家复核。",
     "通假字关系使用 MIT，书证使用 CC BY-SA 4.0，两者导出时须隔离。"
   ],
   "outputs": [
     {
-      "bytes": 17055,
+      "bytes": 18391,
       "path": "data/fixtures/allusion/allusion_gate_report.json",
       "record_count": 3,
       "role": "source_gate_report",
-      "sha256": "10f9559d038d8cc275a6b7110356dc46c53ba2442b5f3961859081ec32bbc9d4"
+      "sha256": "b8abf4cdd930989b448c707f6762a84894977cf3c4165813eaff9a1796de9706"
     },
     {
       "bytes": 3971,

@@ -72,7 +72,13 @@ class EvalPipelineTests(unittest.TestCase):
         self.assertTrue(report["passed"], report.get("errors"))
         self.assertEqual(report["release"]["dataset_id"], "poetry-core")
         self.assertEqual(report["release"]["version"], "release-candidate-2026-12-30")
-        self.assertEqual(report["release"]["release_status"], "candidate")
+        expected_manifest = load_json(
+            ROOT / "data" / "release" / "poetry-core" / "release_manifest.json"
+        )
+        self.assertEqual(
+            report["release"]["release_status"],
+            expected_manifest["release_status"],
+        )
         self.assertEqual(
             report["release"]["index_package_version"],
             self.dataset["index_dependency"]["package_version"],

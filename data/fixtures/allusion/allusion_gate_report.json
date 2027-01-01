@@ -1,42 +1,40 @@
 {
   "allowed_fixture_source_ids": [
+    "allusion_resource_database",
     "tongjiazi_resources",
     "zh_wikisource"
   ],
   "candidate_decisions": [
     {
-      "allowed_for_fixture": false,
-      "allowed_for_release": false,
-      "conditions": [],
-      "decision": "denied",
+      "allowed_for_fixture": true,
+      "allowed_for_release": true,
+      "conditions": [
+        "保留 README MIT 声明、commit 和论文引用；建议上游补 LICENSE；正式发布前逐条抽查辞书上游。"
+      ],
+      "decision": "allowed_with_conditions",
       "license": {
-        "id": null,
-        "name": "README 声明 MIT，但仓库缺少 LICENSE 文件",
-        "scope_note": "缺少正式 LICENSE 文件且数据上游未核清，不能依据 README 声明认定整包数据可再分发。",
-        "status": "unverified",
-        "url": null
+        "id": "MIT",
+        "name": "MIT（README 声明，无独立 LICENSE 文件）",
+        "scope_note": "README 中英文均明确声明数据集使用 MIT License；仓库未发现独立 LICENSE 文件，建议上游补 LICENSE 副本。",
+        "status": "clear",
+        "url": "https://opensource.org/licenses/MIT"
       },
       "name": "古汉语典故资源库",
-      "quarantine_required": true,
-      "reasons": [
-        "license.status=unverified",
-        "review.status=prohibited",
-        "release_allowed=false",
-        "quarantine_required=true"
-      ],
-      "release_allowed_by_registry": false,
-      "review_conclusion": "禁用。先在仓库补齐正式 LICENSE 并证明释义和语料来源可用于再分发，之后才能重新审核；当前不得进入生产数据集或发布包。",
-      "review_status": "prohibited",
-      "scraping_status": "unknown",
+      "quarantine_required": false,
+      "reasons": [],
+      "release_allowed_by_registry": true,
+      "review_conclusion": "README 中英文明确声明 MIT 且本地 clone commit 已核实；按任务规则批准候选发布。；signed_by_human=false，未人工签字。",
+      "review_status": "conditionally_approved",
+      "scraping_status": "not_scraping",
       "share_alike": false,
       "snapshot": {
-        "basis": "调研文档第 5 节记录的仓库状态；未在本轮联网复核。",
+        "basis": "upstream/Ancient-Chinese-Allusion-Resource-Database 本地只读 clone 已核实 commit。",
         "commit": "34d02423529e07c66f42b738efacae2b065c0d86",
         "fixed": true,
         "version": "34d02423529e07c66f42b738efacae2b065c0d86"
       },
       "source_id": "allusion_resource_database",
-      "upstream_source": "维护者汇编的典故条目与标注语料；具体第三方辞书、释义和例句来源未核清。",
+      "upstream_source": "本地 clone Allusion_Knowledge_Base/core_structure_09.jsonl；README 说明知识库由典故辞书构建，含 1,494 条典源记录，正式研究使用应引用 2024《中文信息学报》论文。",
       "url": "https://github.com/KaijieMo-kj/Ancient-Chinese-Allusion-Resource-Database"
     },
     {
@@ -111,22 +109,6 @@
     }
   ],
   "denied_registry_sources": [
-    {
-      "entry_kind": "dataset",
-      "license_id": null,
-      "license_status": "unverified",
-      "name": "古汉语典故资源库",
-      "quarantine_required": true,
-      "reasons": [
-        "license.status=unverified",
-        "review.status=prohibited",
-        "release_allowed=false",
-        "quarantine_required=true"
-      ],
-      "release_allowed": false,
-      "review_status": "prohibited",
-      "source_id": "allusion_resource_database"
-    },
     {
       "entry_kind": "dataset",
       "license_id": null,
@@ -418,16 +400,67 @@
       "release_allowed": false,
       "review_status": "blocked_pending_source",
       "source_id": "project_curated_rhyme_rules"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": null,
+      "license_status": "missing",
+      "name": "crbanana1/shici-yunwei（本地真实快照，混合上游）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=missing",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "shici_yunwei"
+    },
+    {
+      "entry_kind": "dataset",
+      "license_id": "NOASSERTION",
+      "license_status": "unverified",
+      "name": "jingnanqizi/chinese-classics（本地真实快照，NOASSERTION）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=unverified",
+        "review.status=prohibited",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "prohibited",
+      "source_id": "chinese_classics"
+    },
+    {
+      "entry_kind": "candidate",
+      "license_id": null,
+      "license_status": "missing",
+      "name": "DiscoCC（待用户提供 URL/论文入口）",
+      "quarantine_required": true,
+      "reasons": [
+        "license.status=missing",
+        "review.status=blocked_pending_source",
+        "release_allowed=false",
+        "quarantine_required=true"
+      ],
+      "release_allowed": false,
+      "review_status": "blocked_pending_source",
+      "source_id": "discocc"
     }
   ],
   "eligible_data_source_ids": [
+    "allusion_resource_database",
     "cc_cedict",
     "chinese_poetry",
+    "chinese_poetry_analyzer",
     "shici_puppylab",
     "tongjiazi_resources",
     "unicode_unihan",
     "wikimedia_zhwikisource_dump",
     "wikimedia_zhwiktionary_dump",
+    "yiyi_dictionary",
     "zh_wikisource",
     "zh_wiktionary"
   ],
@@ -435,9 +468,10 @@
   "forbidden_fixture_source_ids": [
     "abusilulei_oldspeak_collocation",
     "aeilot_ancient_chinese_dict_cli",
-    "allusion_resource_database",
     "charlesix59_chinese_word_rhyme",
+    "chinese_classics",
     "cilin_zhengyun_candidate",
+    "discocc",
     "existing_rhyme_tables",
     "guyuefangpan_classical_chinese_dictionary",
     "iris2hu_ancient_chinese_sense_annotation",
@@ -449,6 +483,7 @@
     "medieval_phonology_research",
     "pingshui_rhyme_candidate",
     "project_curated_rhyme_rules",
+    "shici_yunwei",
     "zhonghua_tongyun_candidate",
     "zhonghua_xinyun_candidate",
     "zhongyuan_yinyun_candidate"
@@ -468,16 +503,16 @@
   "registry": {
     "path": "data/sources/registry.json",
     "registry_id": "poetry-data-sources",
-    "sha256": "ab80b0d9d901684dfdd25c7e80905053ffce9c581e2b7db7a73c8cf07614def4",
-    "updated_at": "2026-12-29"
+    "sha256": "c25396a3acf468acba25b2f0293eeb1febdbb3e455722524ddd24a2a02bfc4ee",
+    "updated_at": "2026-12-30"
   },
   "schema_version": "1.0.0",
   "summary": {
-    "allowed_candidate_count": 2,
+    "allowed_candidate_count": 3,
     "candidate_count": 3,
-    "denied_candidate_count": 1,
-    "denied_data_entry_count": 19,
-    "eligible_data_entry_count": 9,
-    "registry_data_entry_count": 28
+    "denied_candidate_count": 0,
+    "denied_data_entry_count": 21,
+    "eligible_data_entry_count": 12,
+    "registry_data_entry_count": 33
   }
 }

@@ -38,9 +38,10 @@ struct VariantEval<'a> {
 }
 
 fn is_cilin_source(reading: &Reading) -> bool {
-    reading.source_id.as_deref().map_or(false, |source| {
-        source == "cilin" || source.starts_with("cilin")
-    })
+    reading
+        .source_id
+        .as_deref()
+        .is_some_and(|source| source == "cilin" || source.starts_with("cilin"))
 }
 
 /// 返回该韵位可用读音的（词林正韵分部, 其他韵书分部）集合。

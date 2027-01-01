@@ -50,11 +50,11 @@ const evidenceDoc = JSON.parse(
 );
 
 const problems = [];
-const gateById = new Map(
-  gate.candidate_decisions.map((item) => [item.source_id, item]),
-);
-if (gateById.get('allusion_resource_database')?.decision !== 'denied') {
-  problems.push('门禁未拒绝 allusion_resource_database');
+const allowedSources = new Set(gate.allowed_fixture_source_ids ?? []);
+for (const required of ['zh_wikisource', 'tongjiazi_resources']) {
+  if (!allowedSources.has(required)) {
+    problems.push(`门禁未允许夹具使用的来源 ${required}`);
+  }
 }
 
 const evidenceRecords = evidenceDoc.evidence;
@@ -70,7 +70,7 @@ for (const [index, evidence] of (evidenceRecords ?? []).entries()) {
   evidenceIds.add(label);
 
   if (
-    evidence.source_id === 'allusion_resource_database' ||
+    !allowedSources.has(evidence.source_id) ||
     evidence.trust !== 'untrusted_external' ||
     evidence.trust_level !== 'untrusted' ||
     evidence.untrusted !== true ||
@@ -84,12 +84,12 @@ function checkRecords(label, records) {
   for (const record of records) {
     const recordLabel = `${label}/${record.id ?? '<missing>'}`;
     if (
-      record.source_id === 'allusion_resource_database' ||
       !record.source_id ||
+      !allowedSources.has(record.source_id) ||
       !record.version ||
       !record.license
     ) {
-      problems.push(`${recordLabel}: 来源/版本/许可字段不完整或为禁用来源`);
+      problems.push(`${recordLabel}: 来源/版本/许可字段不完整或来源未获门禁允许`);
     }
     if (record.fixture_only !== true || record.release_allowed !== false) {
       problems.push(`${recordLabel}: 必须标记 fixture_only=true 且 release_allowed=false`);

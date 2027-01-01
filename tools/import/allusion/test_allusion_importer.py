@@ -28,14 +28,14 @@ class AllusionImporterTests(unittest.TestCase):
         candidates = {
             item["source_id"]: item for item in report["candidate_decisions"]
         }
-        forbidden = candidates["allusion_resource_database"]
-        self.assertEqual(forbidden["decision"], "denied")
-        self.assertFalse(forbidden["allowed_for_fixture"])
-        self.assertFalse(forbidden["allowed_for_release"])
-        self.assertTrue(forbidden["reasons"])
+        allusion = candidates["allusion_resource_database"]
+        self.assertEqual(allusion["decision"], "allowed_with_conditions")
+        self.assertTrue(allusion["allowed_for_fixture"])
+        self.assertTrue(allusion["allowed_for_release"])
+        self.assertFalse(allusion["reasons"])
         self.assertIn(
             "allusion_resource_database",
-            report["forbidden_fixture_source_ids"],
+            report["allowed_fixture_source_ids"],
         )
 
         tongjiazi = candidates["tongjiazi_resources"]
@@ -52,7 +52,13 @@ class AllusionImporterTests(unittest.TestCase):
         denied_ids = {
             item["source_id"] for item in report["denied_registry_sources"]
         }
-        self.assertIn("allusion_resource_database", denied_ids)
+        self.assertIn("chinese_classics", denied_ids)
+        self.assertNotIn("allusion_resource_database", denied_ids)
+        self.assertIn("chinese_classics", report["forbidden_fixture_source_ids"])
+        self.assertNotIn(
+            "allusion_resource_database",
+            report["forbidden_fixture_source_ids"],
+        )
         self.assertGreaterEqual(report["summary"]["denied_data_entry_count"], 19)
         for item in report["denied_registry_sources"]:
             self.assertFalse(item["release_allowed"])
@@ -241,7 +247,7 @@ class AllusionImporterTests(unittest.TestCase):
 
     def test_gate_rejects_forbidden_fixture_source(self) -> None:
         document = json.loads(ALLUSION_INPUT.read_text(encoding="utf-8"))
-        document["snapshot"]["source_id"] = "allusion_resource_database"
+        document["snapshot"]["source_id"] = "chinese_classics"
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         path = Path(temp.name) / "forbidden.json"

@@ -596,23 +596,21 @@ fn strip_leading_title(
                 tune = ci_tune;
             }
         }
-        "auto" => {
-            if !is_shi_segments(&segments) {
-                for body_len in [8usize, 4] {
-                    if segments.len() > body_len {
-                        let tail = &segments[segments.len() - body_len..];
-                        if is_shi_segments(tail) {
-                            start = segments.len() - body_len;
-                            break;
-                        }
+        "auto" if !is_shi_segments(&segments) => {
+            for body_len in [8usize, 4] {
+                if segments.len() > body_len {
+                    let tail = &segments[segments.len() - body_len..];
+                    if is_shi_segments(tail) {
+                        start = segments.len() - body_len;
+                        break;
                     }
                 }
-                if start == 0 {
-                    if let Some(book) = spectrum {
-                        let (ci_start, ci_tune) = strip_ci_prefix(&segments, book);
-                        start = ci_start;
-                        tune = ci_tune;
-                    }
+            }
+            if start == 0 {
+                if let Some(book) = spectrum {
+                    let (ci_start, ci_tune) = strip_ci_prefix(&segments, book);
+                    start = ci_start;
+                    tune = ci_tune;
                 }
             }
         }

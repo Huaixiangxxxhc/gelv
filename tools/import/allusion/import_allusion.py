@@ -738,7 +738,7 @@ def generate_dataset(
         },
         "limitations": [
             "本地夹具只使用公有领域短句和自拟通假关系，不代表真实 Upstream 快照。",
-            "allusion_resource_database 已被门禁拒绝，未进入任何夹具、证据或输出。",
+            "allusion_resource_database 已通过来源审计但当前夹具未采用其数据；夹具仅包含 allowed_fixture_source_ids 中的来源。",
             "所有记录为 pending 且 confidence 为 null 或保留字段，未经专家复核。",
             "通假字关系使用 MIT，书证使用 CC BY-SA 4.0，两者导出时须隔离。",
         ],
